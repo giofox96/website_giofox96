@@ -5,7 +5,7 @@ import ProjectCard from '../components/ProjectCard.astro';
 import ProjectSpace from '../components/ProjectSpace.astro';
 import WorldMap from '../components/WorldMap.astro';
 import profile from '../data/profile.json';
-import { allProjects, projectUrl, categories } from '../lib';
+import { allProjects, projectUrl, categories, url } from '../lib';
 
 const projects = await allProjects();
 // Highlighted projects come first, as full-width cards.
@@ -117,7 +117,7 @@ const others = projects.filter((p) => !p.data.featured).sort((a, b) => b.data.ye
       <div>
         <div class="sec-head"><div><h2>About</h2></div></div>
         <p>I am an Italian architect from Puglia. My background moves between scales: from heritage survey in the AlUla desert to the restoration of Tuscan farmhouses, and from urban plans to the joints of a timber structure.</p>
-        <p>Computation has been part of my design work since university, in projects like The Sh-Rooms and MuBi. With MaCAD I am making it the core of my practice: I want to use code to make design decisions explicit and test them before anything gets built.</p>
+        <p>Computation has been part of my design work since university, in projects like The Sh-Rooms and MuBi. With the MaCAD at IAAC, completed in December 2026, I made it the core of my practice: I want to use code to make design decisions explicit and test them before anything gets built. My thesis, <a href={url('projects/shade-and-sponge/')}>Shade and Sponge</a>, does this for street trees in Barcelona.</p>
         <p>Today I work as a technical architect at Orion Design and Implementation, where I lead parametric modelling and work on interior design.</p>
       </div>
       <div id="contact">
