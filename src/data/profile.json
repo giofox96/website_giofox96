@@ -31,7 +31,7 @@
     { "year": "2022", "title": "Honourable mention", "where": "Magna PT garden competition, Modugno", "note": "", "place": { "city": "Modugno", "lat": 41.08, "lon": 16.78 } }
   ],
   "tools": [
-    { "level": "Computation", "items": ["Python (GeoPandas, rasterio, NumPy, scikit-learn)", "Ladybug Tools", "Kangaroo", "Karamba", "Rhino.Inside.Revit", "Speckle", "Vue + MapLibre + deck.gl", "Git"] },
+    { "level": "Computation", "items": ["Python (GeoPandas, rasterio, NumPy, scikit-learn)", "Ladybug Tools", "Kangaroo", "Karamba", "Rhino.Inside.Revit", "Speckle", "Vue + MapLibre + deck.gl", "Git", "Claude Code"] },
     { "level": "Advanced", "items": ["Rhino + Grasshopper", "Lumion", "Photoshop", "QGIS", "AutoCAD", "MS Office"] },
     { "level": "Intermediate", "items": ["Revit + Dynamo", "Illustrator", "InDesign", "SketchUp", "ArcGIS"] },
     { "level": "Basic", "items": ["Archicad", "Premiere", "After Effects"] }
