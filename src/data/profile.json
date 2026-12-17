@@ -20,7 +20,7 @@
     { "period": "2022", "role": "Intern", "where": "Heliopolis 21 Architects", "work": "Research on clay 3D printing, upcycling and bioreceptive surfaces, with Alessandro Melis", "place": { "city": "Pisa", "lat": 43.72, "lon": 10.40 } }
   ],
   "education": [
-    { "period": "2025–26", "role": "MaCAD, Master in Advanced Computation for Architecture & Design", "where": "IAAC, Barcelona", "work": "Thesis in progress, completion December 2026", "place": { "city": "Barcelona", "lat": 41.40, "lon": 2.19 } },
+    { "period": "2025–26", "role": "MaCAD, Master in Advanced Computation for Architecture & Design", "where": "IAAC, Barcelona", "work": "Completed December 2026. Thesis: Shade and Sponge, a computational method for street-tree replacement in Barcelona (supervisor Angelos Chronis)", "place": { "city": "Barcelona", "lat": 41.40, "lon": 2.19 } },
     { "period": "2023", "role": "Licensed architect", "where": "Italian State Examination", "work": "" },
     { "period": "2022", "role": "Visiting student", "where": "New York Institute of Technology", "work": "Research for the master's thesis on the South Bronx", "place": { "city": "New York", "lat": 40.77, "lon": -73.98 } },
     { "period": "2017–22", "role": "M.Arch", "where": "Politecnico di Bari", "work": "110/110 cum laude", "place": { "city": "Bari", "lat": 41.11, "lon": 16.88 } }
@@ -31,6 +31,7 @@
     { "year": "2022", "title": "Honourable mention", "where": "Magna PT garden competition, Modugno", "note": "", "place": { "city": "Modugno", "lat": 41.08, "lon": 16.78 } }
   ],
   "tools": [
+    { "level": "Computation", "items": ["Python (GeoPandas, rasterio, NumPy, scikit-learn)", "Ladybug Tools", "Kangaroo", "Karamba", "Rhino.Inside.Revit", "Speckle", "Vue + MapLibre + deck.gl", "Git"] },
     { "level": "Advanced", "items": ["Rhino + Grasshopper", "Lumion", "Photoshop", "QGIS", "AutoCAD", "MS Office"] },
     { "level": "Intermediate", "items": ["Revit + Dynamo", "Illustrator", "InDesign", "SketchUp", "ArcGIS"] },
     { "level": "Basic", "items": ["Archicad", "Premiere", "After Effects"] }
