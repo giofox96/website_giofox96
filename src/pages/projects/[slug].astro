@@ -28,9 +28,11 @@ const facts = [
   ['Course', d.course],
   ['Faculty', d.faculty],
 ].filter(([, v]) => v);
-// Up to 5 steps sit on one row; 6 read as 3 + 3, 8 as 4 + 4.
+// Step images are slides and diagrams full of small text, so they get room: two per row
+// (three when there are exactly three). Steps without images stay compact on one row.
 const n = d.workflow.length;
-const cols = n <= 5 ? n : n === 6 ? 3 : 4;
+const pics = d.workflow.some((s) => s.image);
+const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
 ---
 <Base title={d.title} description={d.summary} image={d.cover.src}>
   <article>
@@ -42,7 +44,7 @@ const cols = n <= 5 ? n : n === 6 ? 3 : 4;
     </header>
 
     <figure class="p-cover" style="margin:0">
-      <Picture src={d.cover} alt={d.coverAlt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={[640, 1200, 1800]} sizes="(min-width: 1250px) 1200px, 100vw" loading="eager" fetchpriority="high" />
+      <Picture src={d.cover} alt={d.coverAlt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={[640, 1200, 1800, 2400]} sizes="(min-width: 1250px) 1200px, 100vw" loading="eager" fetchpriority="high" />
     </figure>
 
     <div class="p-body">
@@ -56,10 +58,10 @@ const cols = n <= 5 ? n : n === 6 ? 3 : 4;
     {d.workflow.length > 0 && (
       <section class="sec">
         <div class="sec-head"><div><h2>{d.workflowTitle}</h2></div><p class="note">{d.workflow.length} steps, in order.</p></div>
-        <ol class="steps" style={`--cols: ${cols}`}>
+        <ol class:list={['steps', { pics }]} style={`--cols: ${cols}`}>
           {d.workflow.map((s, i) => (
             <li>
-              {s.image && <div class="pic"><Picture src={s.image} alt="" formats={['webp']} fallbackFormat="jpg" widths={[320, 640]} sizes="(min-width: 900px) 280px, 50vw" loading="lazy" /></div>}
+              {s.image && <div class="pic"><Picture src={s.image} alt={s.label} formats={['webp']} fallbackFormat="jpg" widths={[480, 800, 1200, 1800]} sizes={cols === 3 ? '(min-width: 1250px) 400px, (min-width: 640px) 33vw, 100vw' : '(min-width: 1250px) 600px, (min-width: 640px) 50vw, 100vw'} loading="lazy" /></div>}
               <div class="txt">
                 <span class="label">Step {i + 1}</span>
                 <h3>{s.label}</h3>
@@ -93,7 +95,7 @@ const cols = n <= 5 ? n : n === 6 ? 3 : 4;
         <div class="gallery">
           {d.gallery.map((g) => (
             <figure class:list={[{ half: g.half, diagram: g.diagram }]}>
-              <Picture src={g.image} alt={g.alt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={g.half ? [480, 800, 1200] : [640, 1200, 1800]} sizes={g.half ? '(min-width: 1250px) 590px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1250px) 1200px, 100vw'} loading="lazy" />
+              <Picture src={g.image} alt={g.alt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={g.half ? [480, 800, 1200, 1800] : [640, 1200, 1800, 2400]} sizes={g.half ? '(min-width: 1250px) 590px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1250px) 1200px, 100vw'} loading="lazy" />
               {g.caption && <figcaption class="mono">{g.caption}</figcaption>}
             </figure>
           ))}
@@ -101,9 +103,25 @@ const cols = n <= 5 ? n : n === 6 ? 3 : 4;
       </section>
     )}
 
+    <dialog class="lb" aria-label="Image viewer">
+      <div class="lb-stage"><img alt="" /></div>
+      <div class="lb-bar mono">
+        <span class="lb-cap"></span>
+        <span class="lb-count"></span>
+        <button type="button" class="lb-prev" aria-label="Previous image">←</button>
+        <button type="button" class="lb-next" aria-label="Next image">→</button>
+        <button type="button" class="lb-zoom" aria-label="Zoom">Zoom</button>
+        <button type="button" class="lb-close" aria-label="Close">×</button>
+      </div>
+    </dialog>
+
     <nav class="pn" aria-label="More projects">
       <a href={projectUrl(prev)}><span class="label">Previous</span><strong>{prev.data.title}</strong></a>
       <a href={projectUrl(next)}><span class="label">Next</span><strong>{next.data.title}</strong></a>
     </nav>
   </article>
 </Base>
+
+<script>
+  import '../../scripts/lightbox';
+</script>

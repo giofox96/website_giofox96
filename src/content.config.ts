@@ -33,6 +33,11 @@ const projects = defineCollection({
       linkLabel: z.string().default('Full post on the IAAC Blog'),
       cover: image(),
       coverAlt: z.string(),
+      // How the cover sits in the home-page card. Left out, the card picks: it crops
+      // a cover close to the card's shape and fits a much wider or taller one whole.
+      coverFit: z.enum(['cover', 'contain']).optional(),
+      // CSS object-position for a cropped cover, e.g. 'top' or '30% 50%'.
+      coverPosition: z.string().optional(),
       workflowTitle: z.string().default('Parametric workflow'),
       workflow: z
         .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional() }))
