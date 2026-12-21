@@ -15,6 +15,7 @@ faculty: Justyna Szychowska, Chuck Driesler, Sophie Moore
 link: https://blog.iaac.net/ascend-democratizing-parametric-staircase-design-from-web-to-cad/
 cover: ./cover.jpg
 coverAlt: The Ascend web app showing a spiral staircase with its parameter panel
+coverFit: contain
 workflowTitle: How it works
 workflow:
   - label: Typology and orientation
