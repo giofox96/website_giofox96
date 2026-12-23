@@ -53,6 +53,38 @@ const projects = defineCollection({
       coverFit: z.enum(['cover', 'contain']).optional(),
       // CSS object-position for a cropped cover, e.g. 'top' or '30% 50%'.
       coverPosition: z.string().optional(),
+      // The page told freely, section by section, in place of the three blocks below
+      // (workflow, videos, gallery). Steps are only for projects that really are a sequence.
+      story: z
+        .array(
+          z.object({
+            title: z.string().optional(),
+            text: z.string().optional(),
+            // full: one under the other. side: words beside the pictures. grid: `cols` per row.
+            // compare: two aligned pictures under a slider, beside the words.
+            layout: z.enum(['full', 'side', 'grid', 'compare']).default('full'),
+            cols: z.number().min(2).max(4).default(2),
+            // side and compare: words on the right.
+            flip: z.boolean().default(false),
+            legend: z.array(z.object({ color: z.string(), label: z.string() })).default([]),
+            items: z
+              .array(
+                z.object({
+                  image: image().optional(),
+                  dark: darkField,
+                  board: z.string().optional(),
+                  video: z.string().optional(),
+                  poster: z.string().optional(),
+                  // Video with controls instead of a silent loop.
+                  controls: z.boolean().default(false),
+                  alt: z.string().default(''),
+                  caption: z.string().optional(),
+                }).refine((i) => i.board || i.video || (i.image && i.alt), 'A story item needs a board, a video, or an image with its alt text'),
+              )
+              .min(1),
+          }).refine((s) => s.layout !== 'compare' || (s.items.length === 2 && s.items.every((i) => i.image && i.caption)), 'compare needs two images, each with a caption'),
+        )
+        .default([]),
       workflowTitle: z.string().default('Parametric workflow'),
       workflow: z
         .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional(), dark: darkField, board: z.string().optional() }))

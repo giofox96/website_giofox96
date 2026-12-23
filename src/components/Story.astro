@@ -1,0 +1,63 @@
+---
+// A project told section by section: see `story` in src/content.config.ts.
+import type { CollectionEntry } from 'astro:content';
+import Board from './Board.astro';
+import Themed from './Themed.astro';
+import { inline, tint } from '../board';
+import { url } from '../lib';
+
+type Story = CollectionEntry<'projects'>['data']['story'];
+interface Props { slug: string; story: Story; }
+const { slug, story } = Astro.props;
+const formats = ['avif', 'webp'] as const;
+const sizes = (s: Story[number]) => {
+  if (s.layout === 'full') return '(min-width: 1250px) 1200px, 100vw';
+  if (s.layout === 'grid') return `(min-width: 1250px) ${Math.round(1200 / s.cols)}px, (min-width: 640px) ${Math.round(100 / s.cols)}vw, 100vw`;
+  return '(min-width: 1250px) 780px, (min-width: 800px) 66vw, 100vw';
+};
+---
+<div class="story">
+  {story.map((s) => {
+    const words = s.title || s.text || s.legend.length > 0;
+    return (
+      <section class:list={['st', `st-${s.layout}`, { row: s.cols > 2, flip: s.flip, quiet: !words }]} style={`--cols: ${s.cols}`}>
+        {words && (
+          <div class="st-words">
+            {s.title && <h2>{s.title}</h2>}
+            {s.text && <p set:html={inline(s.text)} />}
+            {s.legend.length > 0 && (
+              <ul class="legend">
+                {s.legend.map((l) => <li><i style={`--c: ${tint(l.color, 'flip')}`}></i><span set:html={inline(l.label)} /></li>)}
+              </ul>
+            )}
+          </div>
+        )}
+        {s.layout === 'compare' ? (
+          <div class="cmp">
+            {s.items.map((i) => (
+              <div class="cmp-side">
+                <Themed dark={i.dark} src={i.image!} alt={i.alt} formats={[...formats]} fallbackFormat="jpg" widths={[480, 800, 1200]} sizes={sizes(s)} loading="lazy" />
+                <span class="cmp-name mono">{i.caption}</span>
+              </div>
+            ))}
+            <span class="cmp-line" aria-hidden="true"></span>
+            <input type="range" min="0" max="100" value="50" aria-label={`Compare: ${s.items[0].caption} and ${s.items[1].caption}`} />
+          </div>
+        ) : (
+          <div class="st-items">
+            {s.items.map((i) => (
+              <figure>
+                {i.board && <Board slug={slug} name={i.board} />}
+                {i.video && (i.controls
+                  ? <video src={url(i.video)} poster={i.poster && url(i.poster)} controls muted playsinline preload="none"></video>
+                  : <video src={url(i.video)} poster={i.poster && url(i.poster)} aria-label={i.alt || i.caption} autoplay loop muted playsinline></video>)}
+                {i.image && <div class="st-pic"><Themed dark={i.dark} src={i.image} alt={i.alt} formats={[...formats]} fallbackFormat="jpg" widths={[480, 800, 1200, 1800, 2400]} sizes={sizes(s)} loading="lazy" /></div>}
+                {i.caption && <figcaption class="mono">{i.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        )}
+      </section>
+    );
+  })}
+</div>

@@ -9,7 +9,7 @@ if (dialog) {
   const cap = dialog.querySelector<HTMLElement>('.lb-cap')!;
   const count = dialog.querySelector<HTMLElement>('.lb-count')!;
   const zoomBtn = dialog.querySelector<HTMLButtonElement>('.lb-zoom')!;
-  const all = [...document.querySelectorAll<HTMLImageElement>('.p-cover img, .steps .pic img, .gallery img')];
+  const all = [...document.querySelectorAll<HTMLImageElement>('.p-cover img, .steps .pic img, .gallery img, .st-pic img')];
   // Boards hold a picture per theme: the viewer steps through the ones that show.
   let images = all;
   let index = 0;

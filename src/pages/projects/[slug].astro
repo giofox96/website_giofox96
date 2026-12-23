@@ -2,8 +2,10 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Board from '../../components/Board.astro';
+import Story from '../../components/Story.astro';
 import Themed from '../../components/Themed.astro';
 import '../../styles/board.css';
+import '../../styles/story.css';
 import profile from '../../data/profile.json';
 import { allProjects, collaborators, projectUrl, categories, url, type Project } from '../../lib';
 
@@ -60,7 +62,9 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
       </dl>
     </div>
 
-    {d.workflow.length > 0 && (
+    {d.story.length > 0 && <Story slug={project.id} story={d.story} />}
+
+    {!d.story.length && d.workflow.length > 0 && (
       <section class="sec">
         <div class="sec-head"><div><h2>{d.workflowTitle}</h2></div><p class="note">{d.workflow.length} steps, in order.</p></div>
         <ol class:list={['steps', { pics }]} style={`--cols: ${cols}`}>
@@ -79,7 +83,7 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
       </section>
     )}
 
-    {d.videos.length > 0 && (
+    {!d.story.length && d.videos.length > 0 && (
       <section class="sec">
         <div class="sec-head"><div><h2>Videos</h2></div></div>
         <div class="gallery">
@@ -95,7 +99,7 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
       </section>
     )}
 
-    {d.gallery.length > 0 && (
+    {!d.story.length && d.gallery.length > 0 && (
       <section class="sec">
         <div class="sec-head"><div><h2>Drawings and images</h2></div></div>
         <div class="gallery">
@@ -131,4 +135,5 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
 
 <script>
   import '../../scripts/lightbox';
+  import '../../scripts/compare';
 </script>
