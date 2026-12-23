@@ -4,7 +4,7 @@ export type Project = CollectionEntry<'projects'>;
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
-/** Prefix an internal path with the site base (e.g. /website_giofox96/ on GitHub Pages). */
+/** Prefix an internal path with the site base (`/` on the custom domain). */
 export const url = (path = '') => base + path.replace(/^\//, '');
 
 export const projectUrl = (p: Project) => url(`projects/${p.id}/`);

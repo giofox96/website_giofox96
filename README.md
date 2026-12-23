@@ -6,7 +6,7 @@ Static site built with [Astro](https://astro.build). Content lives in Markdown a
 
 ```bash
 npm install
-npm run dev        # http://localhost:4321/website_giofox96/
+npm run dev        # http://localhost:4321/
 npm run build      # static site in dist/
 ```
 
@@ -96,13 +96,13 @@ It writes the pictures in each project's `images/` folder; `index.md` and `texts
 ## Publish on GitHub Pages
 
 1. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. Every push to `main` (or to the working branch) runs `.github/workflows/deploy.yml`, which builds and publishes the site at `https://giofox96.github.io/website_giofox96/`.
+2. Every push to `main` (or to the working branch) runs `.github/workflows/deploy.yml`, which builds and publishes the site at `https://giovannicarlovolpe.com/`.
 
 ### Custom domain
 
-1. Buy the domain (for example from Namecheap, OVH or Aruba).
-2. At the registrar, add DNS records:
-   - for the apex domain (`example.com`): four `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
-   - for `www`: a `CNAME` record to `giofox96.github.io`.
-3. On GitHub: **Settings → Pages → Custom domain**, enter the domain, then tick **Enforce HTTPS** once the certificate is ready.
-4. In `astro.config.mjs` set `site: 'https://example.com'` and remove `base`. Update the sitemap line in `public/robots.txt`.
+The site is served at `giovannicarlovolpe.com`. The domain is set in **Settings → Pages → Custom domain** (a `CNAME` file is ignored when publishing with Actions).
+
+DNS records at the registrar:
+
+- `giovannicarlovolpe.com`: four `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+- `www`: a `CNAME` record to `giofox96.github.io`.

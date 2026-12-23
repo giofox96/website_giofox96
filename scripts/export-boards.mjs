@@ -12,7 +12,7 @@ import path from 'node:path';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const [out, ...only] = process.argv.slice(2);
 if (!out) throw new Error('Usage: node scripts/export-boards.mjs <output folder> [slug …]');
-const base = process.env.BASE_URL ?? 'http://localhost:4321/website_giofox96/';
+const base = process.env.BASE_URL ?? 'http://localhost:4321/';
 const root = path.resolve(import.meta.dirname, '../src/content/projects');
 const slugs = readdirSync(root).filter((s) => existsSync(path.join(root, s, 'texts')) && (!only.length || only.includes(s)));
 const WIDTH = 1200;

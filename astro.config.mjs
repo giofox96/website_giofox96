@@ -1,10 +1,9 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// GitHub Pages project site. With a custom domain, set `site` to the domain and remove `base`.
+// GitHub Pages with a custom domain (Settings > Pages > Custom domain), so the site is served from the root.
 export default defineConfig({
-  site: 'https://giofox96.github.io',
-  base: '/website_giofox96',
+  site: 'https://giovannicarlovolpe.com',
   trailingSlash: 'always',
   integrations: [sitemap()],
   image: {
