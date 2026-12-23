@@ -24,6 +24,8 @@
 @media (min-width: 800px) {
   .st.st-side, .st.st-compare { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
   .st.st-side.flip, .st.st-compare.flip { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .st.st-compare.tall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st.st-compare.tall .cmp { max-width: 520px; width: 100%; justify-self: end; }
   .st.flip .st-words { order: 2; }
   .st.st-side .st-words, .st.st-compare .st-words { align-self: end; }
 }

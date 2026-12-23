@@ -15,33 +15,45 @@ faculty: James McBennett, Aymeric Brouez
 link: https://blog.iaac.net/the-likable-public/
 cover: ./images/cover.jpg
 coverAlt: The essay interface with a generated pharmacy interior and its predicted likes
-workflowTitle: Workflow
-workflow:
-  - label: Dataset and LoRA
-    text: Café interiors from Instagram and Pinterest train the model.
-    board: step-1
-  - label: Text to text
-    text: A building becomes prompts in six architectural styles.
-    board: step-2
-  - label: Image generation
-    text: "The strength of the LoRA works as a \"likes dial\"."
-    image: ./images/step-3.jpg
-  - label: Likes Calculator
-    text: An aesthetic score and a popularity score become a like count.
-    board: step-4
-  - label: Interface
-    text: An interactive journal with original and generated interiors.
-    image: ./images/step-5.jpg
 videos:
   - src: video/likable-public-ui.mp4
     poster: video/likable-public-ui.jpg
     caption: The essay interface
     loop: true
-gallery:
-  - board: question
-    alt: "The essay's question: what happens to public space when it is designed for the economy of likes, as clinics, libraries and schools start to look like cafés"
-    caption: The question
-    diagram: true
+story:
+  - title: A clinic starts looking like a café
+    text: So does a library, and then a school. The essay starts from Guy Debord's *Society of the Spectacle* and looks at civic interiors that pose for a camera that is not there. It reads as an interactive journal, with the original rooms next to the generated ones.
+    items:
+      - video: video/likable-public-ui.mp4
+        poster: video/likable-public-ui.jpg
+        alt: Scrolling through the essay, between two walls of original and generated interiors
+  - title: What likable looks like
+    text: These are real cafés from Instagram and Pinterest. They trained a custom LoRA on Flux 2 Klein, a small model that has learned only this taste.
+    items:
+      - image: ./images/dataset.jpg
+        dark: cut
+        alt: Grid of 30 real café interiors used for training
+  - title: The likes dial
+    text: Any civic interior can be dropped in and restyled. The strength of the LoRA decides how far the room moves towards the café.
+    layout: grid
+    items:
+      - image: ./images/step-3.jpg
+        alt: The pharmacy interior in the essay, restyled with warm timber and plants
+        caption: A pharmacy, still a pharmacy
+      - image: ./images/step-5.jpg
+        alt: A generated interior of a staff kitchen with pink arches and a wavy coloured splashback
+        caption: A staff kitchen as an avant-garde boutique
+  - title: How many likes is a waiting room worth?
+    text: The Likes Calculator blends an aesthetic score with a popularity score, then multiplies the result by a random mood. The chance is deliberate, because real engagement also depends on followers, timing and luck.
+    items:
+      - board: step-4
+  - title: Behind the essay
+    layout: grid
+    items:
+      - board: step-2
+        caption: From a building and a style to an image and its score
+      - board: step-1
+        caption: Training the model
 ---
 
 What happens to public space when it is designed to be looked at more than lived in? This digital essay tests the question on clinics, libraries and waiting rooms.

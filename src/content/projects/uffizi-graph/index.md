@@ -22,42 +22,50 @@ coverAlt: Closeness and degree centrality maps of the Uffizi first and second fl
 card: ./images/card.jpg
 cardLight: ./images/card-light.jpg
 cardAlt: Floor plan of the Uffizi, rooms coloured from blue to yellow by closeness centrality
-workflowTitle: Workflow
-workflow:
-  - label: Plan to grid
-    text: Each plan is sliced into small cells with TopologicPy.
-    image: ./images/step-1.jpg
-    dark: flip
-  - label: Communities
-    text: Louvain detection finds clusters that read as rooms.
-    image: ./images/step-2.jpg
-    dark: punch
-  - label: Room graph
-    text: The clusters become a room-to-room graph.
-    image: ./images/step-3.jpg
-    dark: flip
-  - label: Degree centrality
-    text: It separates busy hubs from quiet rooms.
-    image: ./images/step-4.jpg
-    dark: punch
-gallery:
-  - image: ./images/closeness.jpg
-    dark: punch
-    alt: Closeness centrality on the first and second floors, highest along the corridors and the short connecting gallery
-    caption: Closeness centrality, first and second floor
-    diagram: true
-    half: true
-  - image: ./images/betweenness.jpg
-    dark: punch
-    alt: Betweenness centrality on the first and second floors, a bright line along the corridors where most routes pass
-    caption: Betweenness centrality, square-root colour scale
-    diagram: true
-    half: true
-  - image: ./images/shortest-path.jpg
-    dark: flip
-    alt: Shortest routes between artworks on both floors, the raw grid path in red and the straightened walking path in blue
-    caption: Shortest path between points of interest, raw (red) and straightened (blue)
-    diagram: true
+story:
+  - title: Easy to reach, easy to crowd
+    text: Drag the line. Closeness shows the spaces that are easiest to reach from everywhere else. Betweenness shows where almost every route has to pass, the two long corridors, and so where a crowd is most likely.
+    layout: compare
+    items:
+      - image: ./images/closeness.jpg
+        dark: punch
+        alt: Closeness centrality on the first and second floors, highest along the corridors and the short connecting gallery
+        caption: Closeness
+      - image: ./images/betweenness.jpg
+        dark: punch
+        alt: Betweenness centrality on the first and second floors, a bright line along the corridors where most routes pass
+        caption: Betweenness
+  - title: A visitor with a short list
+    text: They want to see the *Birth of Venus* or the *Annunciation*, and the study simulates the shortest walk between the works. The raw path (red) snaps to the grid, so it is straightened into a line a person would really walk (blue), still respecting the walls.
+    items:
+      - image: ./images/shortest-path.jpg
+        dark: flip
+        alt: Shortest routes between artworks on both floors, the raw grid path in red and the straightened walking path in blue
+  - title: The rooms find themselves
+    text: Each floor is cut into small cells, with no idea of what a room is. Community detection groups the cells that belong together, and the groups come out as rooms and zones.
+    layout: compare
+    flip: true
+    items:
+      - image: ./images/step-1.jpg
+        dark: flip
+        alt: Both floors sliced into a regular grid of small cells
+        caption: Cells
+      - image: ./images/step-2.jpg
+        dark: punch
+        alt: The same floors with the cells coloured by community
+        caption: Communities
+  - title: Hubs and quiet corners
+    text: Once the groups are linked, the museum becomes a graph of rooms. The best-connected ones are gathering points, the others stay on the quiet edge of the visit.
+    layout: grid
+    items:
+      - image: ./images/step-3.jpg
+        dark: flip
+        alt: The room graph drawn over the outline of both floors
+        caption: The room graph
+      - image: ./images/step-4.jpg
+        dark: punch
+        alt: Degree centrality of the rooms on both floors
+        caption: Degree centrality
 ---
 
 The study turns two floors of the Uffizi into spatial graphs, to measure how the rooms are connected, reached and crossed.

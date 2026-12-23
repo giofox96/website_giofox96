@@ -20,14 +20,14 @@ const sizes = (s: Story[number]) => {
   {story.map((s) => {
     const words = s.title || s.text || s.legend.length > 0;
     return (
-      <section class:list={['st', `st-${s.layout}`, { row: s.cols > 2, flip: s.flip, quiet: !words }]} style={`--cols: ${s.cols}`}>
+      <section class:list={['st', `st-${s.layout}`, { row: s.cols > 2, tall: s.layout === 'compare' && s.items[0].image!.height > s.items[0].image!.width, flip: s.flip, quiet: !words }]} style={`--cols: ${s.cols}`}>
         {words && (
           <div class="st-words">
             {s.title && <h2>{s.title}</h2>}
             {s.text && <p set:html={inline(s.text)} />}
             {s.legend.length > 0 && (
               <ul class="legend">
-                {s.legend.map((l) => <li><i style={`--c: ${tint(l.color, 'flip')}`}></i><span set:html={inline(l.label)} /></li>)}
+                {s.legend.map((l) => <li><i style={`--c: ${tint(l.color, s.items[0].dark ?? 'none')}`}></i><span set:html={inline(l.label)} /></li>)}
               </ul>
             )}
           </div>

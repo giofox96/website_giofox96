@@ -19,29 +19,31 @@ coverAlt: The Ascend web app showing a spiral staircase with its parameter panel
 card: ./images/card.jpg
 cardLight: ./images/card-light.jpg
 cardAlt: A steel and wood spiral staircase
-workflowTitle: How it works
-workflow:
-  - label: Typology and orientation
-    text: Linear, U-shape or spiral, mirrored on two planes.
-  - label: Spatial context
-    text: A wall shows the room's real proportions.
-  - label: Parametric controls
-    text: Rise, width, thickness, balusters, handrails and column radius.
-  - label: Rhino Compute
-    text: Every change recomputes the Grasshopper definition.
-  - label: Export to CAD
-    text: A clean, layered .3dm file.
 videos:
   - src: video/ascend-demo.mp4
     poster: video/ascend-demo.jpg
     caption: Ascend web app demo
-gallery:
-  - image: ./images/u-shape.jpg
-    alt: A U-shaped staircase with timber steps in the Ascend interface
-    half: true
-  - image: ./images/controls.jpg
-    alt: Parameter sliders for rise, width, thickness, handrails and balusters next to a linear staircase
-    half: true
+story:
+  - title: A staircase in one sitting
+    text: A client, an interior designer and an architect can work on the same model together. Sliders and menus replace the CAD commands, so a small change no longer needs the architect at the keyboard.
+    items:
+      - video: video/ascend-demo.mp4
+        poster: video/ascend-demo.jpg
+        controls: true
+        alt: Demo of the Ascend web app
+  - title: Every option can be built
+    text: Rise, width, thickness, balusters and handrails move within sensible limits. Each change goes to a Rhino Compute server that recalculates the Grasshopper definition, so the result is a real model and not a picture of one. A wall gives the proportions of the room.
+    layout: side
+    flip: true
+    items:
+      - image: ./images/controls.jpg
+        alt: Parameter sliders for rise, width, thickness, handrails and balusters next to a linear staircase
+  - title: Material is part of the choice
+    text: Concrete and plaster, wood, zinc, glass. The same staircase changes character without starting again. When it is ready, Export downloads a clean, layered .3dm file for the architect's CAD or BIM model.
+    layout: side
+    items:
+      - image: ./images/u-shape.jpg
+        alt: A U-shaped staircase with timber steps and glass panels in the Ascend interface
 ---
 
 Ascend brings staircase design from CAD software into the browser, where clients and architects work on the same 3D model.
