@@ -15,6 +15,7 @@ team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
 coverAlt: Axonometric drawing of the new blocks and squares in the Tamburi district
 card: ./images/card.jpg
+cardDark: ./images/card-dark.jpg
 cardAlt: The colonnade between the new buildings of the Tamburi district
 gallery:
   - board: analysis

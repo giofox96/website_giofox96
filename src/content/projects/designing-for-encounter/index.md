@@ -20,7 +20,8 @@ cover: ./images/cover.jpg
 coverDark: punch
 coverAlt: Closeness, betweenness and degree centrality maps of the Wohnprojekt Wien floors
 card: ./images/card.jpg
-cardAlt: Two Wohnprojekt Wien floors on a dark background, coloured from yellow to red by centrality
+cardLight: ./images/card-light.jpg
+cardAlt: Two Wohnprojekt Wien floors, coloured from yellow to red by centrality
 gallery:
   - board: floorplans
     alt: Ground and typical floor plans of Wohnprojekt Wien with room functions

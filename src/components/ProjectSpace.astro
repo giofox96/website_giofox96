@@ -68,7 +68,13 @@ function layout(box: Box, tall: boolean) {
 
 const views = [layout({ w: 1000, h: 600, pad: 16 }, false), layout({ w: 600, h: 1000, pad: 16 }, true)];
 
-const covers = await Promise.all(projects.map((p) => getImage({ src: (p.data.dot !== 'cover' && p.data.card) || p.data.cover, width: 320, height: 320, fit: 'cover', format: 'webp' })));
+const covers = await Promise.all(projects.map(({ data: d }) => {
+  const own = d.dot !== 'cover' && d.card;
+  const versions = own && (d.cardLight || d.cardDark)
+    ? [{ class: 'on-light', src: d.cardLight ?? own }, { class: 'on-dark', src: d.cardDark ?? own }]
+    : [{ class: undefined, src: own || d.cover }];
+  return Promise.all(versions.map(async (v) => ({ class: v.class, href: (await getImage({ src: v.src, width: 320, height: 320, fit: 'cover', format: 'webp' })).src })));
+}));
 const counts = themes.map((t) => ({ ...t, n: nodeThemes.filter((ts) => ts.includes(t.id)).length })).filter((t) => t.n);
 // Oldest first, so the circles appear in the order the work was done.
 const order = items.map((_, i) => i).sort((a, b) => years[a] - years[b]);
@@ -142,7 +148,7 @@ const delay = Object.fromEntries(order.map((i, k) => [i, k * 70]));
               <circle r={r} class="pulse" />
               <g class="bub">
                 <circle r={r + 3} class="halo" />
-                <image href={covers[i].src} x={-r} y={-r} width={r * 2} height={r * 2} preserveAspectRatio="xMidYMid slice" clip-path={`url(#disc-${vi})`} />
+                {covers[i].map((c) => <image class={c.class} href={c.href} x={-r} y={-r} width={r * 2} height={r * 2} preserveAspectRatio="xMidYMid slice" clip-path={`url(#disc-${vi})`} />)}
                 <circle r={r} class="shade" fill={`url(#shade-${vi})`} />
                 <circle r={r} class="ring" />
               </g>

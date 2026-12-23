@@ -17,7 +17,8 @@ cover: ./images/cover.jpg
 coverDark: flip
 coverAlt: Two Revit axonometrics of the twin-tower megadiagrid, the second with its diagrid members coloured by radius from blue at the top to red at the base
 card: ./images/card.jpg
-cardAlt: The twin-tower megadiagrid on a dark background, members coloured by radius
+cardLight: ./images/card-light.jpg
+cardAlt: The twin-tower megadiagrid, members coloured by radius
 workflow:
   - label: Parametric megadiagrid
     text: Two iterations, with material use down from 1091 to 863 kg/m².

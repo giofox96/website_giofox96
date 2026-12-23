@@ -21,7 +21,8 @@ cover: ./images/cover.jpg
 coverDark: keep
 coverAlt: Barcelona's street network coloured by betweenness and straightness centrality
 card: ./images/card.jpg
-cardAlt: Barcelona's streets glowing on a dark background, from violet to yellow by straightness centrality
+cardLight: ./images/card-light.jpg
+cardAlt: Barcelona's streets, from violet to yellow or orange by straightness centrality
 workflowTitle: Workflow
 workflow:
   - label: Noise data

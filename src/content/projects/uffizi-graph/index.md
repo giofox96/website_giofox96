@@ -20,7 +20,8 @@ cover: ./images/cover.jpg
 coverDark: punch
 coverAlt: Closeness and degree centrality maps of the Uffizi first and second floors, warm colours along the long corridors
 card: ./images/card.jpg
-cardAlt: Floor plan of the Uffizi on a dark background, rooms coloured from blue to yellow by closeness centrality
+cardLight: ./images/card-light.jpg
+cardAlt: Floor plan of the Uffizi, rooms coloured from blue to yellow by closeness centrality
 workflowTitle: Workflow
 workflow:
   - label: Plan to grid

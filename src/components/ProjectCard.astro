@@ -1,5 +1,5 @@
 ---
-import { Picture } from 'astro:assets';
+import Themed from './Themed.astro';
 import { projectUrl, type Project } from '../lib';
 
 interface Props {
@@ -24,7 +24,9 @@ const thumbStyle = [
 ].filter(Boolean).join('; ');
 ---
 <article class:list={["card", { wide }]}>
-  <Picture
+  <Themed
+    light={d.card && d.cardLight}
+    night={d.card && d.cardDark}
     class="thumb"
     style={thumbStyle || undefined}
     src={pic}

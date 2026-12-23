@@ -115,6 +115,12 @@ h2 { font-family: var(--f-display); font-weight: 650; font-size: clamp(1.7rem, 4
 h3 { font-family: var(--f-display); font-weight: 650; letter-spacing: -.015em; line-height: 1.15; margin: 0; }
 .note { color: var(--muted); font-size: 15px; max-width: 52ch; margin: 0; }
 
+/* The sources of a picture shown as `contents` would each take a row of the grid around it. */
+picture > source { display: none; }
+/* A picture with a version per theme; --on-light and --on-dark are set with the theme colours. */
+.on-light { display: var(--on-light); }
+.on-dark { display: var(--on-dark); }
+
 /* Project cards */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 40px 24px; }
 .grid.lead { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }

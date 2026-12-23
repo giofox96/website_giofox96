@@ -16,7 +16,8 @@ cover: ./images/cover.jpg
 coverDark: cut
 coverAlt: Exploded axonometric of the casina with the walls that would overturn in an earthquake coloured green, blue and red
 card: ./images/card.jpg
-cardAlt: Photogrammetric survey of the stone front of the casina on a dark background
+cardLight: ./images/card-light.jpg
+cardAlt: Photogrammetric survey of the stone front of the casina
 gallery:
   - image: ./images/aerial.jpg
     alt: Aerial photo of the casina, a long ruined building in a clearing among olive groves, next to a country road
