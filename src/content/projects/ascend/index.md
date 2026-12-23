@@ -17,7 +17,8 @@ link: https://blog.iaac.net/ascend-democratizing-parametric-staircase-design-fro
 cover: ./images/cover.jpg
 coverAlt: The Ascend web app showing a spiral staircase with its parameter panel
 card: ./images/card.jpg
-cardAlt: A steel and wood spiral staircase on a green background
+cardLight: ./images/card-light.jpg
+cardAlt: A steel and wood spiral staircase
 workflowTitle: How it works
 workflow:
   - label: Typology and orientation
