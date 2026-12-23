@@ -93,16 +93,8 @@ python3 scripts/extract_pdf.py source/portfolio-2025.pdf
 
 It writes the pictures in each project's `images/` folder; `index.md` and `texts/` are not touched. Drawings that are now boards come out again as the old version with its text, which the site does not use.
 
-## Publish on GitHub Pages
+## Publish
 
-1. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. Every push to `main` (or to the working branch) runs `.github/workflows/deploy.yml`, which builds and publishes the site at `https://giovannicarlovolpe.com/`.
+The site is published by Cloudflare at `https://giovannicarlovolpe.com/`. Cloudflare is connected to this repository: every push to `main` runs `npm run build`, then `npx wrangler deploy` uploads `dist/` (settings in `wrangler.jsonc`). The domain is registered and managed on Cloudflare too.
 
-### Custom domain
-
-The site is served at `giovannicarlovolpe.com`. The domain is set in **Settings → Pages → Custom domain** (a `CNAME` file is ignored when publishing with Actions).
-
-DNS records at the registrar:
-
-- `giovannicarlovolpe.com`: four `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
-- `www`: a `CNAME` record to `giofox96.github.io`.
+`.github/workflows/deploy.yml` also publishes the site at the old address, `https://giofox96.github.io/website_giofox96/`, until the repository becomes private.

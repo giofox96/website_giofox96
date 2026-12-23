@@ -1,9 +1,13 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// GitHub Pages with a custom domain (Settings > Pages > Custom domain), so the site is served from the root.
+// The site lives at the root of its own domain, built by Cloudflare. The GitHub Actions build
+// still serves the old project address, giofox96.github.io/website_giofox96/.
+const githubPages = process.env.GITHUB_ACTIONS === 'true';
+
 export default defineConfig({
-  site: 'https://giovannicarlovolpe.com',
+  site: githubPages ? 'https://giofox96.github.io' : 'https://giovannicarlovolpe.com',
+  base: githubPages ? '/website_giofox96' : '/',
   trailingSlash: 'always',
   integrations: [sitemap()],
   image: {

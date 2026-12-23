@@ -1,0 +1,9 @@
+{
+  // Cloudflare: static site only, no Worker code. Build with `npm run build`, deploy with `npx wrangler deploy`.
+  "name": "website-giofox96",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
