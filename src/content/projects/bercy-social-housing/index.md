@@ -19,6 +19,7 @@ cover: ./images/cover.jpg
 coverAlt: Aerial view of the renovated freight yard and its sheds along the Seine
 card: ./images/card.jpg
 cardAlt: Section through a timber freight shed with small homes built under its roof
+dot: cover
 gallery:
   - board: analysis
     alt: Paris key map and analysis of uses, transport and green areas around the site

@@ -288,6 +288,7 @@ dialog.lb.zoom .lb-stage img { max-width: none; max-height: none; cursor: grab; 
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 .space-tip, .atlas-tip { position: absolute; z-index: 2; display: grid; gap: 2px; max-width: 280px; padding: 10px 12px; background: var(--ink); color: var(--bg); pointer-events: none; }
 .space-tip strong { font-family: var(--f-display); font-size: 15px; letter-spacing: -.01em; }
+.space-tip p { margin: 0 0 4px; font-family: var(--f-body); font-size: 14px; line-height: 1.4; letter-spacing: 0; }
 .space-tip span { opacity: .75; }
 .space-cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; margin: 0; padding: 10px 16px; border-top: 1px solid var(--line); color: var(--muted); background: var(--surface); }
 .space.is-3d .node { transition: opacity .3s; }

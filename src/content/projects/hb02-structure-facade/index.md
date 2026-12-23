@@ -15,6 +15,8 @@ faculty: Cristóbal Ignacio Burgos Sanhueza, Pablo Antuña Molina, Hari Krishnan
 link: https://blog.iaac.net/structure-facade-team/
 cover: ./images/cover.jpg
 coverAlt: Close-up render of the two diagrid towers and the trussed sky bridge between them, with slabs and cores visible through the steel lattice
+card: ./images/card.jpg
+cardAlt: The white steel diagrid of the tower on a dark background
 workflowTitle: Structural workflow
 workflow:
   - label: Data parsing

@@ -14,6 +14,8 @@ tags: [Urban regeneration, Densification, Public housing, Transport hub]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
 coverAlt: Axonometric drawing of the new blocks and squares in the Tamburi district
+card: ./images/card.jpg
+cardAlt: The colonnade between the new buildings of the Tamburi district
 gallery:
   - board: analysis
     alt: Existing conditions and proposal compared for roads, services, mobility, building types and urban voids

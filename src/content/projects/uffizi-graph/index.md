@@ -18,6 +18,8 @@ link: https://github.com/giofox96/Graph_ML-Giovanni_Carlo_Volpe/tree/main/Assign
 linkLabel: Notebooks and report on GitHub
 cover: ./images/cover.jpg
 coverAlt: Closeness and degree centrality maps of the Uffizi first and second floors, warm colours along the long corridors
+card: ./images/card.jpg
+cardAlt: Floor plan of the Uffizi on a dark background, rooms coloured from blue to yellow by closeness centrality
 workflowTitle: Workflow
 workflow:
   - label: Plan to grid
