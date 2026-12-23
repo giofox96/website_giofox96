@@ -1,0 +1,59 @@
+---
+// The overlay a project opens in on the home page: its video, or its picture, with a short
+// description and a link to the full page. Each project waits in a <template>, so nothing
+// loads until it is opened; without JavaScript the links go straight to the full page.
+import Themed from './Themed.astro';
+import '../styles/peek.css';
+import { allProjects, projectUrl, url } from '../lib';
+
+const projects = await allProjects();
+/** First paragraph of the page text, with Markdown links reduced to their words. */
+const intro = (body = '') => body.trim().split(/\r?\n\s*\r?\n/)[0].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '');
+---
+<dialog class="peek" aria-labelledby="peek-title">
+  <button type="button" class="peek-close" aria-label="Close">×</button>
+  <div class="peek-body"></div>
+</dialog>
+
+{projects.map((p) => {
+  const d = p.data;
+  const video = d.videos[0];
+  // The card picture carries on from the click, unless it is too small to fill the overlay.
+  const card = d.card && d.card.width >= 1200 ? d.card : undefined;
+  const facts = [
+    ['Year', String(d.year)],
+    ['Place', d.location],
+    ['Type', d.type],
+  ].filter(([, v]) => v);
+  return (
+    <template data-peek={projectUrl(p)}>
+      <div class="peek-media">
+        {video
+          ? <video src={url(video.src)} poster={video.poster && url(video.poster)} aria-label={video.caption ?? d.title} controls muted playsinline loop={video.loop} preload="metadata"></video>
+          : <Themed
+              class={card && 'fill'}
+              light={card && d.cardLight}
+              night={card && d.cardDark}
+              dark={card ? undefined : d.coverDark}
+              src={card ?? d.cover}
+              alt={(card && d.cardAlt) ?? d.coverAlt}
+              formats={['avif', 'webp']}
+              fallbackFormat="jpg"
+              widths={[640, 1200, 1800]}
+              sizes="(min-width: 900px) 68vw, 100vw"
+            />}
+      </div>
+      <div class="peek-text">
+        <h2 id="peek-title">{d.title}</h2>
+        <p class="peek-sum">{d.summary}</p>
+        <p>{intro(p.body)}</p>
+        <dl class="facts">{facts.map(([k, v]) => <div><dt class="label">{k}</dt><dd>{v}</dd></div>)}</dl>
+        <a class="btn" href={projectUrl(p)}>Explore the project <span aria-hidden="true">→</span></a>
+      </div>
+    </template>
+  );
+})}
+
+<script>
+  import '../scripts/peek';
+</script>
