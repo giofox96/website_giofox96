@@ -1,4 +1,5 @@
 # Board "analysis". Pictures are in ../images/.
+dark: keep
 ratio: [2, 3]
 items:
   - title: Paris

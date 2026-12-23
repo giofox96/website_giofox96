@@ -1,4 +1,5 @@
 # Board "cores". Pictures are in ../images/.
+dark: keep
 ratio: [1, 1]
 items:
   - image: cores-axo.jpg

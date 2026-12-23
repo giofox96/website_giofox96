@@ -17,6 +17,7 @@ course: Graph Machine Learning
 faculty: Wassim Jabi, Olga Poletkina
 link: https://blog.iaac.net/designing-for-encounter-how-spatial-analysis-reveals-the-social-potential-of-circulation-spaces/
 cover: ./images/cover.jpg
+coverDark: punch
 coverAlt: Closeness, betweenness and degree centrality maps of the Wohnprojekt Wien floors
 card: ./images/card.jpg
 cardAlt: Two Wohnprojekt Wien floors on a dark background, coloured from yellow to red by centrality

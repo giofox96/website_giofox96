@@ -22,12 +22,16 @@ dot: cover
 workflow:
   - label: Building volume
     image: ./images/step-1.jpg
+    dark: flip
   - label: Point population
     image: ./images/step-2.jpg
+    dark: flip
   - label: Icosahedral generation
     image: ./images/step-3.jpg
+    dark: flip
   - label: Structural framing
     image: ./images/step-4.jpg
+    dark: flip
 gallery:
   - image: ./images/dusk.jpg
     alt: The crystalline museum volumes in the quarry meadow under a sky shifting from sunset to starry night

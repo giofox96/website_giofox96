@@ -1,4 +1,5 @@
 # Board "step-4". Pictures are in ../images/.
+dark: keep
 items:
   - text: The features that contribute most are **signals** and **global closeness**.
   - items:

@@ -2,6 +2,7 @@
 ratio: [1, 1]
 items:
   - image: grasshopper-definition.jpg
+    dark: none
     alt: The structural Grasshopper definition, zoomed out
     note: The structural Grasshopper definition.
   - items:

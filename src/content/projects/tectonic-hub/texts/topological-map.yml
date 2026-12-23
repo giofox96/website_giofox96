@@ -1,4 +1,5 @@
 # Board "topological-map". Pictures are in ../images/.
+dark: keep
 cols: 3
 items:
   - title: Ground floor

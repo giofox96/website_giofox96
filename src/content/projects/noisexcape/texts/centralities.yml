@@ -1,4 +1,5 @@
 # Board "centralities". Pictures are in ../images/.
+dark: keep
 cols: 2
 items:
   - image: betweenness.jpg

@@ -1,4 +1,5 @@
 # Board "topology-spreefeld". Pictures are in ../images/.
+dark: keep
 image: spreefeld-topology.jpg
 alt: A Spreefeld floor as a graph of rooms, doors and thresholds
 cols: 3

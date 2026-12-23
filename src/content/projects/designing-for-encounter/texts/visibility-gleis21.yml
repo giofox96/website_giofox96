@@ -22,9 +22,11 @@ items:
   - title: Visibility
     items:
       - image: gleis21-visibility-typical.jpg
+        dark: punch
         label: Typical floor
         alt: Visibility on the typical floor
       - image: gleis21-visibility-ground.jpg
+        dark: punch
         label: Ground floor
         alt: Visibility on the ground floor
     text: Large continuous spaces on the ground floor, except the shops. Apartments of many sizes above.

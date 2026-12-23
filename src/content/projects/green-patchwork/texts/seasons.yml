@@ -1,4 +1,5 @@
 # Board "seasons". Pictures are in ../images/.
+dark: cut
 cols: 4
 items:
   - image: garden-summer.jpg

@@ -1,4 +1,5 @@
 # Board "quasi-brick". Pictures are in ../images/.
+dark: cut
 items:
   - cols: 2
     arrows: true

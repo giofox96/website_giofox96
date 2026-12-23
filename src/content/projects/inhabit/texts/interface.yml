@@ -1,5 +1,6 @@
 # Board "interface". Pictures are in ../images/.
 image: interface.jpg
+dark: none
 alt: The inHabit interface with six numbered areas around a selected plan
 cols: 3
 items:

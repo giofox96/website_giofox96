@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { blockSchema } from './board';
+import { blockSchema, darkField } from './board';
 
 // One folder per project in src/content/projects/<slug>/: index.md is the page, images/
 // holds the pictures and texts/ the text of the boards.
@@ -38,6 +38,8 @@ const projects = defineCollection({
       linkLabel: z.string().default('Full post on the IAAC Blog'),
       cover: image(),
       coverAlt: z.string(),
+      // How the cover turns dark, when it is a drawing; left out, it is the same in both themes.
+      coverDark: darkField,
       // Stronger picture for the home-page card and link previews; left out, the cover is used.
       card: image().optional(),
       cardAlt: z.string().optional(),
@@ -48,11 +50,9 @@ const projects = defineCollection({
       coverFit: z.enum(['cover', 'contain']).optional(),
       // CSS object-position for a cropped cover, e.g. 'top' or '30% 50%'.
       coverPosition: z.string().optional(),
-      // Boards follow the light and dark theme. Left out, they stay on a white sheet in both.
-      themed: z.boolean().default(false),
       workflowTitle: z.string().default('Parametric workflow'),
       workflow: z
-        .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional(), board: z.string().optional() }))
+        .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional(), dark: darkField, board: z.string().optional() }))
         .default([]),
       // Screen recordings and animations, served from public/ (paths without the base).
       // `loop` plays silently on repeat like a GIF; otherwise the video gets controls.
@@ -64,6 +64,8 @@ const projects = defineCollection({
           z.object({
             // Either a picture with its alt text, or the name of a board in texts/.
             image: image().optional(),
+            // For a drawing: how it turns dark. Photos and renders leave it out.
+            dark: darkField,
             alt: z.string().default(''),
             board: z.string().optional(),
             caption: z.string().optional(),

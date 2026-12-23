@@ -1,4 +1,5 @@
 # Board "gnn-scoring". Pictures are in ../images/.
+dark: keep
 cols: 3
 items:
   - title: What was predicted

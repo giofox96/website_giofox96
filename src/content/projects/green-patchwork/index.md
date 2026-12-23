@@ -19,6 +19,7 @@ card: ./images/card.jpg
 cardAlt: Aerial view of the park with rows of trees, a hedge maze and pools
 gallery:
   - image: ./images/masterplan.jpg
+    dark: flip
     alt: Masterplan of the southern coast organised on the Murattiano grid
     caption: Masterplan
     diagram: true
@@ -33,6 +34,7 @@ gallery:
     caption: Vegetable gardens through the seasons
     half: true
   - image: ./images/site-plan.jpg
+    dark: flip
     alt: Site plan of the southern coast of Bari
     caption: Site plan
     half: true

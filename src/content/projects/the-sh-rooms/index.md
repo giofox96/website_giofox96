@@ -16,20 +16,28 @@ coverAlt: Interior of the pavilion, light through the perforated concrete roof d
 workflow:
   - label: Voronoi cells
     image: ./images/step-1.jpg
+    dark: flip
   - label: Catmull-Clark mesh
     image: ./images/step-2.jpg
+    dark: flip
   - label: Form-finding
     image: ./images/step-3.jpg
+    dark: flip
   - label: Smoothing
     image: ./images/step-4.jpg
+    dark: flip
   - label: Inward offset
     image: ./images/step-5.jpg
+    dark: flip
   - label: Hexagons
     image: ./images/step-6.jpg
+    dark: flip
   - label: End blocks
     image: ./images/step-7.jpg
+    dark: flip
   - label: Circular holes
     image: ./images/step-8.jpg
+    dark: flip
 gallery:
   - image: ./images/exterior.jpg
     alt: The pavilion at dusk, its vaulted roof rising from a row of concrete piers
@@ -37,14 +45,17 @@ gallery:
     alt: People walking under the perforated roof
     half: true
   - image: ./images/roof-plan.jpg
+    dark: flip
     alt: Plan of the roof tessellation, ten cells each perforated by circular holes
     caption: Roof plan
     diagram: true
   - image: ./images/elevation.jpg
+    dark: flip
     alt: Elevation of the roof cells resting on their conical supports
     caption: Elevation
     diagram: true
   - image: ./images/elevation-blocks.jpg
+    dark: flip
     alt: Section through the roof, the cut through the perforated shell and its conical supports shown in white
     caption: Section
     diagram: true

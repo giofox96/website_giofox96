@@ -4,12 +4,12 @@ import { boardImage, boardSvg, inline, paragraphs, tint, tintSvg, type BlockData
 import Chart from './Chart.astro';
 import Flow from './Flow.astro';
 
-interface Props { slug: string; block: BlockData; tone?: Tone; }
+interface Props { slug: string; block: BlockData; tone: Tone; }
 const { slug, block: b } = Astro.props;
-const tone = Astro.props.tone && (b.dark ?? Astro.props.tone);
+const tone = b.dark ?? Astro.props.tone;
 const img = b.image ? await boardImage(slug, b.image) : undefined;
 // Two pictures, one per theme; the browser only loads the one that shows.
-const versions = tone === 'flip' || tone === 'keep' ? [{ class: 'on-light' }, { class: 'on-dark', dark: tone }] : [{}];
+const versions = tone === 'none' ? [{}] : [{ class: 'on-light' }, { class: 'on-dark', dark: tone }];
 const svg = b.svg ? tintSvg(await boardSvg(slug, b.svg), tone) : undefined;
 const cols = b.ratio ? b.ratio.length : b.cols ?? 1;
 const template = b.ratio ? b.ratio.map((r) => `minmax(0, ${r}fr)`).join(' ') : `repeat(${cols}, minmax(0, 1fr))`;
@@ -27,7 +27,7 @@ const stops = s && (s.steps
   {b.title && <h4 set:html={inline(b.title)} />}
   {b.text && !under && <div class="bk-text" set:html={paragraphs(b.text)} />}
   {img && (
-    <div class="shot" style={`max-width: ${b.width ? `${b.width}%` : `${img.width}px`}; --ls: ${b.labelSize}cqw`}>
+    <div class:list={['shot', { same: tone === 'none' }]} style={`max-width: ${b.width ? `${b.width}%` : `${img.width}px`}; --ls: ${b.labelSize}cqw`}>
       {versions.map((v) => <Image {...v} src={img} alt={b.alt ?? b.title ?? ''} format="webp" widths={[320, 640, 1200, 2000].filter((w) => w < img.width).concat(Math.min(img.width, 2000))} sizes={cols > 1 ? '50vw' : '(min-width: 1250px) 700px, 100vw'} loading="lazy" />)}
       {b.labels.map((l) => <span class:list={['pin-l', l.align, { vertical: l.vertical, light: l.light }]} style={`left: ${l.x}%; top: ${l.y}%`} set:html={inline(l.text)} />)}
     </div>

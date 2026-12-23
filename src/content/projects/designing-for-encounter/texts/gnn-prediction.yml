@@ -1,4 +1,5 @@
 # Board "gnn-prediction". Pictures are in ../images/.
+dark: keep
 ratio: [1, 1]
 items:
   - image: prediction-graph.jpg

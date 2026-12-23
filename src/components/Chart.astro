@@ -1,7 +1,7 @@
 ---
 import { tint as themed, type BlockData, type Tone } from '../board';
 
-interface Props { chart: NonNullable<BlockData['chart']>; tone?: Tone; }
+interface Props { chart: NonNullable<BlockData['chart']>; tone: Tone; }
 const { chart: c, tone } = Astro.props;
 const paint = (color: string) => themed(color, tone);
 const palette = ['#8E9AFF', '#D98A4E', '#12141C', '#8A93A6'];

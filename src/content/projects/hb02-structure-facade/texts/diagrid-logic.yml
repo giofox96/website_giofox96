@@ -1,4 +1,5 @@
 # Board "diagrid-logic". Pictures are in ../images/.
+dark: keep
 cols: 3
 items:
   - image: curvature.jpg
@@ -20,6 +21,7 @@ items:
     title: Elevation with joints
     text: Dotted lines every 5 m, from 0 to +30 m.
   - image: welded-joint.jpg
+    dark: cut
     alt: Welded plate steel joint
     title: Welded plate steel joint
   - image: cables.jpg
@@ -30,6 +32,7 @@ items:
     title: Cables, elevation
   - items:
       - image: slab-cable-joint.jpg
+        dark: flip
         alt: Joint between diagrid, floor slab and cables
         title: Detail 1, diagrid, slab and cables
       - image: other-tower.jpg

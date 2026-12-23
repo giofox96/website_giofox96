@@ -1,4 +1,5 @@
 # Board "step-5". Pictures are in ../images/.
+dark: punch
 image: aggregation-2.jpg
 alt: Aggregation step 2, modules coloured by programme
 cols: 2

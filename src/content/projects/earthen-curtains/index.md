@@ -52,10 +52,12 @@ gallery:
     caption: First floor
     diagram: true
   - image: ./images/long-section.jpg
+    dark: flip
     alt: Longitudinal section of the market hall with the vaulted roof
     caption: Longitudinal section
     diagram: true
   - image: ./images/cross-section.jpg
+    dark: flip
     alt: Cross section of the market hall
     caption: Cross section
     diagram: true

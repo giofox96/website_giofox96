@@ -1,4 +1,5 @@
 # Board "topology". Pictures are in ../images/.
+dark: keep
 image: wien-topology.jpg
 alt: Typical floor of Wohnprojekt Wien as a graph of rooms, doors and thresholds
 cols: 3

@@ -1,4 +1,5 @@
 # Board "utci". Pictures are in ../images/.
+dark: none
 cols: 2
 items:
   - title: Architecture

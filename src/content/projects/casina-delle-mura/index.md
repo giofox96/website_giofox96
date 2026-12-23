@@ -13,6 +13,7 @@ summary: A ruin among the olive groves, surveyed stone by stone to restore it.
 keywords: [Heritage conservation, Photogrammetry, Adaptive reuse]
 tags: [Photogrammetry, Heritage survey, Restoration, Structural consolidation, Reuse]
 cover: ./images/cover.jpg
+coverDark: cut
 coverAlt: Exploded axonometric of the casina with the walls that would overturn in an earthquake coloured green, blue and red
 card: ./images/card.jpg
 cardAlt: Photogrammetric survey of the stone front of the casina on a dark background
@@ -22,28 +23,35 @@ gallery:
     caption: Site, between town and countryside
     half: true
   - image: ./images/survey.jpg
+    dark: punch
     alt: Two long orthophotos of the main facades, built from photogrammetry
     caption: Photogrammetric survey of the main facades
     half: true
   - image: ./images/phases-elevations.jpg
+    dark: flip
     alt: The same two facades with the masonry coloured by construction phase
     caption: Facades by construction phase, from Phase I (1816) to Phase VI (1960)
     diagram: true
   - image: ./images/survey-side-1.jpg
+    dark: cut
     alt: Orthophoto of a side elevation next to its drawing coloured by construction phase
     half: true
   - image: ./images/survey-side-2.jpg
+    dark: cut
     alt: Orthophoto of the vaulted wing next to its drawing coloured by construction phase
     half: true
   - image: ./images/phases.jpg
+    dark: flip
     alt: Five exploded axonometrics showing how the building grew from a small vaulted block to the present complex
     caption: Growth of the building, Phases I to V
     diagram: true
   - image: ./images/collapses.jpg
+    dark: cut
     alt: Three exploded axonometrics with the walls and vaults at risk of overturning highlighted in colour
     caption: Collapse mechanisms
     half: true
   - image: ./images/consolidations.jpg
+    dark: flip
     alt: Plans with steel ties and ring beams, and elevations with the cracks to be repaired by scuci-cuci marked in yellow
     caption: Consolidations, ties, ring beams and scuci-cuci repairs
     half: true

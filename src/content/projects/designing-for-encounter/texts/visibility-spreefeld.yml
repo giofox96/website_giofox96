@@ -22,9 +22,11 @@ items:
   - title: Visibility
     items:
       - image: spreefeld-visibility-typical.jpg
+        dark: punch
         label: Typical floor
         alt: Visibility on the typical floor
       - image: spreefeld-visibility-ground.jpg
+        dark: punch
         label: Ground floor
         alt: Visibility on the ground floor
     text: The point-load core has low visibility, the multifunctional spaces on the sides the highest.

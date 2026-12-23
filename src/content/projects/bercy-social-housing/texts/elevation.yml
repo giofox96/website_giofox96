@@ -1,4 +1,5 @@
 # Board "elevation". Pictures are in ../images/.
+dark: none
 image: river-section.jpg
 alt: Site section from the Seine to the renovated sheds
 labelSize: 1.05
