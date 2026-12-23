@@ -23,12 +23,15 @@ workflow:
   - label: Form-finding
     text: A relaxed mesh from base points, with Kangaroo.
     image: ./images/step-1.jpg
+    dark: cut
   - label: Stress lines
     text: Principal stress lines traced with Lilypad.
     image: ./images/step-2.jpg
+    dark: flip
   - label: Lattice fill
     text: Body-centred cubic cells, with Crystallon.
     image: ./images/step-3.jpg
+    dark: flip
   - label: Structural analysis
     text: Displacement of the first model.
     board: step-4

@@ -23,26 +23,32 @@ gallery:
     diagram: true
     half: true
   - image: ./images/site-plan.jpg
+    dark: flip
     alt: Site plan of the Tamburi district
     caption: Site plan
     half: true
   - image: ./images/plan-detail.jpg
+    dark: flip
     alt: Plan of the new housing units and porticoes next to a building with a cloister
     diagram: true
   - image: ./images/colonnade.jpg
     alt: Perspective of the colonnade framing a new square
   - image: ./images/axonometric.jpg
+    dark: flip
     alt: Axonometric of the new stepped colonnaded buildings and tower, with an eye-level perspective
     diagram: true
   - image: ./images/elevation-1.jpg
+    dark: flip
     alt: Elevation of the colonnade
     caption: Elevation
     diagram: true
   - image: ./images/plans.jpg
+    dark: flip
     alt: Plans of the colonnade and the squares
     caption: Plans
     diagram: true
   - image: ./images/elevation-2.jpg
+    dark: flip
     alt: Elevation of the new buildings
     caption: Elevation
     diagram: true

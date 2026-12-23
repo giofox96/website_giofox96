@@ -1,4 +1,5 @@
 # Board "step-1". Pictures are in ../images/.
+dark: keep
 cols: 3
 items:
   - image: noise-day.jpg

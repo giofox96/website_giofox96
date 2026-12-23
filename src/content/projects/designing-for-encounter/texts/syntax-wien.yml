@@ -1,4 +1,5 @@
 # Board "syntax-wien". Pictures are in ../images/.
+dark: punch
 cols: 3
 items:
   - title: Closeness
@@ -13,9 +14,11 @@ items:
   - title: Betweenness
     items:
       - image: wien-betweenness-typical.jpg
+        dark: flip
         label: Typical floor
         alt: Betweenness on the typical floor
       - image: wien-betweenness-ground.jpg
+        dark: flip
         label: Ground floor
         alt: Betweenness on the ground floor
     text: The double-loaded corridor works as the central spine, with high potential for social gathering.

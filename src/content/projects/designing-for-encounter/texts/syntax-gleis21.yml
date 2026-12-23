@@ -1,4 +1,5 @@
 # Board "syntax-gleis21". Pictures are in ../images/.
+dark: punch
 cols: 3
 items:
   - title: Closeness
@@ -13,9 +14,11 @@ items:
   - title: Betweenness
     items:
       - image: gleis21-betweenness-typical.jpg
+        dark: flip
         label: Typical floor
         alt: Betweenness on the typical floor
       - image: gleis21-betweenness-ground.jpg
+        dark: flip
         label: Ground floor
         alt: Betweenness on the ground floor
     text: The single-loaded corridor has a clear role as connectivity spine, with high potential for social gathering.

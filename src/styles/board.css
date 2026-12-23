@@ -1,15 +1,12 @@
-/* Boards: slides and annotated drawings as live text. In a themed project they follow the light
-   and dark theme; elsewhere they sit on a white sheet in both, because the pictures cut from
-   white slides have no dark version yet. */
-.board { --sheet: #fff; --grid: #E4E7EE; --soft: #EDEFF3; container-type: inline-size; background: var(--sheet); color: var(--ink); min-width: 0; }
-.board.white {
-  --surface: #fff; --ink: #12141C; --muted: #566074; --line: #C6CCD8; --accent: #8E9AFF; --accent-ink: #12141C; --accent-text: #4650C8; --warm: #D98A4E;
-}
-.board.themed { --sheet: light-dark(#fff, #161924); --grid: light-dark(#E4E7EE, #232837); --soft: light-dark(#EDEFF3, #1E2230); }
-.steps.themed .pic { background: light-dark(#fff, #161924); }
+/* Boards: slides and annotated drawings as live text, on a sheet that follows the theme: white
+   in the light one, like the pictures cut from white slides, and dark in the dark one. */
+.board { --sheet: light-dark(#fff, #161924); --grid: light-dark(#E4E7EE, #232837); --soft: light-dark(#EDEFF3, #1E2230); container-type: inline-size; background: var(--sheet); color: var(--ink); min-width: 0; }
+.steps .pic { background: light-dark(#fff, #161924); }
+/* The sources of a picture shown as `contents` would each take a row of the grid around it. */
+picture > source { display: none; }
 /* A picture with a version per theme; --on-light and --on-dark are set with the theme colours. */
-.board .shot img.on-light { display: var(--on-light); }
-.board .shot img.on-dark { display: var(--on-dark); }
+img.on-light { display: var(--on-light); }
+img.on-dark { display: var(--on-dark); }
 .gallery .board { border: 1px solid var(--line); }
 .board-in { font-size: clamp(12px, 7px + .7cqw, 15px); line-height: 1.45; padding: clamp(14px, 2.4cqw, 30px); }
 .bk { display: grid; gap: .7em; align-content: start; min-width: 0; }
@@ -44,7 +41,9 @@
 .pin-l.center { transform: translate(-50%, -50%); text-align: center; }
 .pin-l.right { transform: translate(-100%, -50%); text-align: right; }
 .pin-l.vertical { writing-mode: vertical-rl; transform: translate(-50%, 0) rotate(180deg); }
-.pin-l.light, .board .pin-l.light strong { color: #fff; }
+/* Over a picture that is the same in both themes, the labels are too. */
+.shot.same .pin-l, .board .shot.same .pin-l strong { color: #12141C; }
+.pin-l.light, .shot.same .pin-l.light, .board .shot.same .pin-l.light strong, .board .pin-l.light strong { color: #fff; }
 .bk-svg { width: 100%; margin-inline: auto; }
 .bk-svg svg { display: block; width: 100%; height: auto; }
 .board svg text { font-family: var(--f-body); }

@@ -22,21 +22,27 @@ workflow:
   - label: Volume definition
     text: The volume sets the boundary of the project.
     image: ./images/step-1.jpg
+    dark: flip
   - label: Courtyard carving
     text: Its centre is removed to make a large courtyard.
     image: ./images/step-2.jpg
+    dark: flip
   - label: Urban axis
     text: A line connects the neighbourhood to the waterfront.
     image: ./images/step-3.jpg
+    dark: flip
   - label: Reuse
     text: The old warehouse turns the courtyard into a raised square.
     image: ./images/step-4.jpg
+    dark: flip
   - label: Elevated pathway
     text: The axis becomes a walkway between old and new.
     image: ./images/step-5.jpg
+    dark: flip
   - label: Climatic shaping
     text: Sun and wind refine height and orientation.
     image: ./images/step-6.jpg
+    dark: keep
 gallery:
   - image: ./images/aerial.jpg
     alt: The mixed-use building with planted terraces above the park
@@ -66,6 +72,7 @@ gallery:
   - image: ./images/waterfront.jpg
     alt: People walking and children playing in the new park, among lawns, trees and timber canopies
   - image: ./images/site-plan.jpg
+    dark: flip
     alt: Site plan of the intervention on the Bronx waterfront
     caption: Site plan
     half: true

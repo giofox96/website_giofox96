@@ -1,4 +1,5 @@
 # Board "distribution-variants". Pictures are in ../images/.
+dark: cut
 image: unit-variants.jpg
 alt: Axonometric of the sheds with each unit coloured by variant
 cols: 3

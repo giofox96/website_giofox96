@@ -14,6 +14,7 @@ course: Integrative Modeling
 faculty: Óscar Herrero, Arnau Pros, Marina Melguizo
 link: https://blog.iaac.net/integrating-parametric-design-and-bim-a-workflow-for-megadiagrid-structural-systems/
 cover: ./images/cover.jpg
+coverDark: flip
 coverAlt: Two Revit axonometrics of the twin-tower megadiagrid, the second with its diagrid members coloured by radius from blue at the top to red at the base
 card: ./images/card.jpg
 cardAlt: The twin-tower megadiagrid on a dark background, members coloured by radius

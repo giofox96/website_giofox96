@@ -1,4 +1,5 @@
 # Board "massing". Pictures are in ../images/.
+dark: punch
 ratio: [3, 2]
 items:
   - image: massing-axo.jpg

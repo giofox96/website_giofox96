@@ -27,9 +27,11 @@ gallery:
   - image: ./images/pavilion.jpg
     alt: Panorama of the garden, from the existing building with its curved roof to the open-air gym and the elliptical canopy, among palms, cacti and agaves
   - image: ./images/views-1.jpg
+    dark: cut
     alt: A visitor with a bicycle on a timber deck by a pergola, and a couple with coffee on a paved plaza among cacti
     half: true
   - image: ./images/views-2.jpg
+    dark: cut
     alt: Views of the pergola, the paths and the planted beds
     half: true
 ---

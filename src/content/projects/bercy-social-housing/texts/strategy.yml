@@ -1,4 +1,5 @@
 # Board "strategy". Pictures are in ../images/.
+dark: none
 image: site-strategy.jpg
 alt: Axonometric of the freight yard with buildings to reuse, green areas and the new paths to the river
 cols: 3

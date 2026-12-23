@@ -18,6 +18,7 @@ course: Data Encoding
 faculty: Gabriella Rossi, Georgios Bekakos
 link: https://blog.iaac.net/noisexcape-can-open-data-help-us-predict-urban-noise/
 cover: ./images/cover.jpg
+coverDark: keep
 coverAlt: Barcelona's street network coloured by betweenness and straightness centrality
 card: ./images/card.jpg
 cardAlt: Barcelona's streets glowing on a dark background, from violet to yellow by straightness centrality

@@ -1,4 +1,5 @@
 # Board "joint". Pictures are in ../images/.
+dark: cut
 image: joint-layers.jpg
 alt: Exploded glulam joint and DLT slab layers
 labelSize: 1.9

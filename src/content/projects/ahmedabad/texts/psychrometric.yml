@@ -1,4 +1,5 @@
 # Board "psychrometric". Pictures are in ../images/.
+dark: keep
 image: psychrometric-plot.jpg
 alt: Psychrometric chart of Ahmedabad with the hours of the year and four comfort strategies
 note: Dry bulb temperature [°C] against humidity ratio [kg water / kg air]. Annual data, hourly. Ahmedabad, IND, IWEC data, time zone 5.5.

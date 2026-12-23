@@ -3,9 +3,11 @@ items:
   - cols: 2
     items:
       - image: node-6.jpg
+        dark: cut
         alt: Spherical node with six members
         title: 6-point node
       - image: node-4.jpg
+        dark: cut
         alt: Spherical node with four members
         title: 4-point node
   - table:

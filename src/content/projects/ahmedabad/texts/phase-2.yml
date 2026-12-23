@@ -1,4 +1,5 @@
 # Board "phase-2". Pictures are in ../images/.
+dark: none
 title: Chosen design result
 stats:
   - {value: '152.51', label: 'kWh/m², average incident radiation'}

@@ -1,4 +1,5 @@
 # Board "step-6". Pictures are in ../images/.
+dark: keep
 ratio: [3, 2]
 items:
   - image: axo-radius.jpg

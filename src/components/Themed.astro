@@ -1,0 +1,11 @@
+---
+// A picture and, with `dark`, its version for the dark theme; the browser loads the one that shows.
+import { Picture } from 'astro:assets';
+import type { ComponentProps } from 'astro/types';
+import type { DarkMode } from '../dark';
+
+type Props = ComponentProps<typeof Picture> & { dark?: DarkMode };
+const { dark, ...props } = Astro.props;
+const versions = dark ? [{ class: 'on-light' }, { class: 'on-dark', dark }] : [{}];
+---
+{versions.map((v) => <Picture {...props} {...v} pictureAttributes={dark ? { style: 'display: contents' } : {}} />)}

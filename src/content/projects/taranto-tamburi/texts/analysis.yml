@@ -1,4 +1,5 @@
 # Board "analysis". Pictures are in ../images/.
+dark: keep
 items:
   - title: Roads
     ratio: [3, 3, 2]
