@@ -13,7 +13,7 @@ team: [Giovanni Carlo Volpe]
 course: Cloud-based Data Management
 faculty: Justyna Szychowska, Chuck Driesler, Sophie Moore
 link: https://blog.iaac.net/ascend-democratizing-parametric-staircase-design-from-web-to-cad/
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: The Ascend web app showing a spiral staircase with its parameter panel
 coverFit: contain
 workflowTitle: How it works
@@ -33,10 +33,10 @@ videos:
     poster: video/ascend-demo.jpg
     caption: Ascend web app demo
 gallery:
-  - image: ./u-shape.jpg
+  - image: ./images/u-shape.jpg
     alt: A U-shaped staircase with timber steps in the Ascend interface
     half: true
-  - image: ./controls.jpg
+  - image: ./images/controls.jpg
     alt: Parameter sliders for rise, width, thickness, handrails and balusters next to a linear staircase
     half: true
 ---

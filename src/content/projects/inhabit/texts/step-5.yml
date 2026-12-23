@@ -1,0 +1,37 @@
+# Board "step-5". Pictures are in ../images/.
+flow:
+  width: 640
+  height: 560
+  w: 118
+  h: 46
+  areas:
+    - {x: 4, y: 78, w: 632, h: 122, label: Understand}
+    - {x: 4, y: 222, w: 632, h: 122, label: Explore}
+    - {x: 4, y: 366, w: 632, h: 122, label: Evaluate}
+  nodes:
+    - {id: s, x: 120, y: 30, title: Start, tone: dark, w: 80, h: 30}
+    - {id: end, x: 500, y: 30, title: End, tone: dashed, w: 80, h: 30}
+    - {id: pre, x: 120, y: 148, title: Pre-process}
+    - {id: rea, x: 330, y: 148, title: Reason, text: LLM, tone: accent}
+    - {id: fin, x: 120, y: 292, title: Find in between, w: 130}
+    - {id: sea, x: 260, y: 292, title: Search, w: 100}
+    - {id: sel, x: 390, y: 292, title: Select, w: 100}
+    - {id: ada, x: 540, y: 292, title: Adapt}
+    - {id: rou, x: 540, y: 436, title: Routine, text: LLM, tone: accent}
+    - {id: day, x: 390, y: 436, title: Daylight, w: 110}
+    - {id: eva, x: 240, y: 436, title: Evaluate, text: LLM, tone: accent, w: 110}
+    - {id: fee, x: 90, y: 526, title: Feedback, text: User, tone: soft, w: 110, h: 42}
+  edges:
+    - {from: s, to: pre}
+    - {from: pre, to: rea}
+    - {from: pre, to: end, sides: tl, dash: true}
+    - {from: rea, to: fin, sides: bt}
+    - {from: rea, to: sea, sides: bt}
+    - {from: sea, to: sel}
+    - {from: fin, to: ada, sides: bb, dash: true}
+    - {from: sel, to: ada}
+    - {from: ada, to: rou}
+    - {from: rou, to: day}
+    - {from: day, to: eva}
+    - {from: eva, to: fee, sides: br}
+    - {from: fee, to: pre, sides: ll}

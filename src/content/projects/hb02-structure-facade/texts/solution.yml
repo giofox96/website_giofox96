@@ -1,0 +1,9 @@
+# Board "solution". Pictures are in ../images/.
+cols: 3
+items:
+  - title: From canvas to cloud
+    text: Scattered data is extracted from Grasshopper and bound to the 3D geometry in Speckle.
+  - title: Automated deliverables
+    text: Downstream teams receive CSV files, spreadsheets and highlights in the Speckle inspector.
+  - title: Working asynchronously
+    text: A real-time issue notifies the team when a new analysed version is ready.

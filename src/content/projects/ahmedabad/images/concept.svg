@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="205 70 780 835" role="img" aria-label="Site concept with the three blocks, the two neighbourhoods, the winds, the road and the river" font-family="Instrument Sans, sans-serif">
+<defs><linearGradient id="amd-site" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D9A0"/><stop offset=".45" stop-color="#B9D6DE"/><stop offset="1" stop-color="#B4D3EC"/></linearGradient></defs>
+<path d="M393,693A261,261 0 1 1 685,276" fill="none" stroke="#E1E5EC" stroke-width="17"/>
+<path d="M844,597A142,142 0 1 1 708,819" fill="none" stroke="#E1E5EC" stroke-width="17"/>
+<path d="M268,392 C300,440 340,505 470,535" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M858,704 C800,640 750,560 640,530" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M268,394 C300,448 340,518 476,538" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M857,702 C800,632 750,554 640,544" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M268,396 C300,456 340,531 482,541" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M856,700 C800,624 750,548 640,558" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M268,398 C300,464 340,544 488,544" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M855,698 C800,616 750,542 640,572" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M268,400 C300,472 340,557 494,547" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M854,696 C800,608 750,536 640,586" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M268,402 C300,480 340,570 500,550" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M853,694 C800,600 750,530 640,600" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M268,404 C300,488 340,583 506,553" fill="none" stroke="#8FA9C4" stroke-opacity=".45" stroke-width="1.6"/>
+<path d="M852,692 C800,592 750,524 640,614" fill="none" stroke="#E58F8F" stroke-opacity=".5" stroke-width="1.6"/>
+<path d="M436,338L588,314L648,712L431,759L380,415L442,382Z" fill="none" stroke="#D97706" stroke-width="3" stroke-dasharray="10 7"/>
+<path d="M453,349L574,332L628,700L445,740L398,421L459,391Z" fill="url(#amd-site)" stroke="#12141C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M459,391C462,372 486,361 512,362C550,364 576,392 573,428C570,476 540,512 494,514C452,514 418,486 416,466C414,446 446,452 456,424C460,412 457,402 459,391Z" fill="#fff" fill-opacity=".6" stroke="#8A93A6" stroke-width="1.5"/>
+<path d="M508,586C506,548 524,520 548,520C580,522 610,580 609,626C608,666 572,664 540,686C512,706 498,716 478,715C452,712 444,672 449,642C456,602 492,616 502,608C508,602 509,596 508,586Z" fill="#fff" fill-opacity=".6" stroke="#8A93A6" stroke-width="1.5"/>
+<path d="M376,528L640,479H735" fill="none" stroke="#8A93A6" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round"/>
+<path d="M392,661L652,599H735" fill="none" stroke="#8A93A6" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round"/>
+<path d="M438,444L666,402H752" fill="none" stroke="#12141C" stroke-width="1.4"/>
+<path d="M508,588L666,557H752" fill="none" stroke="#12141C" stroke-width="1.4"/>
+<path d="M456,688L666,648H752" fill="none" stroke="#12141C" stroke-width="1.4"/>
+<path d="M292,806L845,686L849,704L296,824Z" fill="#9AA1AE"/><path d="M296,835L849,715L849,734L300,853Z" fill="#24495F"/>
+<path d="M294,829L849,709" stroke="#C6CCD8" stroke-width="9" stroke-dasharray="1.5 9"/>
+<text x="498" y="412" font-size="21" fill="#12141C" text-anchor="middle" font-weight="600">40.7%</text>
+<text x="500" y="457" font-size="13" fill="#566074" text-anchor="middle" font-weight="400">h = 3 m, 18 floors</text>
+<text x="552" y="570" font-size="21" fill="#12141C" text-anchor="middle" font-weight="600">36.6%</text>
+<text x="556" y="606" font-size="12" fill="#566074" text-anchor="middle" font-weight="400">h = 3 m, 7 floors</text>
+<text x="500" y="668" font-size="21" fill="#12141C" text-anchor="middle" font-weight="600">22.7%</text>
+<text x="514" y="703" font-size="12" fill="#566074" text-anchor="middle" font-weight="400">h = 4 m, 3 floors</text>
+<text x="752" y="395" font-size="17" fill="#12141C" text-anchor="end" font-weight="600">Residential block</text>
+<text x="752" y="550" font-size="17" fill="#12141C" text-anchor="end" font-weight="600">Office block</text>
+<text x="752" y="641" font-size="17" fill="#12141C" text-anchor="end" font-weight="600">Commercial block</text>
+<text x="735" y="470" font-size="16" fill="#566074" text-anchor="end" font-weight="400">Private</text>
+<text x="735" y="592" font-size="16" fill="#566074" text-anchor="end" font-weight="400">Public</text>
+<text x="535" y="292" font-size="21" fill="#566074" text-anchor="middle" font-weight="600" transform="rotate(-8.5 535 292)">Residential neighbourhood</text>
+<text x="815" y="786" font-size="19" fill="#566074" text-anchor="middle" font-weight="600" transform="rotate(-12 815 786)">Commercial neighbourhood</text>
+<text x="845" y="701" font-size="13" fill="#fff" text-anchor="end" font-weight="500" transform="rotate(-12 845 701)">Main road</text>
+<text x="846" y="729" font-size="13" fill="#fff" text-anchor="end" font-weight="500" transform="rotate(-12 846 729)">Sabarmati River</text>
+<text x="222" y="884" font-size="16" fill="#566074" text-anchor="start" font-weight="400" transform="rotate(-12 222 884)">Public waterfront</text>
+<text x="366" y="420" font-size="16" fill="#566074" text-anchor="end" font-weight="400">Summer</text>
+<text x="366" y="440" font-size="16" fill="#566074" text-anchor="end" font-weight="400">monsoon wind</text>
+<text x="372" y="461" font-size="1" fill="#12141C" text-anchor="start" font-weight="400"></text>
+<text x="872" y="688" font-size="16" fill="#566074" text-anchor="start" font-weight="400">Winter</text>
+<text x="872" y="708" font-size="16" fill="#566074" text-anchor="start" font-weight="400">dry wind</text>
+<text x="844" y="96" font-size="16" fill="#566074" text-anchor="end" font-weight="400">Temperature fluctuates between</text>
+<text x="844" y="117" font-size="16" fill="#566074" text-anchor="end" font-weight="400">45 and 20 °C over the year</text>
+<path d="M822,128H846V594" fill="none" stroke="#C6CCD8" stroke-width="2"/>
+</svg>

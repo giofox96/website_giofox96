@@ -1,0 +1,22 @@
+# Board "street-network". Pictures are in ../images/.
+cols: 2
+items:
+  - image: road-category.jpg
+    alt: Barcelona streets coloured by road category
+    title: Road category
+    legend:
+      - {color: '#d8d840', label: 1 Trunk, shape: line}
+      - {color: '#e8a060', label: 2 Primary, shape: line}
+      - {color: '#cc6677', label: 3 Secondary, shape: line}
+      - {color: '#9a3fa0', label: 4 Tertiary, shape: line}
+      - {color: '#5a1fa8', label: 5 Residential, shape: line}
+      - {color: '#1a1090', label: 6 Living street, shape: line}
+  - image: total-width.jpg
+    alt: Barcelona streets coloured by total width
+    title: Total width, building to building
+    text: It relates to traffic capacity, speed and how sound spreads.
+    scale:
+      title: m
+      colors: ['#0d0887', '#7e03a8', '#cc4778', '#f89540', '#f0f921']
+      ticks: ['0', '25', '50']
+note: Tunnels are removed as outliers.

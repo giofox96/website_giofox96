@@ -1,0 +1,17 @@
+# Board "conclusions". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Achievements
+    list:
+      - Distance to road categories and centralities raise accuracy in Barcelona from 0.49 to 0.70
+      - Four models, for regression and classification
+      - Ablation and SHAP show the most important features
+      - Deployed in five cities
+  - title: Limitations
+    list:
+      - The dataset is from 2017
+      - More features raise accuracy but also overfitting
+      - Noise depends on density, mobility and culture, so deployment in other cities is less accurate
+      - No real outliers could be identified, apart from tunnels
+  - title: Next steps
+    list: [Traffic-related features, Direct noise measurements instead of open data, 'Graph neural networks, to model streets as a connected network']

@@ -1,0 +1,30 @@
+# Board "workflow-revised". Pictures are in ../images/.
+cols: 3
+items:
+  - label: '1'
+    title: Base geometry
+    text: Primary curves and roof mesh. **Shorter cantilevers.**
+  - label: '2'
+    title: Column bases
+    text: Mesh faces extracted as support points for the pillars. **More pillars.**
+  - label: '3'
+    title: Column positions
+    text: Position and scale of the bases.
+  - label: '4'
+    title: Mesh relaxation
+    text: Form finding with Kangaroo.
+  - label: '5'
+    title: Shell analysis, stress lines
+    text: Alpaca4d and Lilypad.
+  - label: '6'
+    title: Mesh offset
+    text: Quad remesh guided by the principal stress lines, offset by the displacement of the points.
+  - label: '7'
+    title: Lattice generation
+    text: Crystallon.
+  - label: '8'
+    title: Structural analysis
+    text: Final analysis with Alpaca4d, data extracted.
+  - label: '9'
+    title: Optimisation
+    text: The mesh offset changes to reduce utilisation. **Overused elements in the roof boundary loop removed.**

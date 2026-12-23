@@ -1,0 +1,22 @@
+# Board "user-workflow". Pictures are in ../images/.
+items:
+  - ratio: [1, 4]
+    items:
+      - title: 1 Commit
+      - text: The architect updates Grasshopper and hits Publish.
+  - ratio: [1, 4]
+    items:
+      - title: 2 Process
+      - text: Speckle Automate extracts the properties and runs the Python script.
+  - ratio: [1, 4]
+    items:
+      - title: 3 Generate
+      - text: CSV schedules and visual heatmaps are created in the cloud.
+  - ratio: [1, 4]
+    items:
+      - title: 4 Notify
+      - text: A Speckle issue is opened inside the model.
+  - ratio: [1, 4]
+    items:
+      - title: 5 Analyse
+      - text: Teams read the results in the browser, without local software.

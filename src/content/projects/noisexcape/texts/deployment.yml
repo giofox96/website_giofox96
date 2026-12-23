@@ -1,0 +1,9 @@
+# Board "deployment". Pictures are in ../images/.
+image: error-map.jpg
+alt: Map of Barcelona with the daytime prediction error of each street segment
+scale:
+  title: Predicted minus true noise class, daytime
+  colors: ['#8c510a', '#dfc27d', '#f5f5f5', '#80b1d3', '#2b5fa8']
+  ticks: [−2, −1, '0', '+1', '+2']
+text: Misclassified segments are spread all over the city.
+note: Map data © OpenStreetMap contributors.

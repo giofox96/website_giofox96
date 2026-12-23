@@ -1,0 +1,15 @@
+# Board "lattice-data". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - image: lattice-model.jpg
+    alt: Lattice model of the pavilion with its supports
+  - table:
+      rows:
+        - ['**Material**', Glass-reinforced recycled PET]
+        - [E, 9.47 GPa]
+        - [G, '3.642 GPa, assuming isotropic behaviour from E and ν']
+        - [ν, '0.30']
+        - [ρ, 1710 kg/m³]
+        - ['**Supports**', '138, fixed at ground level']
+        - ['**Loads**', "Gravity 9.81 m/s²\nWind 0.08 kN/m², one direction, as nodal loads"]
+        - ['**Lattice**', 'Body-centred cubic, circular hollow section, diameter 5 mm, thickness 2.5 mm']

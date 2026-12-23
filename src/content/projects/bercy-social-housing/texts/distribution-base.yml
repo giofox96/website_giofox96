@@ -1,0 +1,13 @@
+# Board "distribution-base". Pictures are in ../images/.
+image: base-types.jpg
+alt: Axonometric of the sheds with each unit coloured by base type
+cols: 3
+items:
+  - legend:
+      - {color: '#f9ae1b', label: Room, shape: square, value: '59 units, 36%'}
+      - {color: '#7ec242', label: Studio, shape: square, value: '32 units, 20%'}
+  - legend:
+      - {color: '#11a3a0', label: T1, shape: square, value: '28 units, 17%'}
+      - {color: '#d5dc3c', label: T2, shape: square, value: '24 units, 15%'}
+  - legend:
+      - {color: '#ee3350', label: T3, shape: square, value: '19 units, 12%'}

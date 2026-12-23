@@ -1,0 +1,23 @@
+# Board "context". Pictures are in ../images/.
+ratio: [2, 3, 3]
+items:
+  - title: Megadiagrid structure
+    list: [Megadiagrid as the primary structural frame, Parametric structure generated in Grasshopper, Structural logic embedded in the geometry]
+  - image: iteration-1.jpg
+    width: 80
+    alt: First iteration of the megadiagrid
+    title: Iteration 1
+    table:
+      rows:
+        - [CFAR, 97%]
+        - [SER, 0.30‰]
+        - [MUI, 1091 kg/m²]
+  - image: iteration-2.jpg
+    width: 80
+    alt: Second iteration of the megadiagrid
+    title: Iteration 2
+    table:
+      rows:
+        - [CFAR, 98.9%]
+        - [SER, 0.36‰]
+        - [MUI, 863 kg/m²]

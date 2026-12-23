@@ -1,0 +1,30 @@
+# Board "syntax-wien". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Closeness
+    items:
+      - image: wien-closeness-typical.jpg
+        label: Typical floor
+        alt: Closeness on the typical floor
+      - image: wien-closeness-ground.jpg
+        label: Ground floor
+        alt: Closeness on the ground floor
+    text: '**Circulation** is the heart of the building. The **double-loaded corridor** creates a radial centrality.'
+  - title: Betweenness
+    items:
+      - image: wien-betweenness-typical.jpg
+        label: Typical floor
+        alt: Betweenness on the typical floor
+      - image: wien-betweenness-ground.jpg
+        label: Ground floor
+        alt: Betweenness on the ground floor
+    text: The double-loaded corridor works as the central spine, with high potential for social gathering.
+  - title: Degree
+    items:
+      - image: wien-degree-typical.jpg
+        label: Typical floor
+        alt: Degree on the typical floor
+      - image: wien-degree-ground.jpg
+        label: Ground floor
+        alt: Degree on the ground floor
+    text: All communal areas are well connected. Apartments next to the staircase have privileged connectivity.

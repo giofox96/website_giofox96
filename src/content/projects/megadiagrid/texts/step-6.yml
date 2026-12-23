@@ -1,0 +1,12 @@
+# Board "step-6". Pictures are in ../images/.
+ratio: [3, 2]
+items:
+  - image: axo-radius.jpg
+    alt: Megadiagrid with members coloured by radius
+  - title: Member radius
+    legend:
+      - {color: '#0b5fe8', label: 400–600 mm, shape: square}
+      - {color: '#12c06a', label: 600–850 mm, shape: square}
+      - {color: '#ffc400', label: 850–1100 mm, shape: square}
+      - {color: '#ff8400', label: 1100–1350 mm, shape: square}
+      - {color: '#e02a0a', label: 1350–1500 mm, shape: square}

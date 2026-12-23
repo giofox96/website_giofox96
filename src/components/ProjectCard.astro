@@ -1,5 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
+import { getEntry } from 'astro:content';
+import { boardImage, firstImage } from '../board';
 import profile from '../data/profile.json';
 import { collaborators, projectUrl, type Project } from '../lib';
 
@@ -11,6 +13,14 @@ const { project, lead = false } = Astro.props;
 const d = project.data;
 const meta = [d.type, d.context, d.location, String(d.year)].filter(Boolean);
 const wide = d.highlight;
+// A step drawn as a board is represented by its first picture; one
+// without pictures (a table, a chart) gets no thumbnail.
+const thumbs = await Promise.all(d.workflow.map(async (s) => {
+  if (s.image) return s.image;
+  const board = s.board && (await getEntry('boards', `${project.id}/${s.board}`));
+  const name = board && firstImage(board.data);
+  return name ? boardImage(project.id, name) : undefined;
+}));
 const team = collaborators(d.team, profile.name);
 // Wide cards sit beside their text, so their frame follows the cover's own shape (within
 // limits). Grid cards share a row and keep 4:3; a cover far from that is shown whole
@@ -46,10 +56,10 @@ const thumbStyle = [
   <p>{d.summary}</p>
   {lead && d.workflow.length > 0 && (
     <>
-      {d.workflow.some((s) => s.image) && <ol class="flow" aria-hidden="true">
-        {d.workflow.map((s, i) => (
+      {thumbs.some(Boolean) && <ol class="flow" aria-hidden="true">
+        {thumbs.map((t, i) => t && (
           <li>
-            {s.image && <Picture src={s.image} alt="" formats={['webp']} fallbackFormat="jpg" widths={[120, 240]} sizes="64px" loading="lazy" />}
+            <Picture src={t} alt="" formats={['webp']} fallbackFormat="jpg" widths={[120, 240]} sizes="64px" loading="lazy" />
             <span>{i + 1}</span>
           </li>
         ))}

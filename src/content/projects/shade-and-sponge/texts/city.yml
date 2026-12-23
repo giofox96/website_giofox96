@@ -1,0 +1,21 @@
+# Board "city". Pictures are in ../images/.
+ratio: [3, 2]
+items:
+  - image: city-gain.jpg
+    alt: Neighbourhoods of Barcelona coloured by the gain in summer shade
+    scale:
+      title: Gain over city practice, percentage points of summer shade
+      colors: ['#dfe6df', '#8aa88c', '#3c6640']
+      ticks: ['0', '3.7']
+    legend:
+      - {color: '#9a7420', label: Below city practice (1), shape: square}
+      - {color: '#a08070', label: 'No planes, trees only added (3)', shape: square}
+      - {color: '#d8d6cf', label: All planes kept (1), shape: square}
+  - stats:
+      - {value: 68 of 69, label: neighbourhoods where the method wins}
+    table:
+      head: [Whole city, Method, City practice]
+      rows:
+        - ['Summer shade, % of today', '103', '101']
+        - ['Winter shade, % of today', '103', '106']
+        - [Effective species, '17.8', '17.5']

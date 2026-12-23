@@ -1,0 +1,74 @@
+# Board "units-variants". Pictures are in ../images/.
+items:
+  - title: Spatial modules
+    cols: 4
+    items:
+      - image: module-double.jpg
+        alt: Plan of the module, double bedroom
+        width: 70
+        title: Double bedroom, 12 m²
+      - image: module-couple.jpg
+        alt: Plan of the module, couple bedroom
+        width: 76
+        title: Couple bedroom, 12 m²
+      - image: module-stairs.jpg
+        alt: Plan of the module, staircase
+        width: 28
+        title: Staircase, 4 m²
+      - image: module-living.jpg
+        alt: Plan of the module, living room
+        width: 74
+        title: Living room, 12 m²
+  - title: Units and their variations
+    cols: 3
+    items:
+      - label: C3
+        title: T1, two floors, 32 m²
+        items:
+          - image: unit-c3.jpg
+            width: 62
+            alt: Volume of unit C3
+          - image: plan-c3-1.jpg
+            alt: Plan of unit C3
+          - image: plan-c3-2.jpg
+            alt: Plan of unit C3
+      - label: D1
+        title: T2, 36 m²
+        items:
+          - image: unit-d1.jpg
+            width: 62
+            alt: Volume of unit D1
+          - image: plan-d1-1.jpg
+            alt: Plan of unit D1
+          - image: plan-d1-2.jpg
+            alt: Plan of unit D1
+      - label: D2
+        title: T2, two floors, 40 m²
+        items:
+          - image: unit-d2.jpg
+            width: 62
+            alt: Volume of unit D2
+          - image: plan-d2-1.jpg
+            alt: Plan of unit D2
+          - image: plan-d2-2.jpg
+            alt: Plan of unit D2
+      - label: E1
+        title: T3, 36 m²
+        items:
+          - image: unit-e1.jpg
+            width: 62
+            alt: Volume of unit E1
+          - image: plan-e1-1.jpg
+            alt: Plan of unit E1
+          - image: plan-e1-2.jpg
+            alt: Plan of unit E1
+      - label: E2
+        title: T3, two floors, 48 m²
+        items:
+          - image: unit-e2.jpg
+            width: 62
+            alt: Volume of unit E2
+          - image: plan-e2-1.jpg
+            alt: Plan of unit E2
+          - image: plan-e2-2.jpg
+            alt: Plan of unit E2

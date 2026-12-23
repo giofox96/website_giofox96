@@ -1,0 +1,12 @@
+# Board "step-2". Pictures are in ../images/.
+cols: 2
+items:
+  - image: closeness-global.jpg
+    alt: Barcelona streets coloured by global closeness
+    title: Closeness, global
+    text: Central areas minimise travel effort, so they attract more activity and traffic and raise the baseline noise.
+  - image: closeness-400.jpg
+    alt: Barcelona streets coloured by closeness within 400 m
+    title: Closeness, 400 m
+    text: Captures local movement and circulation, which explain fine-grained variation.
+note: Colours follow quantiles, not the real scale.

@@ -1,0 +1,14 @@
+# Board "pca". Pictures are in ../images/.
+chart:
+  kind: columns
+  height: 340
+  categories: [PC1, PC2, PC3, PC4, PC5, PC6, PC7, PC8, PC9, PC10, PC11, PC12, PC13, PC14, PC15, PC16, PC17, PC18]
+  series:
+    - {name: Individual, values: [0.23, 0.158, 0.092, 0.087, 0.078, 0.059, 0.048, 0.037, 0.035, 0.031, 0.026, 0.024, 0.021, 0.013, 0.01, 0.004, 0.003, 0.002]}
+    - {name: Cumulative, line: true, values: [0.235, 0.395, 0.488, 0.576, 0.655, 0.718, 0.767, 0.807, 0.845, 0.88, 0.908, 0.934, 0.958, 0.972, 0.983, 0.989, 0.995, 1]}
+  y: {min: 0, max: 1, ticks: [0, 0.2, 0.4, 0.6, 0.8, 1], label: Explained variance ratio}
+  guides:
+    - {x: PC2, label: Elbow}
+legend:
+  - {color: '#2B3BFF', label: Individual, shape: square}
+  - {color: '#D97706', label: Cumulative, shape: line}

@@ -1,0 +1,15 @@
+# Board "step-5". Pictures are in ../images/.
+image: displacement-final.jpg
+width: 70
+alt: Optimised model coloured by displacement
+scale:
+  title: Displacement, m
+  colors: ['#7a3fa0', '#3b6fe0', '#35c8d8', '#7fe08a', '#f0a040']
+  ticks: ['0', '0.08']
+table:
+  head: ['', First, Optimised]
+  rows:
+    - [Maximum displacement, 400 mm, '**83 mm**']
+    - [Total mass, 254 kg, '**213 kg**']
+    - [Elements, '67,745', '**45,470**']
+    - [Total length, '7,562 m', '**6,328 m**']

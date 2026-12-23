@@ -184,7 +184,7 @@ footer.foot { margin-top: clamp(48px, 8vw, 96px); border-top: 1px solid var(--li
 .facts dd { margin: 0; font-size: 15px; }
 .steps { list-style: none; margin: 0; padding: 0 1px 1px 0; display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 0; }
 /* Every step draws its own frame and overlaps its neighbours by 1px, so a short last row stays closed. */
-.steps li { display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--line); margin: 0 -1px -1px 0; min-width: 0; }
+.steps > li { display: grid; grid-template-rows: auto 1fr; border: 1px solid var(--line); margin: 0 -1px -1px 0; min-width: 0; }
 @media (max-width: 900px) { .steps { grid-template-columns: repeat(min(var(--cols, 4), 3), minmax(0, 1fr)); } .steps.pics { grid-template-columns: repeat(min(var(--cols, 2), 2), minmax(0, 1fr)); } }
 @media (max-width: 560px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .steps.pics { grid-template-columns: minmax(0, 1fr); } }
 /* The picture is shown whole, never cropped, and never blown up past its own size. */
@@ -193,8 +193,8 @@ footer.foot { margin-top: clamp(48px, 8vw, 96px); border-top: 1px solid var(--li
 .steps .pic img { max-width: 100%; max-height: 100%; width: auto; height: auto; min-height: 0; object-fit: contain; }
 .steps .txt { padding: 12px 14px 16px; display: grid; gap: 4px; align-content: start; }
 .steps .txt .label { color: var(--accent); }
-.steps h3 { font-size: 1.05rem; }
-.steps p { margin: 0; font-size: 14px; color: var(--muted); }
+.steps .txt h3 { font-size: 1.05rem; }
+.steps .txt p { margin: 0; font-size: 14px; color: var(--muted); }
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
 .gallery figure { margin: 0; grid-column: 1 / -1; display: grid; gap: 8px; align-content: start; }
 .gallery figure.half { grid-column: auto; }

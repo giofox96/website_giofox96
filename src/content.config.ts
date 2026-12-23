@@ -1,8 +1,10 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { blockSchema } from './board';
 
-// One folder per project: src/content/projects/<slug>/index.md plus its images.
+// One folder per project in src/content/projects/<slug>/: index.md is the page, images/
+// holds the pictures and texts/ the text of the boards.
 const projects = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/projects', generateId: ({ entry }) => entry.split('/')[0] }),
   schema: ({ image }) =>
@@ -40,7 +42,7 @@ const projects = defineCollection({
       coverPosition: z.string().optional(),
       workflowTitle: z.string().default('Parametric workflow'),
       workflow: z
-        .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional() }))
+        .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional(), board: z.string().optional() }))
         .default([]),
       // Screen recordings and animations, served from public/ (paths without the base).
       // `loop` plays silently on repeat like a GIF; otherwise the video gets controls.
@@ -50,15 +52,27 @@ const projects = defineCollection({
       gallery: z
         .array(
           z.object({
-            image: image(),
-            alt: z.string(),
+            // Either a picture with its alt text, or the name of a board in texts/.
+            image: image().optional(),
+            alt: z.string().default(''),
+            board: z.string().optional(),
             caption: z.string().optional(),
             half: z.boolean().default(false),
             diagram: z.boolean().default(false),
-          }),
+          }).refine((g) => g.board || (g.image && g.alt), 'A gallery item needs a board, or an image with its alt text'),
         )
         .default([]),
     }),
 });
 
-export const collections = { projects };
+// Slides and annotated drawings as live text: texts/<board>.yml, id "<slug>/<board>".
+const boards = defineCollection({
+  loader: glob({
+    pattern: '*/texts/*.yml',
+    base: './src/content/projects',
+    generateId: ({ entry }) => entry.replace('/texts/', '/').replace(/\.yml$/, ''),
+  }),
+  schema: blockSchema,
+});
+
+export const collections = { projects, boards };

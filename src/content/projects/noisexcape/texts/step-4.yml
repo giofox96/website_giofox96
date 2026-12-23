@@ -1,0 +1,38 @@
+# Board "step-4". Pictures are in ../images/.
+items:
+  - text: The features that contribute most are **signals** and **global closeness**.
+  - items:
+      - image: shap-summary.jpg
+        alt: SHAP summary plot, one row of points per feature
+        labelSize: 2.3
+        labels:
+          - {x: 31.2, y: 5.1, text: signals, align: right}
+          - {x: 31.2, y: 10.2, text: 'closeness, global', align: right}
+          - {x: 31.2, y: 15.2, text: betweenness, align: right}
+          - {x: 31.2, y: 20.2, text: straightness, align: right}
+          - {x: 31.2, y: 25.2, text: distance to primary, align: right}
+          - {x: 31.2, y: 30.2, text: road category, align: right}
+          - {x: 31.2, y: 35.2, text: distance to secondary, align: right}
+          - {x: 31.2, y: 40.3, text: distance to tertiary, align: right}
+          - {x: 31.2, y: 45.3, text: width, align: right}
+          - {x: 31.2, y: 50.3, text: distance to trunk, align: right}
+          - {x: 31.2, y: 55.3, text: points of interest, align: right}
+          - {x: 31.2, y: 60.3, text: 'closeness, 400 m', align: right}
+          - {x: 31.2, y: 65.4, text: transport, align: right}
+          - {x: 31.2, y: 70.4, text: distance to residential, align: right}
+          - {x: 31.2, y: 75.4, text: distance to living street, align: right}
+          - {x: 31.2, y: 80.4, text: green, align: right}
+          - {x: 31.2, y: 85.4, text: industrial, align: right}
+          - {x: 31.2, y: 90.5, text: commercial, align: right}
+          - {x: 35.6, y: 97.1, text: −8, align: center}
+          - {x: 45.6, y: 97.1, text: −6, align: center}
+          - {x: 55.5, y: 97.1, text: −4, align: center}
+          - {x: 65.4, y: 97.1, text: −2, align: center}
+          - {x: 75.4, y: 97.1, text: '0', align: center}
+          - {x: 85.3, y: 97.1, text: '2', align: center}
+          - {x: 95.3, y: 97.1, text: '4', align: center}
+        note: SHAP value, impact on the prediction in dB.
+        scale:
+          title: Feature value, low to high
+          colors: ['#440154', '#3b528b', '#21918c', '#5ec962', '#fde725']
+          ticks: [low, high]

@@ -1,0 +1,24 @@
+# Board "pipeline". Pictures are in ../images/.
+flow:
+  width: 980
+  height: 300
+  w: 140
+  nodes:
+    - {id: a, x: 80, y: 40, title: Noise data}
+    - {id: b, x: 80, y: 110, title: Street network}
+    - {id: c, x: 80, y: 180, title: OSM points}
+    - {id: d, x: 80, y: 250, title: Land use}
+    - {id: p, x: 285, y: 145, title: Preprocessing}
+    - {id: f, x: 480, y: 145, title: Feature table, text: 'EDA, PCA', w: 150, h: 56}
+    - {id: m, x: 680, y: 145, title: Model training, tone: accent, w: 150, h: 56}
+    - {id: l, x: 680, y: 255, title: "Ablation study\nSHAP", tone: soft, w: 150, h: 52}
+    - {id: z, x: 890, y: 145, title: Deployment, tone: dark, w: 140}
+  edges:
+    - {from: a, to: p, sides: rl}
+    - {from: b, to: p, sides: rl}
+    - {from: c, to: p, sides: rl}
+    - {from: d, to: p, sides: rl}
+    - {from: p, to: f}
+    - {from: f, to: m}
+    - {from: m, to: l, both: true}
+    - {from: m, to: z}

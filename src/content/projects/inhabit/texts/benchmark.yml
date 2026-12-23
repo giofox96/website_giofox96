@@ -1,0 +1,34 @@
+# Board "benchmark". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Qwen3
+    text: Cloudflare
+    stats:
+      - {value: 118 s, label: per run}
+    chart:
+      kind: radar
+      axes: ["Pets as\nhousehold", "Room\nextraction", "Routine\npersonas", Layout fit, "Routine\nintegration", "Evaluation\ndepth"]
+      max: 5
+      series:
+        - {color: '#8A93A6', values: [0, 2, 0, 0, 2, 2]}
+  - title: Gemini 2.5 Flash
+    text: Google
+    stats:
+      - {value: 28 s, label: per run}
+    chart:
+      kind: radar
+      axes: ["Pets as\nhousehold", "Room\nextraction", "Routine\npersonas", Layout fit, "Routine\nintegration", "Evaluation\ndepth"]
+      max: 5
+      series:
+        - {color: '#D97706', values: [2, 3, 4, 4, 3, 4]}
+  - title: Claude Haiku 4.5
+    text: Anthropic
+    stats:
+      - {value: 9 s, label: per run}
+    chart:
+      kind: radar
+      axes: ["Pets as\nhousehold", "Room\nextraction", "Routine\npersonas", Layout fit, "Routine\nintegration", "Evaluation\ndepth"]
+      max: 5
+      series:
+        - {color: '#2B3BFF', values: [4, 4, 3, 4, 4, 4]}
+note: Rings go from 0 at the centre to 5 at the edge.

@@ -1,0 +1,5 @@
+# Board "step-2". Pictures are in ../images/.
+image: grid-path.jpg
+alt: Shortest path from a start to an end point on the grid
+title: Inputs
+list: ['Start point, S', 'End point, E']

@@ -15,31 +15,31 @@ team: [Elena Corio, Eva Vasileska, Giovanni Carlo Volpe]
 course: ACESD Studio
 faculty: Lucia Leva Fuentes, James McBennett, Laukik Lad
 link: https://blog.iaac.net/150399-2/
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: The cultural hub lit from inside on a dark winter morning at the Old Harbour
 workflowTitle: Computational workflow
 workflow:
   - label: Topology grid
     text: Modules scaled and oriented toward the prevailing wind or along the site's longest axis.
-    image: ./step-1.jpg
+    board: step-1
   - label: Shortest path
     text: The shortest path between two grid points along the topological graph.
-    image: ./step-2.jpg
+    board: step-2
   - label: Cores
     text: Cores placed along the path, within the fire-safety travel distance.
-    image: ./step-3.jpg
+    board: step-3
   - label: First aggregation
     text: The ground floor grows around the cores with WASP.
-    image: ./step-4.jpg
+    board: step-4
   - label: Second aggregation
     text: The building grows floor by floor in a controlled loop.
-    image: ./step-5.jpg
+    board: step-5
   - label: Third aggregation
     text: The last step completes the overall volume.
-    image: ./step-6.jpg
+    board: step-6
   - label: Wind optimisation
     text: Evolutionary optimisation picks the pair of grid points whose footprint gives the best pedestrian wind comfort and built area.
-    image: ./step-7.jpg
+    board: step-7
 videos:
   - src: video/tectonic-hub-aggregation.mp4
     poster: video/tectonic-hub-aggregation.jpg
@@ -50,49 +50,47 @@ videos:
     caption: Sectional cut through the aggregated hub
     loop: true
 gallery:
-  - image: ./topological-map.jpg
+  - board: topological-map
     alt: Topological map of public, semi-private, support, event and core modules by floor
     caption: Topological map
     diagram: true
-    half: true
-  - image: ./quasi-brick.jpg
+  - board: quasi-brick
     alt: Rationalisation of the twelve-sided quasi-brick module
     caption: Rationalising the quasi-brick
     diagram: true
-    half: true
-  - image: ./kit-of-parts.jpg
+  - board: kit-of-parts
     alt: Kit of parts with the five module families and their aggregation rules
     caption: Kit of parts and aggregation rules
     diagram: true
-  - image: ./workflow.jpg
+  - board: workflow
     alt: Computational workflow from site boundary and topological graph to aggregations, facade and structure
     caption: Computational workflow
     diagram: true
-  - image: ./massing.jpg
+  - board: massing
     alt: Aggregated massing for the Old Harbour site with programme distribution
     caption: Old Harbour massing
     diagram: true
-  - image: ./facade.jpg
+  - board: facade
     alt: Material palette of turbine-integrated panels, clear and filtered glass, basalt and green roof, with the turbines' estimated energy yield
     caption: Material palette and turbine-integrated panels
     diagram: true
-  - image: ./structure.jpg
+  - board: structure
     alt: Structure with concrete core, timber CLT slabs and steel bracing
     caption: Structure
     diagram: true
-  - image: ./plans.jpg
+  - board: plans
     alt: Floor plans of the aggregated building
     caption: Floor plans
     diagram: true
-  - image: ./aurora.jpg
+  - image: ./images/aurora.jpg
     alt: The hub under the aurora borealis
     caption: AI-enhanced render
     half: true
-  - image: ./snow.jpg
+  - image: ./images/snow.jpg
     alt: The hub in the snow at the Old Harbour
     caption: AI-enhanced render
     half: true
-  - image: ./midnight-sun.jpg
+  - image: ./images/midnight-sun.jpg
     alt: The hub on the waterfront under the midnight sun
     caption: AI-enhanced render
 ---

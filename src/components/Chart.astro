@@ -1,0 +1,106 @@
+---
+import type { BlockData } from '../board';
+
+interface Props { chart: NonNullable<BlockData['chart']>; }
+const { chart: c } = Astro.props;
+const palette = ['#2B3BFF', '#D97706', '#12141C', '#8A93A6'];
+const tint = (i: number) => c.series[i]?.color ?? palette[i % palette.length];
+const n2 = (v: number) => Math.round(v * 100) / 100;
+
+const W = c.kind === 'bars' ? 420 : c.kind === 'radar' ? 300 : c.kind === 'pie' ? 160 : 760;
+const H = c.height ?? (c.kind === 'bars' ? c.rows.length * 22 + 8 : c.kind === 'radar' ? 250 : c.kind === 'pie' ? 160 : 320);
+const m = { l: c.y?.ticks.length ? 48 : 8, r: 10, t: 14, b: c.x?.label ? 50 : 30 };
+const y = (v: number) => (c.y ? H - m.b - ((v - c.y.min) / (c.y.max - c.y.min)) * (H - m.b - m.t) : 0);
+const step = (W - m.l - m.r) / Math.max(c.categories.length, 1);
+const cx = (i: number) => m.l + step * (i + 0.5);
+const x = (v: number) => (c.x ? m.l + ((v - c.x.min) / (c.x.max - c.x.min)) * (W - m.l - m.r) : 0);
+const gx = (g: string | number) => (typeof g === 'string' ? cx(c.categories.indexOf(g)) : x(g));
+const bars = c.series.filter((s) => !s.line);
+const bw = Math.min((step * 0.78) / Math.max(bars.length, 1), 46);
+
+const far = Math.max(...c.rows.map((r) => Math.abs(r[1])), 0.0001);
+const neg = c.rows.some((r) => r[1] < 0);
+const zero = neg ? 280 : 170;
+const unit = (neg ? 78 : 190) / far;
+
+const R = 78;
+const spoke = (i: number, k: number) => {
+  const a = (Math.PI * 2 * i) / c.axes.length - Math.PI / 2;
+  return [150 + Math.cos(a) * R * k, 125 + Math.sin(a) * R * k];
+};
+const ring = (ks: number[]) => ks.map((k, i) => spoke(i, k).map(n2).join(',')).join(' ');
+
+const total = c.rows.reduce((t, r) => t + r[1], 0);
+let at = 0;
+const slices = c.kind !== 'pie' ? [] : c.rows.map((r, i) => {
+  const [a, b] = [at, (at += (r[1] / total) * Math.PI * 2)];
+  const p = (t: number) => `${n2(80 + 72 * Math.sin(t))},${n2(80 - 72 * Math.cos(t))}`;
+  return { label: r[0], d: `M80,80L${p(a)}A72,72 0 ${b - a > Math.PI ? 1 : 0} 1 ${p(b)}Z`, fill: c.series[0]?.colors?.[i] ?? palette[i] };
+});
+const mark = (shape: string, px: number, py: number) =>
+  shape === 'diamond' ? `M${px},${py - 6}l6,6l-6,6l-6,-6Z`
+    : shape === 'ring' ? `M${px - 10},${py}a10,10 0 1 0 20,0a10,10 0 1 0 -20,0`
+    : shape === 'square' ? `M${px - 5},${py - 5}h10v10h-10Z` : `M${px - 4},${py}a4,4 0 1 0 8,0a4,4 0 1 0 -8,0`;
+const wide = c.kind === 'columns' || c.kind === 'scatter';
+---
+<div class:list={{ wide }}><svg class="ch" viewBox={`0 0 ${W} ${H}`} style={wide ? 'min-width: 440px' : `max-width: ${W * 1.4}px`} role="group" aria-label="Chart">
+  {wide && c.y && (
+    <g>
+      {c.y.ticks.map((t) => <><line class="grid-l" x1={m.l} x2={W - m.r} y1={y(t)} y2={y(t)} /><text x={m.l - 7} y={y(t) + 4} text-anchor="end">{t}</text></>)}
+      {c.y.label && <text class="ax" transform={`translate(12 ${(H - m.b + m.t) / 2}) rotate(-90)`} text-anchor="middle">{c.y.label}</text>}
+      <line class="axis-l" x1={m.l} x2={W - m.r} y1={H - m.b} y2={H - m.b} />
+    </g>
+  )}
+  {wide && c.x && (
+    <g>
+      {c.x.ticks.map((t) => <><line class="grid-l" x1={x(t)} x2={x(t)} y1={m.t} y2={H - m.b} /><text x={x(t)} y={H - m.b + 17} text-anchor="middle">{t}</text></>)}
+      {c.x.label && <text class="ax" x={(W + m.l) / 2} y={H - 8} text-anchor="middle">{c.x.label}</text>}
+    </g>
+  )}
+  {c.kind === 'columns' && (
+    <g>
+      {bars.map((s, k) => s.values.map((v, i) => {
+        const left = cx(i) - (bw * bars.length) / 2 + bw * k;
+        return <><rect x={n2(left + 0.5)} y={n2(y(v))} width={n2(bw - 1)} height={n2(H - m.b - y(v))} fill={s.colors?.[i] ?? tint(c.series.indexOf(s))} />{c.showValues && <text class="val" x={n2(left + bw / 2)} y={n2(y(v) - 4)} text-anchor="middle">{v.toFixed(c.digits)}</text>}</>;
+      }))}
+      {c.series.filter((s) => s.line).map((s) => (
+        <g stroke={tint(c.series.indexOf(s))} fill={tint(c.series.indexOf(s))}>
+          <path class="ln" d={'M' + s.values.map((v, i) => `${n2(cx(i))},${n2(y(v))}`).join('L')} />
+          {s.values.map((v, i) => <circle cx={n2(cx(i))} cy={n2(y(v))} r="3.5" stroke="none" />)}
+        </g>
+      ))}
+      {c.categories.map((t, i) => t && <text x={cx(i)} y={H - m.b + 17} text-anchor="middle">{t}</text>)}
+    </g>
+  )}
+  {c.kind === 'scatter' && c.series.map((s, i) => (
+    <g class:list={[{ hollow: s.shape === 'ring' }]} style={`--c: ${tint(i)}`}>{s.points.map((p) => <path class="pt" d={mark(s.shape, n2(x(p[0])), n2(y(p[1])))} />)}</g>
+  ))}
+  {wide && c.guides.map((g) => (
+    <g>
+      {g.x !== undefined && <line class="guide" x1={gx(g.x)} x2={gx(g.x)} y1={m.t} y2={H - m.b} />}
+      {g.y !== undefined && <line class="guide" x1={m.l} x2={W - m.r} y1={y(g.y)} y2={y(g.y)} />}
+      {g.label && <text class="ax" x={g.x !== undefined ? gx(g.x) + 6 : W - m.r - 4} y={g.x !== undefined ? m.t + 10 : y(g.y!) - 5} text-anchor={g.x !== undefined ? 'start' : 'end'}>{g.label}</text>}
+    </g>
+  ))}
+  {c.kind === 'bars' && c.rows.map(([t, v], i) => (
+    <g>
+      <text x={(neg ? zero - 78 : zero) - (neg ? 46 : 10)} y={i * 22 + 18} text-anchor="end">{t}</text>
+      <rect x={n2(v < 0 ? zero + v * unit : zero)} y={i * 22 + 6} width={n2(Math.abs(v) * unit)} height="15" fill={v < 0 ? '#2B3BFF' : '#D97706'} />
+      <text class="val" x={n2(zero + v * unit + (v < 0 ? -4 : 4))} y={i * 22 + 18} text-anchor={v < 0 ? 'end' : 'start'}>{neg && v > 0 ? '+' : ''}{v.toFixed(c.digits).replace('-', '−')}</text>
+    </g>
+  ))}
+  {c.kind === 'radar' && (
+    <g>
+      {[0.2, 0.4, 0.6, 0.8, 1].map((k) => <polygon class="web" points={ring(c.axes.map(() => k))} />)}
+      {c.axes.map((a, i) => {
+        const [px, py] = spoke(i, 1);
+        const [tx, ty] = spoke(i, 1.16);
+        const anchor = Math.abs(tx - 150) < 5 ? 'middle' : tx > 150 ? 'start' : 'end';
+        const rows = a.split('\n');
+        return <><line class="web" x1="150" y1="125" x2={px} y2={py} /><text x={tx} y={ty + (ty < 60 ? -10 * (rows.length - 1) : 4)} text-anchor={anchor}>{rows.map((r, k) => <tspan x={tx} dy={k ? 12 : 0}>{r}</tspan>)}</text></>;
+      })}
+      {c.series.map((s, i) => <><polygon class="rad" style={`--c: ${tint(i)}`} points={ring(s.values.map((v) => v / (c.max ?? 1)))} />{s.values.map((v, k) => <circle cx={n2(spoke(k, v / (c.max ?? 1))[0])} cy={n2(spoke(k, v / (c.max ?? 1))[1])} r="3" fill={tint(i)} />)}</>)}
+    </g>
+  )}
+  {slices.map((s) => <path d={s.d} fill={s.fill} stroke="#fff" stroke-width="1.5"><title>{s.label}</title></path>)}
+</svg></div>

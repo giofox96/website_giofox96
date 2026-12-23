@@ -1,0 +1,9 @@
+# Board "users". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Structural team
+    text: Immediate access to load, stress and volume data without opening Rhino.
+  - title: Data and programme teams
+    text: They need structured insights and organised tables to evaluate the KPIs, not a raw 3D model.
+  - label: Goal
+    text: Shift the deliverable from a **3D geometry commit** to a **data-rich intelligence package**.

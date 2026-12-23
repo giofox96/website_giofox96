@@ -1,0 +1,18 @@
+# Board "gap". Pictures are in ../images/.
+flow:
+  width: 980
+  height: 300
+  nodes:
+    - {id: a, x: 160, y: 70, title: Heat and runoff models, text: "Both services, but no choice of species\nMannucci et al. 2025, Wu et al. 2024", w: 300, h: 92, align: left}
+    - {id: b, x: 160, y: 215, title: Placement and species tools, text: "Optimisers, rankings, recommenders. One service, or no species per position\nShaamala 2025, Peng 2026, Dong 2026, Nicol 2026", w: 300, h: 112, align: left}
+    - {id: g, x: 505, y: 142, title: The gap, text: 'None picks the species tree by tree, on heat and runoff, inside a city''s rules', w: 250, h: 100, tone: dashed}
+    - {id: m, x: 830, y: 142, title: This method, text: 'Species and position per tree, inside the city''s rules', w: 240, h: 92, tone: accent}
+  edges:
+    - {from: a, to: g, sides: rl}
+    - {from: b, to: g, sides: rl}
+    - {from: g, to: m}
+stats:
+  - {value: '18', label: tools reviewed}
+  - {value: '7', label: cover heat and runoff}
+  - {value: '1', label: picks species}
+  - {value: '0', label: work per tree inside city rules}

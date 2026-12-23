@@ -1,0 +1,18 @@
+# Board "elevation". Pictures are in ../images/.
+image: river-section.jpg
+alt: Site section from the Seine to the renovated sheds
+labelSize: 1.05
+labels:
+  - {x: 5.7, y: 73.4, text: Seine, vertical: true}
+  - {x: 16, y: 73.4, text: Path, vertical: true}
+  - {x: 19, y: 73.4, text: Green, vertical: true}
+  - {x: 21.8, y: 73.4, text: Path, vertical: true}
+  - {x: 24.1, y: 73.4, text: Green, vertical: true}
+  - {x: 25.4, y: 73.4, text: Bikes, vertical: true}
+  - {x: 26.7, y: 73.4, text: Green, vertical: true}
+  - {x: 28.8, y: 73.4, text: Road, vertical: true}
+  - {x: 34.8, y: 73.4, text: Green, vertical: true}
+  - {x: 44, y: 73.4, text: Road, vertical: true}
+  - {x: 50.3, y: 73.4, text: Green, vertical: true}
+  - {x: 53.6, y: 73.4, text: Path, vertical: true}
+  - {x: 63.4, y: 73.4, text: Street art gallery, vertical: true}

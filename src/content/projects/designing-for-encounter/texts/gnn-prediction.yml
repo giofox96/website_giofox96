@@ -1,0 +1,17 @@
+# Board "gnn-prediction". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - image: prediction-graph.jpg
+    alt: Apartment graph with the misclassified rooms ringed in red
+    legend:
+      - {color: '#4f86d6', label: Correct}
+      - {color: '#dc2626', label: Misclassified, shape: ring}
+  - stats:
+      - {value: 30%, label: accuracy}
+      - {value: 3 of 10, label: rooms labelled correctly}
+    items:
+      - title: Why it fails
+        list:
+          - '**Class imbalance** in the MSD training data: the model learns to predict the majority class, bedroom.'
+          - '**Uniform connectivity features**: all 10 nodes have the same connectivity vector.'
+          - '**Domain shift**: box-house graphs look different from MSD apartments.'

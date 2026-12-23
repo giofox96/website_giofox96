@@ -1,0 +1,20 @@
+# Board "step-3". Pictures are in ../images/.
+ratio: [2, 3]
+items:
+  - image: described-plan.jpg
+    alt: Layout with the living area highlighted
+    note: 'generate_pf_descriptions.py: Claude Haiku reads the image, the JSON and the assembly rules.'
+  - items:
+      - label: From the image
+        text: |-
+          Counter set back from windows, moderate natural light. **Cook faces the wall**, back to the living and dining area.
+
+          **Living arrangement:** split seating, kitchen and dining, kitchen on the side wall.
+
+          **Seating:** an L-shaped sofa in the centre-right of the living area faces the TV on the right exterior wall. A dining table with six seats is on the left, near the kitchen.
+
+          **TV** on the wall opposite the entry. The cook might see it while cooking, diners do not face it.
+      - label: From the JSON
+        text: '**Kitchen: L-shaped or U-shaped**, no island or peninsula. Fully open plan, no wall separates kitchen from dining and living. **Dining table** with 6 seats.'
+      - label: From the rules
+        text: '**Two cooks can work simultaneously** on separate counter runs.'

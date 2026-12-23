@@ -1,0 +1,13 @@
+# Board "approach". Pictures are in ../images/.
+cols: 3
+arrows: true
+items:
+  - label: '01'
+    title: Understand
+    text: Parse **routines and preferences** into structured queries.
+  - label: '02'
+    title: Explore
+    text: Search layouts through **graph reasoning** and **semantic embeddings**.
+  - label: '03'
+    title: Evaluate
+    text: Score the **layout fit**, simulate **daylight** and visualise **routines**.

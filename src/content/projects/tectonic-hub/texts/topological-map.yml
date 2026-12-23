@@ -1,0 +1,17 @@
+# Board "topological-map". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Ground floor
+    svg: topology-ground.svg
+  - title: Medium levels
+    svg: topology-medium.svg
+  - title: Top level
+    svg: topology-top.svg
+legend:
+  - {color: '#d6e84a', label: Public, shape: square}
+  - {color: '#2A9D8F', label: Semi-private, shape: square}
+  - {color: '#1A5A52', label: Support, shape: square}
+  - {color: '#88E2DA', label: Event, shape: square}
+  - {color: '#9A9A9A', label: Core, shape: square}
+  - {color: '#12141C', label: Circulation, shape: line}
+note: '* Workshop on the lower levels, classroom on the upper ones.'

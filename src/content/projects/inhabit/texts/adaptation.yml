@@ -1,0 +1,29 @@
+# Board "adaptation". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Deleted rooms
+    items:
+      - image: adapt-deleted-before.jpg
+        label: Before
+        alt: Layout before the adaptation
+      - image: adapt-deleted-after.jpg
+        label: After
+        alt: Layout adapted by deleting rooms
+        width: 80
+    note: New boundary 52 m²
+  - title: Swapped rooms
+    items:
+      - image: adapt-swapped-before.jpg
+        label: Before
+        alt: Layout before the adaptation
+      - image: adapt-swapped-after.jpg
+        label: After
+        alt: Layout adapted by swapping rooms
+    note: New boundary 70 m²
+  - title: Failed adaptation
+    items:
+      - image: adapt-failed-before.jpg
+        label: Before
+        alt: Layout that could not be adapted
+    text: It was not possible to adapt the selected layout to the input boundary.
+    note: New boundary 52 m²

@@ -1,0 +1,26 @@
+# Board "search". Pictures are in ../images/.
+cols: 1
+items:
+  - flow:
+      width: 980
+      height: 330
+      nodes:
+        - {id: d, x: 85, y: 90, title: Description, tone: dark, w: 130}
+        - {id: g, x: 85, y: 240, title: Graph, tone: dark, w: 130}
+        - {id: ds, x: 390, y: 90, title: Description space, text: "“Compact and efficient. Living bright. Deep views through multiple spaces …”\n“Open and flowing. Well lit throughout. No internal corridor …”\n“Spacious and generous. Clear functional subdivision …”", w: 380, h: 138, align: left}
+        - {id: gs, x: 390, y: 240, title: Graph space, text: 122-dimension vectors, w: 380, h: 66, align: left}
+        - {id: sc, x: 760, y: 165, title: Score, text: "0.65 × description\n+ 0.35 × graph", tone: accent, w: 170, h: 80}
+        - {id: se, x: 910, y: 165, title: Selected layout, w: 100, h: 60}
+      edges:
+        - {from: d, to: ds}
+        - {from: g, to: gs}
+        - {from: ds, to: sc, sides: rt}
+        - {from: gs, to: sc, sides: rb}
+        - {from: sc, to: se}
+  - ratio: [1, 1]
+    items:
+      - title: Selected layout
+        image: selected-layout.jpg
+        alt: The selected layout
+        note: 103.16 m²
+      - text: Descriptions are embedded with all-MiniLM-L6-v2 as 384-dimension vectors.

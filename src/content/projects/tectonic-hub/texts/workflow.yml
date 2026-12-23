@@ -1,0 +1,56 @@
+# Board "workflow". Pictures are in ../images/.
+flow:
+  width: 1180
+  height: 560
+  w: 128
+  h: 54
+  dividers: [395, 905]
+  nodes:
+    - {id: t1, x: 200, y: 18, title: Geometric constraint, tone: bare, w: 260, h: 24}
+    - {id: t2, x: 650, y: 18, title: Stochastic aggregation, tone: bare, w: 260, h: 24}
+    - {id: t3, x: 1040, y: 18, title: High level of detail, tone: bare, w: 240, h: 24}
+    - {id: sb, x: 75, y: 240, title: Site boundary, text: Offset 5 to 10 m, w: 124, h: 60}
+    - {id: tg, x: 225, y: 130, title: Topology graph, text: WASP, w: 130}
+    - {id: km, x: 225, y: 240, title: K-means clusters, text: 'Sun, wind, distance from access', w: 136, h: 66}
+    - {id: zo, x: 225, y: 350, title: Zoning, w: 120, h: 40}
+    - {id: sp, x: 350, y: 130, title: Shortest paths, w: 84, h: 56}
+    - {id: op, x: 350, y: 460, title: Optimisation, text: 'Wind comfort, built area', w: 150, h: 62, tone: accent}
+    - {id: cp, x: 490, y: 130, title: Core position, text: Walking distance, w: 126}
+    - {id: a1, x: 490, y: 240, title: 1st aggregation, text: Ground floor, w: 126}
+    - {id: a2, x: 640, y: 240, title: 2nd aggregation, text: Typical floors, w: 130}
+    - {id: lo, x: 640, y: 130, title: Loop per floor, w: 130, h: 44, tone: soft}
+    - {id: a3, x: 810, y: 240, title: 3rd aggregation, text: Top floors, w: 130}
+    - {id: ld, x: 810, y: 350, title: Low-detail design, w: 130, h: 44, tone: dark}
+    - {id: se, x: 985, y: 130, title: Structural design, text: FEA, w: 130}
+    - {id: po, x: 985, y: 215, title: 'Partitions, openings', text: Smart attributes, w: 140, h: 62}
+    - {id: k2, x: 810, y: 460, title: K-means, text: 'Level, valence', w: 130}
+    - {id: il, x: 985, y: 300, title: Interior layout, w: 130, h: 44}
+    - {id: ft, x: 985, y: 385, title: Facade tessellation, w: 140, h: 50}
+    - {id: k3, x: 985, y: 480, title: K-means, text: 'Sun, wind, function, level', w: 140, h: 62}
+    - {id: fd, x: 1115, y: 480, title: Facade design, w: 100, h: 50}
+    - {id: hd, x: 1115, y: 240, title: High-detail design, w: 104, h: 56, tone: accent}
+  edges:
+    - {from: sb, to: tg, sides: rl}
+    - {from: tg, to: sp}
+    - {from: tg, to: km}
+    - {from: km, to: zo}
+    - {from: zo, to: sp, sides: rb, bend: 0.5}
+    - {from: sp, to: cp}
+    - {from: cp, to: a1}
+    - {from: a1, to: op, sides: br}
+    - {from: op, to: sp, sides: tb, dash: true}
+    - {from: a1, to: a2}
+    - {from: a2, to: lo, both: true}
+    - {from: a2, to: a3}
+    - {from: a3, to: ld}
+    - {from: ld, to: se, sides: rl, bend: 0.35}
+    - {from: ld, to: po, sides: rl, bend: 0.35}
+    - {from: ld, to: k2}
+    - {from: k2, to: il, sides: rl, bend: 0.35}
+    - {from: ld, to: ft, sides: rl, bend: 0.35}
+    - {from: ft, to: k3, label: flip surface}
+    - {from: k3, to: fd}
+    - {from: fd, to: hd, sides: tb}
+    - {from: se, to: hd, sides: rt}
+    - {from: po, to: hd, sides: rl}
+    - {from: il, to: hd, sides: rl}

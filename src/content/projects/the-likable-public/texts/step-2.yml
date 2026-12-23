@@ -1,0 +1,23 @@
+# Board "step-2". Pictures are in ../images/.
+flow:
+  width: 600
+  height: 430
+  nodes:
+    - {id: st, x: 105, y: 105, title: Six styles, list: [Industrial loft, Japandi, Mid-century modern, Avant-garde boutique, Pop graphic, Organic Mediterranean], w: 180, h: 150}
+    - {id: bu, x: 105, y: 240, title: Building, w: 180, h: 44}
+    - {id: p, x: 310, y: 170, title: Prompt generator, text: text to text, w: 140, h: 60, tone: accent}
+    - {id: i, x: 500, y: 110, title: img2img, text: FLUX.2 LoRA, w: 140, h: 54}
+    - {id: t, x: 500, y: 230, title: txt2img, text: FLUX.2 LoRA, w: 140, h: 54}
+    - {id: ev, x: 500, y: 340, title: Evaluator, text: image to text, w: 140, h: 54, tone: dark}
+  edges:
+    - {from: st, to: p, sides: rl}
+    - {from: bu, to: p, sides: rl}
+    - {from: p, to: i, sides: rl}
+    - {from: p, to: t, sides: rl}
+    - {from: t, to: ev}
+    - {from: i, to: ev, sides: rr}
+table:
+  rows:
+    - [Text to text, 'ComfyUI, Griptape Agent with dictionaries and rules, LM Studio']
+    - [Text or image to image, ComfyUI]
+    - [Image to text, Python computer vision libraries]

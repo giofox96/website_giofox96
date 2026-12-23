@@ -1,0 +1,31 @@
+# Board "visibility-spreefeld". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Shortest paths
+    items:
+      - image: spreefeld-paths-typical.jpg
+        label: Typical floor
+        alt: Shortest paths on the typical floor
+      - image: spreefeld-paths-ground.jpg
+        label: Ground floor
+        alt: Shortest paths on the ground floor
+    text: Apartments are well connected thanks to the central corridor.
+  - title: Isovists
+    items:
+      - image: spreefeld-isovists-typical.jpg
+        label: Typical floor
+        alt: Isovists on the typical floor
+      - image: spreefeld-isovists-ground.jpg
+        label: Ground floor
+        alt: Isovists on the ground floor
+    text: Visibility is high thanks to continuous, generous spaces.
+  - title: Visibility
+    items:
+      - image: spreefeld-visibility-typical.jpg
+        label: Typical floor
+        alt: Visibility on the typical floor
+      - image: spreefeld-visibility-ground.jpg
+        label: Ground floor
+        alt: Visibility on the ground floor
+    text: The point-load core has low visibility, the multifunctional spaces on the sides the highest.
+note: 'Paths: raw grid route in red, straightened route in blue.'

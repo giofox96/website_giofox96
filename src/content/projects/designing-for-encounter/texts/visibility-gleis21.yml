@@ -1,0 +1,31 @@
+# Board "visibility-gleis21". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Shortest paths
+    items:
+      - image: gleis21-paths-typical.jpg
+        label: Typical floor
+        alt: Shortest paths on the typical floor
+      - image: gleis21-paths-ground.jpg
+        label: Ground floor
+        alt: Shortest paths on the ground floor
+    text: Paths follow the horizontal routes on both the ground and the first floor.
+  - title: Isovists
+    items:
+      - image: gleis21-isovists-typical.jpg
+        label: Typical floor
+        alt: Isovists on the typical floor
+      - image: gleis21-isovists-ground.jpg
+        label: Ground floor
+        alt: Isovists on the ground floor
+    text: The ground floor is visible thanks to its large common spaces. Above, the entire corridor is visible from any point.
+  - title: Visibility
+    items:
+      - image: gleis21-visibility-typical.jpg
+        label: Typical floor
+        alt: Visibility on the typical floor
+      - image: gleis21-visibility-ground.jpg
+        label: Ground floor
+        alt: Visibility on the ground floor
+    text: Large continuous spaces on the ground floor, except the shops. Apartments of many sizes above.
+note: 'Paths: raw grid route in red, straightened route in blue.'

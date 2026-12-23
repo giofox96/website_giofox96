@@ -1,0 +1,20 @@
+# Board "strategy". Pictures are in ../images/.
+image: site-strategy.jpg
+alt: Axonometric of the freight yard with buildings to reuse, green areas and the new paths to the river
+cols: 3
+items:
+  - legend:
+      - {color: '#ee3350', label: Project area, shape: square}
+      - {color: '#c29ad0', label: Abandoned buildings, shape: square}
+      - {color: '#f5846b', label: Buildings to be reused, shape: square}
+      - {color: '#f5b800', label: Buildings linked to the area, shape: ring}
+      - {color: '#f7bd8a', label: 'Shelter, Association Aurore', shape: ring}
+  - legend:
+      - {color: '#9fcfe8', label: Waterfront, shape: square}
+      - {color: '#7ec576', label: Public green area, shape: square}
+      - {color: '#d9e021', label: Linear park, shape: square}
+      - {color: '#a3ab7f', label: Abandoned green area, shape: square}
+  - legend:
+      - {color: '#f2a0ae', label: Difference in height, shape: dash}
+      - {color: '#ee3350', label: Pont National, shape: line}
+      - {color: '#b01e3c', label: Path to reconnect, shape: line}

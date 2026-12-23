@@ -1,0 +1,8 @@
+# Board "interface". Pictures are in ../images/.
+image: interface.jpg
+alt: The inHabit interface with six numbered areas around a selected plan
+cols: 3
+items:
+  - list: ['**01** Pets as household', '**02** Room extraction']
+  - list: ['**03** Specification growth', '**04** Layout fit']
+  - list: ['**05** Routine integration', '**06** Evaluation depth']

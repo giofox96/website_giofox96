@@ -1,0 +1,28 @@
+# Board "step-5". Pictures are in ../images/.
+items:
+  - title: Accuracy, exact class
+    table:
+      head: [City, Logistic, XGBoost, Random forest]
+      rows:
+        - [Barcelona, '0.61', '0.75', '0.76']
+        - [Viladecans, '0.54', '0.50', '0.52']
+        - [Zaragoza, '0.31', '0.44', '0.38']
+        - [Berlin, '0.23', '0.26', '0.27']
+        - [Lyon, '0.56', '0.56', '0.56']
+        - [Milan, '0.44', '0.66', '0.71']
+  - title: Accuracy, within one class
+    table:
+      head: [City, Logistic, XGBoost, Random forest]
+      rows:
+        - [Barcelona, '0.99', '0.99', '0.99']
+        - [Viladecans, '0.97', '0.88', '0.92']
+        - [Zaragoza, '0.87', '0.94', '0.93']
+        - [Berlin, '0.68', '0.80', '0.83']
+        - [Lyon, '0.98', '0.98', '0.99']
+        - [Milan, '0.98', '0.99', '1.00']
+  - list:
+      - In Viladecans the linear model beats XGBoost and random forest, which confirms overfitting.
+      - In Berlin noise is constantly overestimated.
+      - Milan works only as a classification, because of how its data is distributed.
+      - 'The models capture the noise gradient: large arteries come out louder than small residential streets.'
+note: Lden noise classes, models trained on Barcelona.

@@ -1,0 +1,13 @@
+# Board "problem". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - image: grasshopper-definition.jpg
+    alt: The structural Grasshopper definition, zoomed out
+    note: The structural Grasshopper definition.
+  - items:
+      - title: The data silo
+        text: Critical structural data is trapped inside messy Grasshopper panels.
+      - title: The bottleneck
+        text: Sharing it means sending the entire script, so colleagues must open, run and recalculate it just to read one value.
+      - title: Asynchronous friction
+        text: In a distributed team, frequent tweaks lead to miscommunication. Silent model updates cause delays and repeated manual checks.

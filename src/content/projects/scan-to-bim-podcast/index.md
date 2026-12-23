@@ -13,10 +13,10 @@ course: BIMSC Theory
 faculty: Maite Bravo, Hande Karataş
 link: https://open.spotify.com/episode/5VR6qNfleX0qfBCXKlnawa
 linkLabel: Listen on Spotify
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: Podcast cover split between a blue point cloud scan of a corridor and a magenta IFC model of the same space, titled From point clouds to BIM, AI-driven automation
 gallery:
-  - image: ./segmentation.jpg
+  - image: ./images/segmentation.jpg
     alt: Illustration of a building model with a neural network overlaid, labelled semantic segmentation, deep learning pipeline and automated classification
     caption: Semantic segmentation
     half: true

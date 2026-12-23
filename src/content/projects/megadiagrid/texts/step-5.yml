@@ -1,0 +1,13 @@
+# Board "step-5". Pictures are in ../images/.
+ratio: [2, 3]
+items:
+  - image: section.jpg
+    alt: Section of the megadiagrid from the Revit model
+    note: Section, 1:1000
+  - table:
+      head: [Schedule, Count]
+      rows:
+        - ['Pipe_line_Beam, 29 radii from 400 to 1500 mm', '516']
+        - [Spline_Beam_1, '506']
+        - ['Sphere nodes, 3, 4 and 6 points', '344']
+        - ['Floors, concrete, commercial', 362 mm thick]

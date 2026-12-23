@@ -1,4 +1,4 @@
-"""Extract project images from the portfolio PDF into src/content/projects/<slug>/.
+"""Extract project images from the portfolio PDF into src/content/projects/<slug>/images/.
 
 Usage: python3 scripts/extract_pdf.py source/portfolio-2025.pdf
 
@@ -7,6 +7,9 @@ or an explicit rectangle) so vector labels drawn on top stay in the picture.
 Spreads split across two facing pages are stitched back together.
 Workflow steps are cut from the raw raster without the PDF's label boxes;
 the step names live in each project's index.md.
+
+Several of these drawings are now boards (texts/<board>.yml plus clean pictures).
+The script writes their old versions again under images/, where nothing uses them.
 """
 import sys
 from pathlib import Path
@@ -136,7 +139,7 @@ def bands(im, axis, min_gap=20, thresh=242):
 
 
 def save(im, slug, name):
-    d = ROOT / slug
+    d = ROOT / slug / "images"
     d.mkdir(parents=True, exist_ok=True)
     im = im.copy()
     im.thumbnail((MAX_PX, MAX_PX), Image.LANCZOS)

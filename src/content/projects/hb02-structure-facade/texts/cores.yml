@@ -1,0 +1,9 @@
+# Board "cores". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - image: cores-axo.jpg
+    alt: Axonometric of the towers with the cores in red
+  - stats:
+      - {value: 16 × 16 m, label: size of each core}
+      - {value: 40–60 m, label: spacing between cores}
+    text: The spacing is limited to ensure safe egress distances across the floor plate.

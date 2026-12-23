@@ -1,0 +1,14 @@
+# Board "step-4". Pictures are in ../images/.
+items:
+  - ratio: [2, 3]
+    items:
+      - image: belt-trusses.jpg
+        alt: Belt trusses highlighted in blue
+      - image: belt-trusses-detail.jpg
+        alt: Close-up of the belt truss members
+  - table:
+      head: [Adaptive family, Count]
+      rows:
+        - [Pipe_line_Beam, '516']
+        - [Spline_Beam_1, '506']
+        - ['**Total**', '**1022**']

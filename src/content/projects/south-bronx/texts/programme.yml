@@ -1,0 +1,30 @@
+# Board "programme". Pictures are in ../images/.
+ratio: [1, 1, 1]
+items:
+  - image: programme-market.jpg
+    alt: Exploded floors of the market
+    title: Market
+    table:
+      rows:
+        - [2nd, Urban garden]
+        - [1st, 'Mezzanine, bridge']
+        - [Ground, Market]
+  - image: programme-fablab.jpg
+    alt: Exploded floors of the fablab
+    title: Fablab
+    table:
+      rows:
+        - [1st, Garden rooftop]
+        - [Ground, Fablab]
+  - image: programme-tower.jpg
+    alt: Exploded floors of the mixed-use tower
+    title: Mixed-use tower
+    table:
+      rows:
+        - [9th, 'Rooftop, shops']
+        - [8th, Public rooftop]
+        - [6th, 'Public space, shops, apartments']
+        - [3rd to 7th, 'Apartments, public terraces']
+        - [2nd, 'Public space, shops, apartments']
+        - [1st, Open-air theatre seats]
+        - [Ground, 'Public space, facilities']

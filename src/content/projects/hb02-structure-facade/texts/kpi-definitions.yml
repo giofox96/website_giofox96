@@ -1,0 +1,15 @@
+# Board "kpi-definitions". Pictures are in ../images/.
+cols: 3
+items:
+  - label: CFAR
+    title: Column-free area ratio
+    text: Share of the floor area free of structural obstacles.
+    note: (total floor area − projection of the structural elements) / total floor area
+  - label: MUI
+    title: Material usage intensity
+    text: The lower it is, the less carbon and cost.
+    note: total volume of material used (m³) / total construction area (m²)
+  - label: SER
+    title: Structural efficiency rating
+    text: Ratio of live load capacity to dead load.
+    note: carried load / self-weight

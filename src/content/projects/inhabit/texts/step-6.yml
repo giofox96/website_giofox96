@@ -1,0 +1,30 @@
+# Board "step-6". Pictures are in ../images/.
+cols: 2
+items:
+  - label: Structured brief
+    text: Retired couple seeking a two-bedroom apartment with one full bathroom, a guest toilet and storage …
+    note: Programs, adjacency, not-adjacency, access pairs, centrality, room sizes, windows, shape, total area, aspect ratio
+  - label: Layout description
+    text: Spacious and generous. Well lit throughout. Clear functional corridor connecting zones …
+  - image: evaluation-graph.jpg
+    alt: Selected layout with its graph
+    stats:
+      - {value: 92%, label: layout quality}
+    table:
+      rows:
+        - [Rooms, '100']
+        - [Lifestyle, '73']
+        - [Access, '100']
+        - [Adjacency, '100']
+        - [Size, '90']
+    note: 103.16 m²
+  - image: evaluation-daylight.jpg
+    alt: Selected layout coloured by daylight
+    stats:
+      - {value: 79%, label: daylight quality}
+    table:
+      rows:
+        - [Day area, '100']
+        - [Night area, '100']
+        - [Wet rooms, '0']
+    note: 1.14 average daylight autonomy

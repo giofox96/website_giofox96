@@ -1,0 +1,28 @@
+# Board "kpis". Pictures are in ../images/.
+cols: 3
+items:
+  - image: massing-a.jpg
+    alt: Structure of massing a
+    title: Massing A
+    table:
+      rows:
+        - [CFAR, 97%]
+        - [SER, 0.30‰]
+        - [MUI, 1091 kg/m²]
+  - image: massing-b.jpg
+    alt: Structure of massing b
+    title: Massing B
+    table:
+      rows:
+        - [CFAR, 98.7%]
+        - [SER, 0.32‰]
+        - [MUI, 989 kg/m²]
+  - image: massing-final.jpg
+    alt: Structure of massing final
+    title: Final massing
+    table:
+      rows:
+        - [CFAR, 98.6%]
+        - [SER, 0.26‰]
+        - [MUI, 1181 kg/m²]
+note: CFAR column-free area ratio, SER structural efficiency rating, MUI material usage intensity.

@@ -1,0 +1,21 @@
+# Board "how-it-works". Pictures are in ../images/.
+flow:
+  width: 640
+  height: 500
+  nodes:
+    - {id: t, x: 90, y: 250, title: Trigger, text: New model commit from Grasshopper, w: 150, h: 86, tone: accent}
+    - {id: a, x: 330, y: 66, title: Megadiagrid, text: 'Radius (e.g. filtered 0.40 to 0.64 m), length, volume, material, density, self-weight, stress, element count', w: 230, h: 108, align: left}
+    - {id: b, x: 330, y: 190, title: 'Secondary diagrid, cables', text: 'Node size, total volume, material, density, self-weight', w: 230, h: 82, align: left}
+    - {id: c, x: 330, y: 300, title: Cores, text: 'Height, volume, material, density, self-weight, stress, element count', w: 230, h: 82, align: left}
+    - {id: d, x: 330, y: 428, title: Slabs, text: 'Area, thickness, volume, material, density, self-weight, typology, live and superimposed loads, element count', w: 230, h: 116, align: left}
+    - {id: o1, x: 560, y: 190, title: CSV files, text: Generated schedules, w: 130, h: 70, tone: dark}
+    - {id: o2, x: 560, y: 300, title: Messages, text: In the Speckle inspector, w: 130, h: 70, tone: dark}
+  edges:
+    - {from: t, to: a, sides: rl, bend: 0.4}
+    - {from: t, to: b, sides: rl, bend: 0.4}
+    - {from: t, to: c, sides: rl, bend: 0.4}
+    - {from: t, to: d, sides: rl, bend: 0.4}
+    - {from: b, to: o1, sides: rl}
+    - {from: c, to: o2, sides: rl}
+    - {from: a, to: o1, sides: rt}
+    - {from: d, to: o2, sides: rb}

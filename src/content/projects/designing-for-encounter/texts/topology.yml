@@ -1,0 +1,19 @@
+# Board "topology". Pictures are in ../images/.
+image: wien-topology.jpg
+alt: Typical floor of Wohnprojekt Wien as a graph of rooms, doors and thresholds
+cols: 3
+items:
+  - legend:
+      - {color: '#f4907c', label: 'Circulation, entrance'}
+      - {color: '#b5b8d8', label: Kitchen and dining}
+      - {color: '#ff00ff', label: Living}
+      - {color: '#0a8a0a', label: Bedroom}
+  - legend:
+      - {color: '#ff4d1a', label: Extra room}
+      - {color: '#8fdede', label: Bathroom}
+      - {color: '#ffa91f', label: Storage}
+      - {color: '#90ee90', label: Balcony}
+  - legend:
+      - {color: '#e8e800', label: 'Stairs, elevator'}
+      - {color: '#d98a2b', label: Door, shape: line}
+      - {color: '#5b55c8', label: Threshold, shape: line}

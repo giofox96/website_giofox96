@@ -1,0 +1,13 @@
+# Board "topology-optimisation". Pictures are in ../images/.
+cols: 3
+arrows: true
+items:
+  - image: topology-1.jpg
+    alt: Solid design domain
+    text: Initial design domain
+  - image: topology-2.jpg
+    alt: Material removal by Ameba
+    text: Topology optimisation with Ameba, material removal
+  - image: topology-3.jpg
+    alt: Optimised megastructure
+    text: Final optimised form

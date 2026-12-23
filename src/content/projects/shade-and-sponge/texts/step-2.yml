@@ -1,0 +1,106 @@
+# Board "step-2". Pictures are in ../images/.
+items:
+  - ratio: [1, 3]
+    items:
+      - image: tree-platanus.jpg
+        alt: Average plane tree with a person for scale
+        text: '*Platanus × hispanica*, today'
+      - title: The 30 species that can replace it
+        text: Drawn at equal trunk size, with the median crown measured from the LiDAR. A person gives the scale.
+        legend:
+          - {color: '#bd9a48', label: Deciduous}
+          - {color: '#b0b070', label: Semi-deciduous}
+          - {color: '#4a6b4a', label: Evergreen}
+        note: 'Lighter colours: median of the measured trees. Darker colours: more trees measured.'
+  - cols: 5
+    items:
+      - image: tree-gleditsia.jpg
+        alt: Average Gleditsia triacanthos
+        text: '*Gleditsia triacanthos*'
+      - image: tree-tipuana.jpg
+        alt: Average Tipuana tipu
+        text: '*Tipuana tipu*'
+      - image: tree-celtis-australis.jpg
+        alt: Average Celtis australis
+        text: '*Celtis australis*'
+      - image: tree-grevillea.jpg
+        alt: Average Grevillea robusta
+        text: '*Grevillea robusta*'
+      - image: tree-melia.jpg
+        alt: Average Melia azedarach
+        text: '*Melia azedarach*'
+      - image: tree-quercus.jpg
+        alt: Average Quercus ilex
+        text: '*Quercus ilex*'
+      - image: tree-styphnolobium.jpg
+        alt: Average Styphnolobium japonicum
+        text: '*Styphnolobium japonicum*'
+      - image: tree-jacaranda.jpg
+        alt: Average Jacaranda mimosifolia
+        text: '*Jacaranda mimosifolia*'
+      - image: tree-tilia-euchlora.jpg
+        alt: Average Tilia × euchlora
+        text: '*Tilia × euchlora*'
+      - image: tree-celtis-sinensis.jpg
+        alt: Average Celtis sinensis
+        text: '*Celtis sinensis*'
+      - image: tree-firmiana.jpg
+        alt: Average Firmiana simplex
+        text: '*Firmiana simplex*'
+      - image: tree-tilia-europaea.jpg
+        alt: Average Tilia × europaea
+        text: '*Tilia × europaea*'
+      - image: tree-cercis.jpg
+        alt: Average Cercis siliquastrum
+        text: '*Cercis siliquastrum*'
+      - image: tree-pinus-halepensis.jpg
+        alt: Average Pinus halepensis
+        text: '*Pinus halepensis*'
+      - image: tree-pinus-pinea.jpg
+        alt: Average Pinus pinea
+        text: '*Pinus pinea*'
+      - image: tree-catalpa.jpg
+        alt: Average Catalpa bignonioides
+        text: '*Catalpa bignonioides*'
+      - image: tree-magnolia.jpg
+        alt: Average Magnolia grandiflora
+        text: '*Magnolia grandiflora*'
+      - image: tree-koelreuteria.jpg
+        alt: Average Koelreuteria paniculata
+        text: '*Koelreuteria paniculata*'
+      - image: tree-casuarina.jpg
+        alt: Average Casuarina cunninghamiana
+        text: '*Casuarina cunninghamiana*'
+      - image: tree-ligustrum.jpg
+        alt: Average Ligustrum lucidum
+        text: '*Ligustrum lucidum*'
+      - image: tree-fraxinus.jpg
+        alt: Average Fraxinus angustifolia
+        text: '*Fraxinus angustifolia*'
+      - image: tree-brachychiton.jpg
+        alt: Average Brachychiton populneus
+        text: '*Brachychiton populneus*'
+      - image: tree-prunus.jpg
+        alt: Average Prunus cerasifera
+        text: '*Prunus cerasifera*'
+      - image: tree-hibiscus.jpg
+        alt: Average Hibiscus syriacus
+        text: '*Hibiscus syriacus*'
+      - image: tree-cupressus.jpg
+        alt: Average Cupressus sempervirens
+        text: '*Cupressus sempervirens*'
+      - image: tree-acer-monspessulanum.jpg
+        alt: Average Acer monspessulanum
+        text: '*Acer monspessu­lanum*'
+      - image: tree-ginkgo.jpg
+        alt: Average Ginkgo biloba
+        text: '*Ginkgo biloba*'
+      - image: tree-pyrus.jpg
+        alt: Average Pyrus calleryana
+        text: '*Pyrus calleryana*'
+      - image: tree-acer-campestre.jpg
+        alt: Average Acer campestre
+        text: '*Acer campestre*'
+      - image: tree-citrus.jpg
+        alt: Average Citrus × aurantium
+        text: '*Citrus × aurantium*'

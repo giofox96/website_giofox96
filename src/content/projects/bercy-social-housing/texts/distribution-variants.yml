@@ -1,0 +1,19 @@
+# Board "distribution-variants". Pictures are in ../images/.
+image: unit-variants.jpg
+alt: Axonometric of the sheds with each unit coloured by variant
+cols: 3
+items:
+  - legend:
+      - {color: '#f26b21', label: 'A1, room', shape: square, value: '21, 13%'}
+      - {color: '#fcb814', label: 'A2, room', shape: square, value: '38, 23%'}
+      - {color: '#67b045', label: 'B1, studio', shape: square, value: '14, 9%'}
+      - {color: '#2a5c33', label: 'B2, studio', shape: square, value: '18, 11%'}
+  - legend:
+      - {color: '#6fc5de', label: 'C1, T1', shape: square, value: '6, 4%'}
+      - {color: '#11a3a0', label: 'C2, T1', shape: square, value: '8, 5%'}
+      - {color: '#3b48a5', label: 'C3, T1', shape: square, value: '14, 9%'}
+  - legend:
+      - {color: '#d5dc3c', label: 'D1, T2', shape: square, value: '5, 3%'}
+      - {color: '#67a03f', label: 'D2, T2', shape: square, value: '19, 12%'}
+      - {color: '#ee3350', label: 'E1, T3', shape: square, value: '10, 6%'}
+      - {color: '#f4838c', label: 'E2, T3', shape: square, value: '9, 5%'}

@@ -1,0 +1,17 @@
+# Board "step-3". Pictures are in ../images/.
+items:
+  - cols: 2
+    items:
+      - image: node-6.jpg
+        alt: Spherical node with six members
+        title: 6-point node
+      - image: node-4.jpg
+        alt: Spherical node with four members
+        title: 4-point node
+  - table:
+      head: [Node family, Count]
+      rows:
+        - [Sphere_node_3PT_2, '4']
+        - [Sphere_node_4PT, '24']
+        - [Sphere_node_6PT, '316']
+        - ['**Total**', '**344**']

@@ -14,28 +14,28 @@ team: [Elena Corio, Marina Osmolovska, Giovanni Carlo Volpe, Andrea Cutroni, Sym
 course: AIA Studio
 faculty: João M. Silva, Bao Trinh, Scott Lebow
 link: https://blog.iaac.net/inhabit-rethinking-residential-layout-search-with-spatial-intelligence/
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: The inHabit interface with a conversation panel, a selected floor plan and its scores
 workflowTitle: Workflow
 workflow:
   - label: Dataset
     text: Over 800 furnished layouts generated with custom Python scripts and PlanFinder.
-    image: ./step-1.jpg
+    board: step-1
   - label: Furniture recognition
     text: Furniture outlines clustered with HDBSCAN, then classified with a catalogue of 29 furniture categories and eight architectural features.
-    image: ./step-2.jpg
+    board: step-2
   - label: Semantic descriptions
     text: Room relationships computed as rules, then written in plain language by a vision language model.
-    image: ./step-3.jpg
+    board: step-3
   - label: Layout graphs
     text: Rooms as nodes, doors and shared walls as edges, with area, shape and compactness.
-    image: ./step-4.jpg
+    board: step-4
   - label: Agent workflow
     text: Reason, search, adapt with Grasshopper and RGraphLib, evaluate, and keep the brief across the conversation.
-    image: ./step-5.jpg
+    board: step-5
   - label: Evaluation
     text: Scores, daylight and daily routines for each person in the household.
-    image: ./step-6.jpg
+    board: step-6
 videos:
   - src: video/inhabit-daylight.mp4
     poster: video/inhabit-daylight.jpg
@@ -53,27 +53,31 @@ videos:
     poster: video/inhabit-adapt.jpg
     caption: The adaptation tool reshaping a layout
 gallery:
-  - image: ./approach.jpg
+  - board: interface
+    alt: The inHabit interface with six numbered areas
+    caption: The interface, six things to look at
+    diagram: true
+  - board: approach
     alt: "The three phases of the tool: understand, explore and evaluate"
     caption: Understand, explore, evaluate
     diagram: true
-  - image: ./feedback.jpg
+  - board: feedback
     alt: Agent diagram with user prompt, reason node, clarification and household extraction
     caption: Reasoning and feedback
     diagram: true
-  - image: ./search.jpg
+  - board: search
     alt: Description space and graph space combined to select a layout
     caption: Semantic and graph search
     diagram: true
-  - image: ./adaptation.jpg
+  - board: adaptation
     alt: Layouts adapted to new boundaries by deleting or swapping rooms, and a case where adaptation fails
     caption: Layout adaptation
     diagram: true
-  - image: ./benchmark.jpg
+  - board: benchmark
     alt: Radar charts comparing Qwen3, Gemini 2.5 Flash and Claude Haiku 4.5
     caption: Language model benchmark
     diagram: true
-  - image: ./prompts.jpg
+  - board: prompts
     alt: Nine test prompts for three households, each described first by household, then by rooms and layout, then by daily routine
     caption: Test prompts
     diagram: true

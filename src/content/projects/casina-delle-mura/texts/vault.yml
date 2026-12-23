@@ -1,0 +1,15 @@
+# Board "vault". Pictures are in ../images/.
+image: vault-layers.jpg
+width: 86
+alt: Exploded axonometric of the vault consolidation, layer by layer
+labelSize: 2.5
+labels:
+  - {x: 8.7, y: 11.4, text: '**Consolidation**'}
+  - {x: 8.7, y: 27.6, text: Consolidation layer}
+  - {x: 8.7, y: 40.5, text: Resin and steel-fibre bands}
+  - {x: 8.7, y: 56.2, text: Stiffening ribs}
+  - {x: 8.7, y: 67.1, text: '**Existing state**'}
+  - {x: 8.7, y: 70.2, text: Terracotta tubes}
+  - {x: 8.7, y: 73.8, text: Sedimentary calcarenite}
+  - {x: 8.7, y: 77.5, text: Compact limestone}
+  - {x: 8.7, y: 90.1, text: Centring}

@@ -1,0 +1,7 @@
+# Board "step-3". Pictures are in ../images/.
+image: flow-map.jpg
+alt: Map of Porta with water flow paths, flood hotspots and plane trees
+legend:
+  - {color: '#12141C', label: 'The 832 planes, marked with a cross', shape: diamond}
+  - {color: '#263c66', label: 'Water flow paths, by upstream area', shape: line}
+  - {color: '#683626', label: 'Flood hotspots, hazard index 40 or more', shape: square}
