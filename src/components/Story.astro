@@ -49,7 +49,7 @@ const sizes = (s: Story[number]) => {
               <figure>
                 {i.board && <Board slug={slug} name={i.board} />}
                 {i.video && (i.controls
-                  ? <video src={url(i.video)} poster={i.poster && url(i.poster)} controls muted playsinline preload="none"></video>
+                  ? <video src={url(i.video)} poster={i.poster && url(i.poster)} controls controlslist="nodownload" muted playsinline preload="none"></video>
                   : <video src={url(i.video)} poster={i.poster && url(i.poster)} aria-label={i.alt || i.caption} autoplay loop muted playsinline></video>)}
                 {i.image && <div class="st-pic"><Themed dark={i.dark} src={i.image} alt={i.alt} formats={[...formats]} fallbackFormat="jpg" widths={[480, 800, 1200, 1800, 2400]} sizes={sizes(s)} loading="lazy" /></div>}
                 {i.caption && <figcaption class="mono">{i.caption}</figcaption>}

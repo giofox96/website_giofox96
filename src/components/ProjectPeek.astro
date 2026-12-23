@@ -29,7 +29,7 @@ const intro = (body = '') => body.trim().split(/\r?\n\s*\r?\n/)[0].replace(/\[([
     <template data-peek={projectUrl(p)}>
       <div class="peek-media">
         {video
-          ? <video src={url(video.src)} poster={video.poster && url(video.poster)} aria-label={video.caption ?? d.title} controls muted playsinline loop={video.loop} preload="metadata"></video>
+          ? <video src={url(video.src)} poster={video.poster && url(video.poster)} aria-label={video.caption ?? d.title} controls controlslist="nodownload" muted playsinline loop={video.loop} preload="metadata"></video>
           : <Themed
               class={card && 'fill'}
               light={card && d.cardLight}

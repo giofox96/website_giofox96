@@ -91,7 +91,7 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
             <figure>
               {v.loop
                 ? <video src={url(v.src)} poster={v.poster && url(v.poster)} autoplay loop muted playsinline></video>
-                : <video src={url(v.src)} poster={v.poster && url(v.poster)} controls muted playsinline preload="none"></video>}
+                : <video src={url(v.src)} poster={v.poster && url(v.poster)} controls controlslist="nodownload" muted playsinline preload="none"></video>}
               {v.caption && <figcaption class="mono">{v.caption}</figcaption>}
             </figure>
           ))}
