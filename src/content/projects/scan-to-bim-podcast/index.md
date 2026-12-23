@@ -7,6 +7,7 @@ order: 1
 type: Podcast, interview
 context: MaCAD, IAAC
 summary: A podcast episode on automated scan-to-BIM with Václav Nežerka.
+keywords: [BIM, Point clouds, AI in architecture]
 tags: [Scan-to-BIM, Point clouds, Deep learning, IFC, BIM]
 team: [Giovanni Carlo Volpe, David Agudelo]
 course: BIMSC Theory

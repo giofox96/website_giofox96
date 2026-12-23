@@ -8,6 +8,7 @@ order: 6
 type: Web app, Rhino Compute
 context: MaCAD, IAAC
 summary: A web app for designing staircases with sliders and exporting them to CAD.
+keywords: [Parametric design, Design automation, Web development]
 tags: [Rhino Compute, Grasshopper, Web]
 team: [Giovanni Carlo Volpe]
 course: Cloud-based Data Management

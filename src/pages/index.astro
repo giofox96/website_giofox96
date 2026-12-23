@@ -29,7 +29,6 @@ const others = projects.filter((p) => !p.data.featured).sort((a, b) => b.data.ye
   <section class="sec" id="computational">
     <div class="sec-head">
       <div><span class="label">01 · Parametric and algorithmic work</span><h2>{categories.computational.title}</h2></div>
-      <p class="note">Projects where the form comes from an algorithm: form-finding, optimisation, aggregation and data-driven tools. Recent work from the MaCAD at IAAC, then earlier projects from Politecnico di Bari.</p>
     </div>
     <div class="grid lead">
       {featured('computational').map((p) => <ProjectCard project={p} lead />)}
@@ -39,7 +38,6 @@ const others = projects.filter((p) => !p.data.featured).sort((a, b) => b.data.ye
   <section class="sec" id="architecture">
     <div class="sec-head">
       <div><span class="label">02 · Academic and competition work</span><h2>{categories.architecture.title}</h2></div>
-      <p class="note">Design projects from Politecnico di Bari and New York Institute of Technology, from urban scale to timber construction details.</p>
     </div>
     <div class="grid">
       {featured('architecture').map((p) => <ProjectCard project={p} />)}
@@ -49,7 +47,6 @@ const others = projects.filter((p) => !p.data.featured).sort((a, b) => b.data.ye
   <section class="sec" id="other">
     <div class="sec-head">
       <div><span class="label">03 · Index</span><h2>{categories.other.title}</h2></div>
-      <p class="note">Shorter studies and earlier projects. Each opens on its own page.</p>
     </div>
     <div class="table">
       <table>

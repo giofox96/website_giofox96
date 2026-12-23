@@ -10,6 +10,7 @@ location: Ahmedabad, India
 coords: [23.02, 72.57]
 city: Ahmedabad
 summary: A mixed-use block shaped by heat, sun and wind, with 17% less incident radiation.
+keywords: [Environmental design, Climate analysis, Optimisation]
 tags: [Solar radiation, UTCI, Optimisation]
 team: [Giovanni Carlo Volpe, Nihan Malkoç, Sushmitha Ravi, Zeynep Sezen Dursun]
 course: Environmental Analysis

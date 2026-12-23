@@ -9,6 +9,7 @@ context: Competition, honourable mention
 location: Modugno, Bari
 coords: [41.08, 16.78]
 summary: A sequence of accessible plazas around the Magna PT headquarters in Modugno.
+keywords: [Landscape architecture, Public space, Urban design]
 tags: [Landscape, Xeriscaping, Public space]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg

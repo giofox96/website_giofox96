@@ -7,6 +7,7 @@ order: 2
 type: Generative AI, digital essay
 context: MaCAD, IAAC
 summary: "A tool that makes civic interiors \"Instagrammable\", then counts their likes."
+keywords: [Generative AI, Interior design, Image generation]
 tags: [ComfyUI, Flux LoRA, LM Studio, Python]
 team: [Giovanni Carlo Volpe, Marina Osmolovska, Eva Vasileska]
 course: Generative AI

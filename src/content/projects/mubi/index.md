@@ -11,6 +11,7 @@ location: Gran Marrone quarry, Ofanto Valley Park
 coords: [41.06, 16.1]
 city: Ofanto Valley
 summary: A museum of biodiversity in a disused marble quarry.
+keywords: [Parametric design, Cultural architecture, Structural design]
 tags: [Rhino, Grasshopper, Space truss]
 team: [Giovanni Carlo Volpe, Aurora Perta, Dalila Nugnes, Martina Lullo, Ludovica Persano, Lucrezia Candita]
 cover: ./images/cover.jpg

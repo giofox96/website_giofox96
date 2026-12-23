@@ -9,7 +9,8 @@ type: Master's thesis
 context: Politecnico di Bari, research at NYIT
 location: Bronx, New York
 coords: [40.82, -73.92]
-summary: A new timber waterfront for Mott Haven and Melrose, terraced against flooding.
+summary: A new timber waterfront, terraced against flooding.
+keywords: [Timber architecture, Urban regeneration, Adaptive reuse]
 tags: [Glulam, CLT, DLT, Adaptive reuse, Solar and wind analysis, Flood resilience]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg

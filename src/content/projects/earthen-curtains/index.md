@@ -11,6 +11,7 @@ location: Bab al-Luq market, Cairo
 coords: [30.04, 31.25]
 city: Cairo
 summary: A 3D-printed earth vault that tightens where the sun is strongest.
+keywords: [Digital fabrication, Earth architecture, Solar analysis]
 tags: [3D printing, Raw earth, Solar analysis, Kangaroo]
 team: [Giovanni Carlo Volpe]
 course: Complex Forming

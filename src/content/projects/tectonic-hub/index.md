@@ -9,7 +9,8 @@ type: Cultural hub, stochastic aggregation
 context: MaCAD, IAAC
 location: Reykjavík
 coords: [64.15, -21.94]
-summary: Hexagonal modules aggregated into cultural hubs shaped by Reykjavík's wind and light.
+summary: Hexagonal modules aggregated into cultural hubs shaped by wind and light.
+keywords: [Generative design, Modular architecture, Optimisation]
 tags: [WASP, Evolutionary optimisation, k-means]
 team: [Elena Corio, Eva Vasileska, Giovanni Carlo Volpe]
 course: ACESD Studio

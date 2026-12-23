@@ -35,8 +35,9 @@ The front matter in `index.md` drives everything:
 | `course`, `faculty` | Course and teachers, for school work |
 | `link`, `linkLabel` | Source page (IAAC Blog post, competition page) and the text of its link |
 | `order` | Position inside its section |
-| `summary` | One short line for the card |
-| `tags` | Tools and techniques |
+| `summary` | One short line for the card, without repeating the place or the keywords |
+| `keywords` | One to three broad subjects (e.g. `Climate analysis`), on the card and in the page title and description for search engines; reuse the ones other projects have, the main one first |
+| `tags` | Tools and techniques, on the project page and in the Project space |
 | `cover`, `coverAlt` | Main image (`./images/cover.jpg`) and its description |
 | `workflow` | Ordered steps, each with `label`, optional `text`, and `image` or `board` |
 | `gallery` | Images or boards for the detail page; `half: true` puts two side by side, `diagram: true` keeps a white background |

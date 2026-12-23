@@ -1,9 +1,6 @@
 ---
 import { Picture } from 'astro:assets';
-import { getEntry } from 'astro:content';
-import { boardImage, firstImage } from '../board';
-import profile from '../data/profile.json';
-import { collaborators, projectUrl, type Project } from '../lib';
+import { projectUrl, type Project } from '../lib';
 
 interface Props {
   project: Project;
@@ -11,17 +8,8 @@ interface Props {
 }
 const { project, lead = false } = Astro.props;
 const d = project.data;
-const meta = [d.type, d.context, d.location, String(d.year)].filter(Boolean);
+const place = d.city ?? d.location;
 const wide = d.highlight;
-// A step drawn as a board is represented by its first picture; one
-// without pictures (a table, a chart) gets no thumbnail.
-const thumbs = await Promise.all(d.workflow.map(async (s) => {
-  if (s.image) return s.image;
-  const board = s.board && (await getEntry('boards', `${project.id}/${s.board}`));
-  const name = board && firstImage(board.data);
-  return name ? boardImage(project.id, name) : undefined;
-}));
-const team = collaborators(d.team, profile.name);
 // Wide cards sit beside their text, so their frame follows the cover's own shape (within
 // limits). Grid cards share a row and keep 4:3; a cover far from that is shown whole
 // instead of cropped, so diagrams and screenshots keep their edges.
@@ -47,26 +35,9 @@ const thumbStyle = [
     loading="lazy"
   />
   <div class="card-body">
-  <h3>
-    <a href={projectUrl(project)}>{d.title}</a>
-    {lead && d.subtitle && <span class="card-sub">{d.subtitle}</span>}
-  </h3>
-  <div class="meta mono">{meta.map((m) => <span>{m}</span>)}</div>
-  {team && <p class="team">{team}</p>}
-  <p>{d.summary}</p>
-  {lead && d.workflow.length > 0 && (
-    <>
-      {thumbs.some(Boolean) && <ol class="flow" aria-hidden="true">
-        {thumbs.map((t, i) => t && (
-          <li>
-            <Picture src={t} alt="" formats={['webp']} fallbackFormat="jpg" widths={[120, 240]} sizes="64px" loading="lazy" />
-            <span>{i + 1}</span>
-          </li>
-        ))}
-      </ol>}
-      <p class="mono flow-text">{d.workflow.map((s) => s.label).join(' → ')}</p>
-    </>
-  )}
-  {d.tags.length > 0 && <div class="tags">{d.tags.map((t) => <span>{t}</span>)}</div>}
+    <h3><a href={projectUrl(project)}>{d.title}</a></h3>
+    <p class="card-sum">{d.summary}</p>
+    <ul class="tags">{d.keywords.map((k) => <li>{k}</li>)}</ul>
+    <p class="meta mono">{place && <span>{place}</span>}<span>{d.year}</span></p>
   </div>
 </article>
