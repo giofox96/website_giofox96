@@ -35,13 +35,13 @@ The front matter in `index.md` drives everything:
 | `course`, `faculty` | Course and teachers, for school work |
 | `link`, `linkLabel` | Source page (IAAC Blog post, competition page) and the text of its link |
 | `order` | Position inside its section |
-| `summary` | Two lines for the card |
+| `summary` | One short line for the card |
 | `tags` | Tools and techniques |
 | `cover`, `coverAlt` | Main image (`./images/cover.jpg`) and its description |
 | `workflow` | Ordered steps, each with `label`, optional `text`, and `image` or `board` |
 | `gallery` | Images or boards for the detail page; `half: true` puts two side by side, `diagram: true` keeps a white background |
 
-The text below the front matter is the project description. Images are converted to AVIF and WebP at several sizes during the build.
+The text below the front matter is the project description: two short paragraphs, about 50 words. A step's `text` is one line. Images are converted to AVIF and WebP at several sizes during the build.
 
 ### Boards
 

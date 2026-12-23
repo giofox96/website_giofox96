@@ -6,7 +6,7 @@ category: computational
 order: 10
 type: Megastructure, structural systems, data workflows
 context: MaCAD, IAAC
-summary: The structure and facade team of a twin-tower hyperbuilding. Program data parsed into loads, a topology-optimised megastructure, mega-diagrid, belt trusses and cores scored on three structural KPIs, then published through Speckle Automate so other teams get CSVs and heatmaps without opening Rhino.
+summary: Structure and facade of a twin-tower megastructure, with live data for every team.
 tags: [Grasshopper, Python, Ameba, Topology optimisation, Speckle, BIM]
 team: [Shuai Zhang, Giovanni Carlo Volpe, Hala Lahlou]
 course: BIMSC Studio, Collaborative Workflows
@@ -17,28 +17,28 @@ coverAlt: Close-up render of the two diagrid towers and the trussed sky bridge b
 workflowTitle: Structural workflow
 workflow:
   - label: Data parsing
-    text: The program team's master dataset, massing and podium translated in Grasshopper and Python into live, self-weight and superimposed loads per slab typology.
+    text: The program team's data becomes loads for each slab type.
     board: data-parsing
   - label: Topology optimisation
-    text: Ameba removes material from the design domain to find the load paths of the megastructure.
+    text: Ameba removes material to find the load paths.
     board: topology-optimisation
   - label: Cores
-    text: 16 × 16 m concrete cores, spaced 40 to 60 m apart for safe egress distances.
+    text: 16 × 16 m concrete cores, 40 to 60 m apart for safe egress.
     board: cores
   - label: Belt trusses
-    text: Belt trusses tie the towers at the sky bridge and the roof, with precast steel joints.
+    text: They tie the towers at the sky bridge and the roof.
     board: belt-truss
   - label: Diagrid logic
-    text: Mega-diagrid with mega-hoops, a cable secondary layer and welded plate joints, subdivided more where curvature is higher.
+    text: A mega-diagrid with cables, denser where curvature is higher.
     board: diagrid-logic
   - label: KPIs
-    text: Three massings compared on column-free area ratio, structural efficiency and material usage intensity.
+    text: Three massings compared on column-free area, efficiency and material.
     board: kpis
   - label: Speckle Automate
-    text: Every Grasshopper commit triggers a Python function that tags elements, writes CSV schedules and heatmaps, and opens an issue in the model.
+    text: Every commit writes schedules and heatmaps, and opens an issue.
     board: how-it-works
   - label: Shared insight
-    text: Structural, data and program teams read the results in the browser, without any local software.
+    text: All teams read the results in the browser.
     board: user-workflow
 videos:
   - src: video/hb02-facade-workflow.mp4
@@ -81,6 +81,6 @@ gallery:
     diagram: true
 ---
 
-Hyperbuilding 02 is a twin-tower megastructure designed by several teams in the BIMSC studio of the MaCAD master. Our team was responsible for structure and facade: turning the program team's data into loads, finding the structural system and measuring it with shared KPIs.
+Hyperbuilding 02 is a twin tower designed by several teams of the MaCAD master. Ours was responsible for structure and facade.
 
-In the Collaborative Workflows course we made those results available to everyone else. A Speckle Automate function runs on every new model version, so the other teams get structured data instead of a raw 3D model. The Revit side of the same tower is in [Megadiagrid](../megadiagrid/). The collaborative workflow is also on the [IAAC Blog](https://blog.iaac.net/digital-tools-for-collaborative-workflows-structure-facade-hb02/).
+A Speckle Automate function shares the results at every new version of the model, so the other teams never have to open Rhino. Read more on the [IAAC Blog](https://blog.iaac.net/digital-tools-for-collaborative-workflows-structure-facade-hb02/), or see the Revit side in [Megadiagrid](../megadiagrid/).

@@ -6,7 +6,7 @@ category: other
 order: 1
 type: Podcast, interview
 context: MaCAD, IAAC
-summary: An IAAC MaCAD podcast episode on automated scan-to-BIM with Václav Nežerka (Czech Technical University in Prague), on Cloud2BIM, AI segmentation of point clouds and as-built models for digital twins.
+summary: A podcast episode on automated scan-to-BIM with Václav Nežerka.
 tags: [Scan-to-BIM, Point clouds, Deep learning, IFC, BIM]
 team: [Giovanni Carlo Volpe, David Agudelo]
 course: BIMSC Theory
@@ -22,10 +22,6 @@ gallery:
     half: true
 ---
 
-With David Agudelo I interviewed Václav Nežerka, researcher at the Faculty of Civil Engineering of the Czech Technical University in Prague, about automating scan-to-BIM.
+With David Agudelo I interviewed Václav Nežerka, of the Czech Technical University in Prague, about Cloud2BIM: a pipeline that turns a point cloud into an IFC or Revit model.
 
-Raw point clouds are hard to use for engineering work until they become structured models. Nežerka walks through Cloud2BIM, a pipeline that takes an uploaded scan and returns an IFC file or a native Revit model. It evens out scan density, finds floor slabs with a model trained on synthetic houses, then traces walls, segments elements and detects openings floor by floor. Moving from RANSAC to AI-based segmentation made it far more tolerant of clutter and noise.
-
-Hidden elements such as foundations or MEP still escape full automation, so the realistic target is around LOD 200 to 300. We closed on how accurate as-built models can feed digital twins linked to live sensor data.
-
-Read the full conversation on the [IAAC Blog](https://blog.iaac.net/automated-scan-to-bim-workflows-through-artificial-intelligence-a-conversation-with-vaclav-nezerka/).
+We talked about AI segmentation, what still escapes automation, and digital twins. Read the conversation on the [IAAC Blog](https://blog.iaac.net/automated-scan-to-bim-workflows-through-artificial-intelligence-a-conversation-with-vaclav-nezerka/).

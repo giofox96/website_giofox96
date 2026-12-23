@@ -9,7 +9,7 @@ type: Landscape
 context: Bari International Archifestival
 location: Bari
 coords: [41.12, 16.87]
-summary: Bari's southern coast reorganised on the grid of the Murattiano district, with gardens, theatres, sports areas, phytoremediation tanks and sea pools, planted with native species only.
+summary: A linear park on Bari's southern coast, laid out on the grid of the Murattiano district.
 tags: [Landscape, Phytoremediation, Native planting, Public space]
 team: [Giovanni Carlo Volpe, Aurora Perta, Felice Mumolo, Simonetta Todisco]
 cover: ./images/cover.jpg
@@ -35,8 +35,6 @@ gallery:
     half: true
 ---
 
-The project is located on the southern coast of Bari and takes the orthogonal grid of the Murattiano district as its reference. The historical grid is reinterpreted to organise a system of green spaces with multiple functions: open-air theatres, urban vegetable gardens, public parks and sports areas.
+The grid of Bari's Murattiano district extends along the southern coast and organises open-air theatres, vegetable gardens, parks and sports areas.
 
-The design also integrates phytoremediation tanks and artificial sea pools, protecting and enhancing the local coastal ecosystem. All plant species, whether for landscaping or cultivation, are native to the region and selected for their adaptability to the local climate.
-
-The project was presented at the Bari International Archifestival, within the "Mediterranean Parks" initiative for the redevelopment of Bari's southern waterfront.
+Phytoremediation tanks and sea pools protect the coastal ecosystem, and all the planting is native.
