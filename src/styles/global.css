@@ -32,6 +32,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* No saving by drag, selection or long press; see scripts/protect.ts. */
+img, video, canvas { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--top-h, 72px) + 16px); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
