@@ -68,7 +68,7 @@ function layout(box: Box, tall: boolean) {
 
 const views = [layout({ w: 1000, h: 600, pad: 16 }, false), layout({ w: 600, h: 1000, pad: 16 }, true)];
 
-const covers = await Promise.all(projects.map((p) => getImage({ src: p.data.cover, width: 240, format: 'webp' })));
+const covers = await Promise.all(projects.map((p) => getImage({ src: (p.data.dot !== 'cover' && p.data.card) || p.data.cover, width: 320, height: 320, fit: 'cover', format: 'webp' })));
 const counts = themes.map((t) => ({ ...t, n: nodeThemes.filter((ts) => ts.includes(t.id)).length })).filter((t) => t.n);
 // Oldest first, so the circles appear in the order the work was done.
 const order = items.map((_, i) => i).sort((a, b) => years[a] - years[b]);
@@ -133,8 +133,8 @@ const delay = Object.fromEntries(order.map((i, k) => [i, k * 70]));
             data-p3={emb3[i].join(' ')}
             data-themes={nodeThemes[i].join(' ')}
             data-title={p.data.title}
-            data-meta={`${p.data.year} · ${p.data.type}`}
-            data-tags={p.data.tags.join(' · ')}
+            data-summary={p.data.summary}
+            data-meta={[...p.data.keywords, p.data.year].join(' · ')}
             aria-label={`${p.data.title}, ${p.data.year}`}
             style={`--ex:${v.sim[i].x};--ey:${v.sim[i].y};--tx:${v.time[i].x};--ty:${v.time[i].y};--d:${delay[i]}ms;--c:${first ? color[first] : 'var(--muted)'}`}
           >
@@ -228,14 +228,18 @@ const delay = Object.fromEntries(order.map((i, k) => [i, k * 70]));
       tip.innerHTML = '';
       const t = document.createElement('strong');
       t.textContent = n.dataset.title ?? '';
+      const s = document.createElement('p');
+      s.textContent = n.dataset.summary ?? '';
       const m = document.createElement('span');
       m.textContent = n.dataset.meta ?? '';
-      tip.append(t, m);
-      if (n.dataset.tags) { const g = document.createElement('span'); g.textContent = n.dataset.tags; tip.append(g); }
+      tip.append(t, s, m);
       tip.hidden = false;
-      const x = Math.min(b.right - box.left + 8, box.width - tip.offsetWidth - 8);
-      tip.style.left = `${Math.max(8, x)}px`;
-      tip.style.top = `${b.top - box.top}px`;
+      // Beside the circle, right or left; under it when neither side has room (phones).
+      const w = tip.offsetWidth + 8;
+      const right = b.right - box.left + 8, left = b.left - box.left - w;
+      const beside = right + w <= box.width ? right : left >= 8 ? left : undefined;
+      tip.style.left = `${beside ?? Math.max(8, Math.min(b.left - box.left, box.width - w))}px`;
+      tip.style.top = `${(beside === undefined ? b.bottom + 8 : b.top) - box.top}px`;
     };
     root.querySelectorAll<SVGElement>('.node').forEach((n) => {
       n.addEventListener('pointerenter', () => show(n));

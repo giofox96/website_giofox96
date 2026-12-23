@@ -18,6 +18,7 @@ cover: ./images/cover.jpg
 coverAlt: The white lattice pavilion standing on curved legs in a park, people relaxing on the grass around it
 card: ./images/card.jpg
 cardAlt: The white lattice pavilion standing on its legs in Piazza della Signoria, Florence
+dot: cover
 workflow:
   - label: Form-finding
     text: A relaxed mesh from base points, with Kangaroo.

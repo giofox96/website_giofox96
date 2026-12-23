@@ -20,6 +20,7 @@ cover: ./images/cover.jpg
 coverAlt: The cultural hub lit from inside on a dark winter morning at the Old Harbour
 card: ./images/card.jpg
 cardAlt: The cultural hub lit from inside at the Old Harbour under the snow, with coloured houses and fishing boats
+dot: cover
 workflowTitle: Computational workflow
 workflow:
   - label: Topology grid

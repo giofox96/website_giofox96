@@ -18,6 +18,7 @@ cover: ./images/cover.jpg
 coverAlt: The museum's faceted crystalline volumes in the quarry, a visitor walking on the path in front
 card: ./images/card.jpg
 cardAlt: The museum's faceted volumes at sunset, a visitor crossing the water on stone slabs
+dot: cover
 workflow:
   - label: Building volume
     image: ./images/step-1.jpg

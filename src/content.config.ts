@@ -41,6 +41,8 @@ const projects = defineCollection({
       // Stronger picture for the home-page card and link previews; left out, the cover is used.
       card: image().optional(),
       cardAlt: z.string().optional(),
+      // Which picture fills the circle in the Project space: the card's, unless this says cover.
+      dot: z.enum(['card', 'cover']).optional(),
       // How the picture sits in the home-page card. Left out, the card picks: it crops
       // a cover close to the card's shape and fits a much wider or taller one whole.
       coverFit: z.enum(['cover', 'contain']).optional(),
