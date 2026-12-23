@@ -1,0 +1,39 @@
+/* Project overlay on the home page */
+html:has(dialog.peek[open]) { overflow: hidden; scrollbar-gutter: stable; }
+dialog.peek { width: min(1680px, 94vw); max-width: none; max-height: 92dvh; margin: auto; padding: 0; border: 1px solid var(--line); background: var(--bg); color: var(--ink); overflow: auto; overscroll-behavior: contain; }
+dialog.peek::backdrop { background: rgb(10 11 16 / .72); }
+.peek-body { display: grid; grid-template-columns: minmax(0, 1fr) clamp(300px, 27vw, 420px); min-height: min(62dvh, 640px); }
+.peek-media { display: grid; place-items: center; background: var(--surface); border-right: 1px solid var(--line); min-width: 0; }
+.peek-media :is(img, video) { width: 100%; height: auto; max-height: calc(92dvh - 2px); object-fit: contain; }
+/* A card picture is made to be cropped, so it covers the column; a cover is shown whole. */
+.peek-media .fill { height: 100%; object-fit: cover; }
+.peek-media video { display: block; }
+.peek-text { display: flex; flex-direction: column; gap: 16px; padding: 28px; min-width: 0; }
+.peek-text h2 { font-size: clamp(1.6rem, 2.6vw, 2.3rem); padding-right: 40px; overflow-wrap: break-word; }
+.peek-text p { margin: 0; text-wrap: pretty; }
+.peek-text .peek-sum { font-size: 19px; line-height: 1.4; }
+.peek-text .facts { border-top-color: var(--line); }
+.peek-text .facts div { grid-template-columns: 64px minmax(0, 1fr); }
+.peek-text .facts dd { font-size: 14px; }
+.peek-text .btn { margin-top: auto; padding: 14px 18px; font-size: 16px; text-align: center; text-decoration: none; }
+.peek-text .btn:hover { color: var(--accent-ink); }
+.peek-close { position: absolute; top: 14px; right: 14px; z-index: 1; width: 40px; height: 40px; padding: 0; font: 22px/1 var(--f-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); cursor: pointer; }
+.peek-close:hover { border-color: var(--ink); }
+
+/* Phones and narrow windows: the whole screen, picture on top, the button always in reach. */
+@media (max-width: 899px) {
+  dialog.peek { width: 100vw; height: 100dvh; max-height: none; border: 0; }
+  .peek-body { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: 100%; padding-top: 60px; }
+  .peek-media { border-right: 0; border-block: 1px solid var(--line); }
+  .peek-media :is(img, video) { max-height: 60dvh; }
+  .peek-media .fill { height: auto; }
+  .peek-text { padding: 20px var(--gutter) 0; }
+  .peek-text h2 { padding-right: 0; }
+  .peek-text .btn { position: sticky; bottom: 16px; margin-bottom: 16px; box-shadow: 0 16px 0 var(--bg), 0 -8px 0 var(--bg); }
+  .peek-close { position: fixed; top: 10px; right: var(--gutter); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.peek[open] { animation: peek-in .22s ease-out; }
+  dialog.peek[open]::backdrop { animation: fade .22s ease-out; }
+}
+@keyframes peek-in { from { opacity: 0; transform: translateY(16px); } }
