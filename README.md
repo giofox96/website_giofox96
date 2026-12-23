@@ -41,6 +41,7 @@ The front matter in `index.md` drives everything:
 | `cover`, `coverAlt` | Main image (`./images/cover.jpg`) and its description |
 | `card`, `cardAlt` | Optional stronger picture for the home-page card, 4:3 (or wide, for highlighted projects); without it the card uses the cover |
 | `dot` | Picture in the Project space circle: the card's by default, `cover` to keep the cover |
+| `themed` | `true` makes the project's boards follow the light and dark theme (see below); otherwise they stay on a white sheet |
 | `workflow` | Ordered steps, each with `label`, optional `text`, and `image` or `board` |
 | `gallery` | Images or boards for the detail page; `half: true` puts two side by side, `diagram: true` keeps a white background |
 
@@ -76,8 +77,21 @@ A board is one block, and `items` holds more blocks of the same kind. Every fiel
 | `flow` | Diagram of `nodes` and `edges` |
 | `items`, `cols` or `ratio`, `arrows` | Inner blocks, equal columns or uneven ones (`[2, 1]`), arrows between them |
 | `box` | Frame around the block |
+| `dark` | How the block turns dark in a themed project, see below |
 
 The full list, with the options of each field, is the schema in `src/board.ts`. A misspelt field or a missing picture stops the build with the name of the file.
+
+### Light and dark
+
+In a project with `themed: true`, the dark version of each board is made during the build from the same files: replace a picture and its dark version follows. The colours of legends, scales and charts are turned with the same rule as the pictures, so they always match. `dark` on a block sets how, for the block and everything inside it:
+
+| `dark` | Use it for |
+|---|---|
+| `flip` (default) | Plans, maps and diagrams: white becomes the dark sheet, black lines become light, strong tones stay strong |
+| `keep` | Drawings whose colours carry a meaning in the text: only paper, greys and black lines change |
+| `none` | Photos, renders and screenshots: the same picture in both themes |
+
+Pictures outside boards never change. The rule is in `src/dark.ts`.
 
 `scripts/export-boards.mjs` saves every board as PNG and as PDF with live text, for portfolios and slides.
 

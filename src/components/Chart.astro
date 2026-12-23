@@ -1,10 +1,11 @@
 ---
-import type { BlockData } from '../board';
+import { tint as themed, type BlockData, type Tone } from '../board';
 
-interface Props { chart: NonNullable<BlockData['chart']>; }
-const { chart: c } = Astro.props;
+interface Props { chart: NonNullable<BlockData['chart']>; tone?: Tone; }
+const { chart: c, tone } = Astro.props;
+const paint = (color: string) => themed(color, tone);
 const palette = ['#8E9AFF', '#D98A4E', '#12141C', '#8A93A6'];
-const tint = (i: number) => c.series[i]?.color ?? palette[i % palette.length];
+const tint = (i: number) => paint(c.series[i]?.color ?? palette[i % palette.length]);
 const n2 = (v: number) => Math.round(v * 100) / 100;
 
 const W = c.kind === 'bars' ? 420 : c.kind === 'radar' ? 300 : c.kind === 'pie' ? 160 : 760;
@@ -35,7 +36,7 @@ let at = 0;
 const slices = c.kind !== 'pie' ? [] : c.rows.map((r, i) => {
   const [a, b] = [at, (at += (r[1] / total) * Math.PI * 2)];
   const p = (t: number) => `${n2(80 + 72 * Math.sin(t))},${n2(80 - 72 * Math.cos(t))}`;
-  return { label: r[0], d: `M80,80L${p(a)}A72,72 0 ${b - a > Math.PI ? 1 : 0} 1 ${p(b)}Z`, fill: c.series[0]?.colors?.[i] ?? palette[i] };
+  return { label: r[0], d: `M80,80L${p(a)}A72,72 0 ${b - a > Math.PI ? 1 : 0} 1 ${p(b)}Z`, fill: paint(c.series[0]?.colors?.[i] ?? palette[i]) };
 });
 const mark = (shape: string, px: number, py: number) =>
   shape === 'diamond' ? `M${px},${py - 6}l6,6l-6,6l-6,-6Z`
@@ -61,7 +62,7 @@ const wide = c.kind === 'columns' || c.kind === 'scatter';
     <g>
       {bars.map((s, k) => s.values.map((v, i) => {
         const left = cx(i) - (bw * bars.length) / 2 + bw * k;
-        return <><rect x={n2(left + 0.5)} y={n2(y(v))} width={n2(bw - 1)} height={n2(H - m.b - y(v))} fill={s.colors?.[i] ?? tint(c.series.indexOf(s))} />{c.showValues && <text class="val" x={n2(left + bw / 2)} y={n2(y(v) - 4)} text-anchor="middle">{v.toFixed(c.digits)}</text>}</>;
+        return <><rect x={n2(left + 0.5)} y={n2(y(v))} width={n2(bw - 1)} height={n2(H - m.b - y(v))} fill={s.colors?.[i] ? paint(s.colors[i]) : tint(c.series.indexOf(s))} />{c.showValues && <text class="val" x={n2(left + bw / 2)} y={n2(y(v) - 4)} text-anchor="middle">{v.toFixed(c.digits)}</text>}</>;
       }))}
       {c.series.filter((s) => s.line).map((s) => (
         <g stroke={tint(c.series.indexOf(s))} fill={tint(c.series.indexOf(s))}>
@@ -85,7 +86,7 @@ const wide = c.kind === 'columns' || c.kind === 'scatter';
   {c.kind === 'bars' && c.rows.map(([t, v], i) => (
     <g>
       <text x={(neg ? zero - 78 : zero) - (neg ? 46 : 10)} y={i * 22 + 18} text-anchor="end">{t}</text>
-      <rect x={n2(v < 0 ? zero + v * unit : zero)} y={i * 22 + 6} width={n2(Math.abs(v) * unit)} height="15" fill={v < 0 ? '#8E9AFF' : '#D98A4E'} />
+      <rect x={n2(v < 0 ? zero + v * unit : zero)} y={i * 22 + 6} width={n2(Math.abs(v) * unit)} height="15" fill={paint(v < 0 ? '#8E9AFF' : '#D98A4E')} />
       <text class="val" x={n2(zero + v * unit + (v < 0 ? -4 : 4))} y={i * 22 + 18} text-anchor={v < 0 ? 'end' : 'start'}>{neg && v > 0 ? '+' : ''}{v.toFixed(c.digits).replace('-', '−')}</text>
     </g>
   ))}
@@ -102,5 +103,5 @@ const wide = c.kind === 'columns' || c.kind === 'scatter';
       {c.series.map((s, i) => <><polygon class="rad" style={`--c: ${tint(i)}`} points={ring(s.values.map((v) => v / (c.max ?? 1)))} />{s.values.map((v, k) => <circle cx={n2(spoke(k, v / (c.max ?? 1))[0])} cy={n2(spoke(k, v / (c.max ?? 1))[1])} r="3" fill={tint(i)} />)}</>)}
     </g>
   )}
-  {slices.map((s) => <path d={s.d} fill={s.fill} stroke="#fff" stroke-width="1.5"><title>{s.label}</title></path>)}
+  {slices.map((s) => <path d={s.d} fill={s.fill} stroke="var(--sheet)" stroke-width="1.5"><title>{s.label}</title></path>)}
 </svg></div>

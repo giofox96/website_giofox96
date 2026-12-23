@@ -1,11 +1,11 @@
 ---
-// A board from texts/<name>.yml, always on a white sheet like the diagrams around it.
+// A board from texts/<name>.yml: on a white sheet, or following the theme in a themed project.
 import { getEntry } from 'astro:content';
 import Block from './Block.astro';
 
-interface Props { slug: string; name: string; }
-const { slug, name } = Astro.props;
+interface Props { slug: string; name: string; themed?: boolean; }
+const { slug, name, themed = false } = Astro.props;
 const entry = await getEntry('boards', `${slug}/${name}`);
 if (!entry) throw new Error(`Board not found: src/content/projects/${slug}/texts/${name}.yml`);
 ---
-<div class="board" data-board={`${slug}/${name}`}><div class="board-in"><Block slug={slug} block={entry.data} /></div></div>
+<div class:list={['board', themed ? 'themed' : 'white']} data-board={`${slug}/${name}`}><div class="board-in"><Block slug={slug} block={entry.data} tone={themed ? 'flip' : undefined} /></div></div>

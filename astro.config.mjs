@@ -12,5 +12,7 @@ export default defineConfig({
   integrations: [sitemap()],
   image: {
     responsiveStyles: false,
+    // Sharp, plus the dark versions of the drawings.
+    service: { entrypoint: './src/image-service.ts' },
   },
 });
