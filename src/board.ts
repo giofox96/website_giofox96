@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import { z } from 'astro/zod';
+import { darkColor, type DarkMode } from './dark';
 
 // A board is a slide or annotated drawing rebuilt as real text plus clean images.
 // Its text lives in src/content/projects/<slug>/texts/<board>.yml and its pictures in
@@ -118,6 +119,9 @@ const base = z.object({
   ratio: z.array(z.number()).optional(),
   arrows: z.boolean().default(false),
   box: z.boolean().default(false),
+  // In a themed project, how pictures and colours turn dark, for this block and the ones inside:
+  // flip (the default), keep (only paper and black lines change) or none (photos and renders).
+  dark: z.enum(['flip', 'keep', 'none']).optional(),
 });
 
 export type BlockData = z.output<typeof base> & { items: BlockData[] };
@@ -135,6 +139,21 @@ const file = <T,>(set: Record<string, () => Promise<T>>, slug: string, name: str
 };
 export const boardImage = async (slug: string, name: string) => (await file(images, slug, name)).default;
 export const boardSvg = (slug: string, name: string) => file(svgs, slug, name);
+
+/** How a block turns dark; undefined on a board that stays white in both themes. */
+export type Tone = DarkMode | 'none' | undefined;
+
+// The colours of the site itself, which already have a dark version in the style sheets.
+const tokens: Record<string, string> = {
+  '#12141c': 'var(--ink)', '#566074': 'var(--muted)', '#c6ccd8': 'var(--line)', '#e4e7ee': 'var(--grid)', '#fff': 'var(--sheet)', '#ffffff': 'var(--sheet)',
+  '#4650c8': 'var(--accent-text)', '#8e9aff': 'var(--accent)', '#d98a4e': 'var(--warm)',
+};
+/** A colour from texts/ as CSS that follows the theme. */
+export const tint = (color: string, tone: Tone) =>
+  !tone || tone === 'none' || !/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(color) ? color : tokens[color.toLowerCase()] ?? `light-dark(${color}, ${darkColor(color, tone)})`;
+/** The same for the colours inside a drawing. */
+export const tintSvg = (svg: string, tone: Tone) =>
+  svg.replace(/(fill|stroke)="(#[0-9a-f]{3,6})"/gi, (_, prop, color) => `${prop}="${tint(color, tone)}"`);
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 /** The little Markdown boards need: **bold**, *italic* and line breaks. */

@@ -17,16 +17,18 @@
   --f-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
   --gutter: clamp(16px, 4vw, 48px);
   color-scheme: light;
+  /* Which of two pictures shows. */
+  --on-light: block; --on-dark: none;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0F1118; --surface: #161924; --ink: #E9EBF3; --muted: #9AA1B3;
-    --line: #2B3040; --accent: #8E9AFF; --accent-ink: #0F1118; --accent-text: #8E9AFF; --warm: #E5A36E; color-scheme: dark;
+    --line: #2B3040; --accent: #8E9AFF; --accent-ink: #0F1118; --accent-text: #8E9AFF; --warm: #E5A36E; color-scheme: dark; --on-light: none; --on-dark: block;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0F1118; --surface: #161924; --ink: #E9EBF3; --muted: #9AA1B3;
-  --line: #2B3040; --accent: #8E9AFF; --accent-ink: #0F1118; --accent-text: #8E9AFF; --warm: #E5A36E; color-scheme: dark;
+  --line: #2B3040; --accent: #8E9AFF; --accent-ink: #0F1118; --accent-text: #8E9AFF; --warm: #E5A36E; color-scheme: dark; --on-light: none; --on-dark: block;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -215,6 +217,7 @@ dialog.lb[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
 dialog.lb::backdrop { background: rgba(10, 11, 16, .6); }
 .lb-stage { overflow: auto; display: grid; place-items: center; padding: 16px; overscroll-behavior: contain; }
 .lb-stage img { max-width: 100%; max-height: calc(100dvh - 90px); width: auto; height: auto; object-fit: contain; background: #fff; cursor: zoom-in; user-select: none; -webkit-user-drag: none; }
+.lb-stage img.on-dark { background: none; }
 dialog.lb.zoom .lb-stage { display: flex; }
 dialog.lb.zoom .lb-stage img { margin: auto; flex: none; }
 dialog.lb.zoom .lb-stage img { max-width: none; max-height: none; cursor: grab; }

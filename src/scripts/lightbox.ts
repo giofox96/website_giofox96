@@ -9,7 +9,9 @@ if (dialog) {
   const cap = dialog.querySelector<HTMLElement>('.lb-cap')!;
   const count = dialog.querySelector<HTMLElement>('.lb-count')!;
   const zoomBtn = dialog.querySelector<HTMLButtonElement>('.lb-zoom')!;
-  const images = [...document.querySelectorAll<HTMLImageElement>('.p-cover img, .steps .pic img, .gallery img')];
+  const all = [...document.querySelectorAll<HTMLImageElement>('.p-cover img, .steps .pic img, .gallery img')];
+  // Boards hold a picture per theme: the viewer steps through the ones that show.
+  let images = all;
   let index = 0;
 
   // Largest candidate across every <source> and the <img> itself.
@@ -53,16 +55,17 @@ if (dialog) {
       pre.onload = () => { if (images[index] === img) big.src = full; };
       pre.src = full;
     }
+    big.classList.toggle('on-dark', img.classList.contains('on-dark'));
     big.alt = img.alt;
     cap.textContent = caption(img) ?? '';
     count.textContent = `${index + 1} / ${images.length}`;
   };
 
-  images.forEach((img, i) => {
+  all.forEach((img) => {
     img.classList.add('zoomable');
     img.tabIndex = 0;
     img.setAttribute('role', 'button');
-    const open = () => { show(i); dialog.showModal(); };
+    const open = () => { images = all.filter((x) => x.checkVisibility()); show(images.indexOf(img)); dialog.showModal(); };
     img.addEventListener('click', open);
     img.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
   });

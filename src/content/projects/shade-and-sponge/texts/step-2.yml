@@ -1,4 +1,6 @@
 # Board "step-2". Pictures are in ../images/.
+# The note reads the depth of the crown colours, so they stay the same in the dark theme.
+dark: keep
 items:
   - ratio: [1, 3]
     items:

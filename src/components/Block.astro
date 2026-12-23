@@ -1,22 +1,26 @@
 ---
 import { Image } from 'astro:assets';
-import { boardImage, boardSvg, inline, paragraphs, type BlockData } from '../board';
+import { boardImage, boardSvg, inline, paragraphs, tint, tintSvg, type BlockData, type Tone } from '../board';
 import Chart from './Chart.astro';
 import Flow from './Flow.astro';
 
-interface Props { slug: string; block: BlockData; }
+interface Props { slug: string; block: BlockData; tone?: Tone; }
 const { slug, block: b } = Astro.props;
+const tone = Astro.props.tone && (b.dark ?? Astro.props.tone);
 const img = b.image ? await boardImage(slug, b.image) : undefined;
-const svg = b.svg ? await boardSvg(slug, b.svg) : undefined;
+// Two pictures, one per theme; the browser only loads the one that shows.
+const versions = tone === 'flip' || tone === 'keep' ? [{ class: 'on-light' }, { class: 'on-dark', dark: tone }] : [{}];
+const svg = b.svg ? tintSvg(await boardSvg(slug, b.svg), tone) : undefined;
 const cols = b.ratio ? b.ratio.length : b.cols ?? 1;
 const template = b.ratio ? b.ratio.map((r) => `minmax(0, ${r}fr)`).join(' ') : `repeat(${cols}, minmax(0, 1fr))`;
 // Text reads as a caption under a picture, so pictures side by side start on the same line.
 const pictures = !b.image && !b.svg && b.items.some((i) => i.image);
 const under = Boolean(b.image || b.svg || pictures);
 const s = b.scale;
+const ramp = s?.colors.map((c) => tint(c, tone)) ?? [];
 const stops = s && (s.steps
-  ? s.colors.map((c, i) => `${c} ${(i / s.colors.length) * 100}% ${((i + 1) / s.colors.length) * 100}%`).join(', ')
-  : s.colors.join(', '));
+  ? ramp.map((c, i) => `${c} ${(i / ramp.length) * 100}% ${((i + 1) / ramp.length) * 100}%`).join(', ')
+  : ramp.join(', '));
 ---
 <div class:list={['bk', { box: b.box }]}>
   {b.label && <span class="bk-label">{b.label}</span>}
@@ -24,13 +28,13 @@ const stops = s && (s.steps
   {b.text && !under && <div class="bk-text" set:html={paragraphs(b.text)} />}
   {img && (
     <div class="shot" style={`max-width: ${b.width ? `${b.width}%` : `${img.width}px`}; --ls: ${b.labelSize}cqw`}>
-      <Image src={img} alt={b.alt ?? b.title ?? ''} format="webp" widths={[320, 640, 1200, 2000].filter((w) => w < img.width).concat(Math.min(img.width, 2000))} sizes={cols > 1 ? '50vw' : '(min-width: 1250px) 700px, 100vw'} loading="lazy" />
+      {versions.map((v) => <Image {...v} src={img} alt={b.alt ?? b.title ?? ''} format="webp" widths={[320, 640, 1200, 2000].filter((w) => w < img.width).concat(Math.min(img.width, 2000))} sizes={cols > 1 ? '50vw' : '(min-width: 1250px) 700px, 100vw'} loading="lazy" />)}
       {b.labels.map((l) => <span class:list={['pin-l', l.align, { vertical: l.vertical, light: l.light }]} style={`left: ${l.x}%; top: ${l.y}%`} set:html={inline(l.text)} />)}
     </div>
   )}
   {svg && <div class="bk-svg" style={b.width ? `max-width: ${b.width}%` : undefined} set:html={svg} />}
   {b.flow && <Flow flow={b.flow} />}
-  {b.chart && <Chart chart={b.chart} />}
+  {b.chart && <Chart chart={b.chart} tone={tone} />}
   {b.text && under && !pictures && <div class="bk-text" set:html={paragraphs(b.text)} />}
   {s && (
     <div class="scale">
@@ -41,7 +45,7 @@ const stops = s && (s.steps
   )}
   {b.legend.length > 0 && (
     <ul class:list={['legend', { row: b.items.length > 0 || b.chart }]}>
-      {b.legend.map((l) => <li><i class={l.shape} style={l.color && `--c: ${l.color}`}></i><span set:html={inline(l.label)} />{l.value && <b>{l.value}</b>}</li>)}
+      {b.legend.map((l) => <li><i class={l.shape} style={l.color && `--c: ${tint(l.color, tone)}`}></i><span set:html={inline(l.label)} />{l.value && <b>{l.value}</b>}</li>)}
     </ul>
   )}
   {b.stats.length > 0 && <dl class="stats">{b.stats.map((x) => <div><dd>{x.value}</dd><dt set:html={inline(x.label)} /></div>)}</dl>}
@@ -54,7 +58,7 @@ const stops = s && (s.steps
   {b.list.length > 0 && <ul class="bk-list">{b.list.map((x) => <li set:html={inline(x)} />)}</ul>}
   {b.items.length > 0 && (
     <div class:list={['bk-items', { arrows: b.arrows, many: cols > 3, multi: cols > 1 }]} style={`--t: ${template}`}>
-      {b.items.map((i) => <Astro.self slug={slug} block={i} />)}
+      {b.items.map((i) => <Astro.self slug={slug} block={i} tone={tone} />)}
     </div>
   )}
   {b.text && under && pictures && <div class="bk-text" set:html={paragraphs(b.text)} />}

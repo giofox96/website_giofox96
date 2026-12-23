@@ -48,6 +48,8 @@ const projects = defineCollection({
       coverFit: z.enum(['cover', 'contain']).optional(),
       // CSS object-position for a cropped cover, e.g. 'top' or '30% 50%'.
       coverPosition: z.string().optional(),
+      // Boards follow the light and dark theme. Left out, they stay on a white sheet in both.
+      themed: z.boolean().default(false),
       workflowTitle: z.string().default('Parametric workflow'),
       workflow: z
         .array(z.object({ label: z.string(), text: z.string().optional(), image: image().optional(), board: z.string().optional() }))
