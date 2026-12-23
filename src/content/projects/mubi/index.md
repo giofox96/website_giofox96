@@ -10,12 +10,14 @@ context: Politecnico di Bari
 location: Gran Marrone quarry, Ofanto Valley Park
 coords: [41.06, 16.1]
 city: Ofanto Valley
-summary: A museum of biodiversity in a disused marble quarry.
+summary: Crystals in a disused marble quarry, home to a museum of biodiversity.
 keywords: [Parametric design, Cultural architecture, Structural design]
 tags: [Rhino, Grasshopper, Space truss]
 team: [Giovanni Carlo Volpe, Aurora Perta, Dalila Nugnes, Martina Lullo, Ludovica Persano, Lucrezia Candita]
 cover: ./images/cover.jpg
 coverAlt: The museum's faceted crystalline volumes in the quarry, a visitor walking on the path in front
+card: ./images/card.jpg
+cardAlt: The museum's faceted volumes at sunset, a visitor crossing the water on stone slabs
 workflow:
   - label: Building volume
     image: ./images/step-1.jpg

@@ -7,7 +7,7 @@ featured: true
 order: 7
 type: Pavilion
 context: Politecnico di Bari
-summary: A self-supporting pavilion built entirely from reused concrete blocks.
+summary: A pavilion that holds itself up, made only of reused concrete blocks.
 keywords: [Parametric design, Form-finding, Circular design]
 tags: [Rhino, Grasshopper, Form-finding, Reused concrete blocks]
 team: [Giovanni Carlo Volpe, Aurora Perta]

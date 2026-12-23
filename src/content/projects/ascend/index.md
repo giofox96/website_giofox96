@@ -7,7 +7,7 @@ featured: true
 order: 6
 type: Web app, Rhino Compute
 context: MaCAD, IAAC
-summary: A web app for designing staircases with sliders and exporting them to CAD.
+summary: Design a staircase in the browser and take it straight to CAD.
 keywords: [Parametric design, Design automation, Web development]
 tags: [Rhino Compute, Grasshopper, Web]
 team: [Giovanni Carlo Volpe]
@@ -16,7 +16,8 @@ faculty: Justyna Szychowska, Chuck Driesler, Sophie Moore
 link: https://blog.iaac.net/ascend-democratizing-parametric-staircase-design-from-web-to-cad/
 cover: ./images/cover.jpg
 coverAlt: The Ascend web app showing a spiral staircase with its parameter panel
-coverFit: contain
+card: ./images/card.jpg
+cardAlt: A steel and wood spiral staircase on a green background
 workflowTitle: How it works
 workflow:
   - label: Typology and orientation

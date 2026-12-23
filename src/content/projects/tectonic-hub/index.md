@@ -9,7 +9,7 @@ type: Cultural hub, stochastic aggregation
 context: MaCAD, IAAC
 location: Reykjavík
 coords: [64.15, -21.94]
-summary: Hexagonal modules aggregated into cultural hubs shaped by wind and light.
+summary: Hexagonal modules that grow into a building, shaped by wind and light.
 keywords: [Generative design, Modular architecture, Optimisation]
 tags: [WASP, Evolutionary optimisation, k-means]
 team: [Elena Corio, Eva Vasileska, Giovanni Carlo Volpe]
@@ -18,6 +18,8 @@ faculty: Lucia Leva Fuentes, James McBennett, Laukik Lad
 link: https://blog.iaac.net/150399-2/
 cover: ./images/cover.jpg
 coverAlt: The cultural hub lit from inside on a dark winter morning at the Old Harbour
+card: ./images/card.jpg
+cardAlt: The cultural hub lit from inside at the Old Harbour under the snow, with coloured houses and fishing boats
 workflowTitle: Computational workflow
 workflow:
   - label: Topology grid

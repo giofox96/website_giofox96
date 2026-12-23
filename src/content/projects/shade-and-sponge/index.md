@@ -11,7 +11,7 @@ context: MaCAD thesis, IAAC
 location: Porta, Nou Barris, Barcelona
 city: Barcelona
 coords: [41.436, 2.177]
-summary: "The right street tree for every position: more shade, no more runoff."
+summary: "Right tree, right place: more shade without more runoff."
 keywords: [Landscape architecture, Climate analysis, Optimisation]
 tags: [Python, LiDAR, UTCI, Pluvial runoff, Linear programming, Ladybug, Vue, Landscape]
 team: [Giovanni Carlo Volpe]
@@ -21,6 +21,8 @@ link: https://giofox96.github.io/shade-and-sponge/
 linkLabel: Open the web tool
 cover: ./images/cover.jpg
 coverAlt: The Shade and Sponge web tool showing Porta in 3D, with buildings in grey and the street trees coloured by species
+card: ./images/card.jpg
+cardAlt: Porta in Barcelona seen from above at night, dark buildings and street trees glowing yellow
 workflowTitle: Method
 workflow:
   - label: Data and rules

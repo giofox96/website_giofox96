@@ -9,7 +9,7 @@ type: Housing
 context: Prix W 2023, competition entry
 location: Paris
 coords: [48.835, 2.38]
-summary: Modular micro-housing inside the sheds of an abandoned freight yard.
+summary: "Small homes under big roofs: micro-housing in an abandoned freight yard."
 keywords: [Adaptive reuse, Modular architecture, Urban regeneration]
 tags: [Housing, Modular micro-housing, Adaptive reuse, 15-minute city]
 link: https://prixw.com/prix-w-2023-fr
@@ -17,6 +17,8 @@ linkLabel: Prix W 2023 competition
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
 coverAlt: Aerial view of the renovated freight yard and its sheds along the Seine
+card: ./images/card.jpg
+cardAlt: Section through a timber freight shed with small homes built under its roof
 gallery:
   - board: analysis
     alt: Paris key map and analysis of uses, transport and green areas around the site

@@ -39,6 +39,7 @@ The front matter in `index.md` drives everything:
 | `keywords` | One to three broad subjects (e.g. `Climate analysis`), on the card and in the page title and description for search engines; reuse the ones other projects have, the main one first |
 | `tags` | Tools and techniques, on the project page and in the Project space |
 | `cover`, `coverAlt` | Main image (`./images/cover.jpg`) and its description |
+| `card`, `cardAlt` | Optional stronger picture for the home-page card, 4:3 (or wide, for highlighted projects); without it the card uses the cover |
 | `workflow` | Ordered steps, each with `label`, optional `text`, and `image` or `board` |
 | `gallery` | Images or boards for the detail page; `half: true` puts two side by side, `diagram: true` keeps a white background |
 

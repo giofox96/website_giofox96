@@ -38,7 +38,10 @@ const projects = defineCollection({
       linkLabel: z.string().default('Full post on the IAAC Blog'),
       cover: image(),
       coverAlt: z.string(),
-      // How the cover sits in the home-page card. Left out, the card picks: it crops
+      // Stronger picture for the home-page card and link previews; left out, the cover is used.
+      card: image().optional(),
+      cardAlt: z.string().optional(),
+      // How the picture sits in the home-page card. Left out, the card picks: it crops
       // a cover close to the card's shape and fits a much wider or taller one whole.
       coverFit: z.enum(['cover', 'contain']).optional(),
       // CSS object-position for a cropped cover, e.g. 'top' or '30% 50%'.

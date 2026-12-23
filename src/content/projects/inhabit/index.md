@@ -8,7 +8,7 @@ highlight: true
 order: 1
 type: AI agent, layout search
 context: MaCAD, IAAC
-summary: A copilot that finds the floor plan that fits the way a household lives.
+summary: Tell it how you live, and it finds the floor plan that fits.
 keywords: [AI in architecture, Housing, Space planning]
 tags: [Python, PlanFinder, HDBSCAN, Grasshopper, RGraphLib, LLM agents, Floor plans]
 team: [Elena Corio, Marina Osmolovska, Giovanni Carlo Volpe, Andrea Cutroni, Symon Kipkemei]
@@ -17,6 +17,8 @@ faculty: João M. Silva, Bao Trinh, Scott Lebow
 link: https://blog.iaac.net/inhabit-rethinking-residential-layout-search-with-spatial-intelligence/
 cover: ./images/cover.jpg
 coverAlt: The inHabit interface with a conversation panel, a selected floor plan and its scores
+card: ./images/card.jpg
+cardAlt: Axonometric of a two-bedroom flat with coloured rooms, and the graph that links them floating above
 workflowTitle: Workflow
 workflow:
   - label: Dataset
