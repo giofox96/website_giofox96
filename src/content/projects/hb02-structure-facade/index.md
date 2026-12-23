@@ -7,6 +7,7 @@ order: 10
 type: Megastructure, structural systems, data workflows
 context: MaCAD, IAAC
 summary: Structure and facade of a twin-tower megastructure, with live data for every team.
+keywords: [Structural design, Topology optimisation, BIM]
 tags: [Grasshopper, Python, Ameba, Topology optimisation, Speckle, BIM]
 team: [Shuai Zhang, Giovanni Carlo Volpe, Hala Lahlou]
 course: BIMSC Studio, Collaborative Workflows

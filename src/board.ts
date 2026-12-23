@@ -136,15 +136,6 @@ const file = <T,>(set: Record<string, () => Promise<T>>, slug: string, name: str
 export const boardImage = async (slug: string, name: string) => (await file(images, slug, name)).default;
 export const boardSvg = (slug: string, name: string) => file(svgs, slug, name);
 
-/** File name of the first picture in a board, for thumbnails. */
-export function firstImage(b: BlockData): string | undefined {
-  if (b.image) return b.image;
-  for (const i of b.items) {
-    const found = firstImage(i);
-    if (found) return found;
-  }
-}
-
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 /** The little Markdown boards need: **bold**, *italic* and line breaks. */
 export const inline = (s: string) =>

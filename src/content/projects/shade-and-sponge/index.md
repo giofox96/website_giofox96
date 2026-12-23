@@ -11,7 +11,8 @@ context: MaCAD thesis, IAAC
 location: Porta, Nou Barris, Barcelona
 city: Barcelona
 coords: [41.436, 2.177]
-summary: A method that picks the right street tree for every position, for more shade and no more runoff.
+summary: "The right street tree for every position: more shade, no more runoff."
+keywords: [Landscape architecture, Climate analysis, Optimisation]
 tags: [Python, LiDAR, UTCI, Pluvial runoff, Linear programming, Ladybug, Vue, Landscape]
 team: [Giovanni Carlo Volpe]
 course: MaCAD Thesis

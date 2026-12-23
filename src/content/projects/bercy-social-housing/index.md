@@ -9,7 +9,8 @@ type: Housing
 context: Prix W 2023, competition entry
 location: Paris
 coords: [48.835, 2.38]
-summary: Modular micro-housing inside the sheds of an abandoned freight yard in Paris.
+summary: Modular micro-housing inside the sheds of an abandoned freight yard.
+keywords: [Adaptive reuse, Modular architecture, Urban regeneration]
 tags: [Housing, Modular micro-housing, Adaptive reuse, 15-minute city]
 link: https://prixw.com/prix-w-2023-fr
 linkLabel: Prix W 2023 competition

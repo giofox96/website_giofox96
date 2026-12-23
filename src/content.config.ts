@@ -26,6 +26,9 @@ const projects = defineCollection({
       // Map label when the last part of `location` is not the place name.
       city: z.string().optional(),
       summary: z.string(),
+      // Up to three broad subjects, shown on the card and used in the page title and description for search.
+      keywords: z.array(z.string()).min(1).max(3),
+      // Tools and techniques: project page and Project space.
       tags: z.array(z.string()).default([]),
       // Group work: everyone on the team, plus the course and its faculty.
       team: z.array(z.string()).default([]),

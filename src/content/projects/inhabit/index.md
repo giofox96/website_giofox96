@@ -9,6 +9,7 @@ order: 1
 type: AI agent, layout search
 context: MaCAD, IAAC
 summary: A copilot that finds the floor plan that fits the way a household lives.
+keywords: [AI in architecture, Housing, Space planning]
 tags: [Python, PlanFinder, HDBSCAN, Grasshopper, RGraphLib, LLM agents, Floor plans]
 team: [Elena Corio, Marina Osmolovska, Giovanni Carlo Volpe, Andrea Cutroni, Symon Kipkemei]
 course: AIA Studio

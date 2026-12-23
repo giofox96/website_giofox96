@@ -10,6 +10,7 @@ location: Uffizi Gallery, Florence
 coords: [43.768, 11.255]
 city: Florence
 summary: Two floors of the Uffizi read as a graph, to see how visitors move.
+keywords: [Spatial analysis, Cultural heritage, Machine learning]
 tags: [Python, TopologicPy, Space syntax, Graph ML, Community detection]
 course: Graph Machine Learning
 faculty: Wassim Jabi, Olga Poletkina

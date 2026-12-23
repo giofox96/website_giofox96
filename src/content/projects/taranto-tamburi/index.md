@@ -9,6 +9,7 @@ context: Politecnico di Bari
 location: Tamburi, Taranto
 coords: [40.49, 17.22]
 summary: New buildings, a transport hub and a colonnade fill the voids of a housing district.
+keywords: [Urban regeneration, Housing, Public space]
 tags: [Urban regeneration, Densification, Public housing, Transport hub]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg

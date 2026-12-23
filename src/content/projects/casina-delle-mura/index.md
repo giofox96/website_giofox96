@@ -9,7 +9,8 @@ type: Restoration
 context: Politecnico di Bari, restoration studio
 location: Palo del Colle, Bari
 coords: [41.04, 16.70]
-summary: Survey and restoration of a rural casina among the olive groves of Palo del Colle.
+summary: Survey and restoration of a rural casina among the olive groves.
+keywords: [Heritage conservation, Photogrammetry, Adaptive reuse]
 tags: [Photogrammetry, Heritage survey, Restoration, Structural consolidation, Reuse]
 cover: ./images/cover.jpg
 coverAlt: Exploded axonometric of the casina with the walls that would overturn in an earthquake coloured green, blue and red

@@ -10,7 +10,8 @@ type: Machine learning, urban noise
 context: MaCAD, IAAC
 location: Barcelona
 coords: [41.39, 2.17]
-summary: Street noise in Barcelona predicted from open data, then tested in five other cities.
+summary: Street noise predicted from open data, then tested in five other cities.
+keywords: [Machine learning, Urban analysis, Geospatial data]
 tags: [XGBoost, SHAP, OpenStreetMap, Space syntax]
 team: [Elena Corio, Andrea Cutroni, Giovanni Carlo Volpe, Symon Kipkemei]
 course: Data Encoding

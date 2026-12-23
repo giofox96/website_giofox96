@@ -7,6 +7,7 @@ order: 9
 type: Structural system, Grasshopper to Revit workflow
 context: MaCAD, IAAC
 summary: A twin-tower diagrid generated in Grasshopper and documented in Revit.
+keywords: [Parametric design, Structural design, BIM]
 tags: [Grasshopper, Karamba, Rhino.Inside.Revit, Revit, Adaptive families, BIM]
 team: [Shuai Zhang, Giovanni Carlo Volpe]
 course: Integrative Modeling

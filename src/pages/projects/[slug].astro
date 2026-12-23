@@ -21,6 +21,9 @@ const d = project.data;
 const { Content } = await render(project);
 const cat = categories[d.category];
 const team = collaborators(d.team, profile.name);
+// Search engines read these: the main subject goes in the title, the rest after the summary.
+const seoTitle = `${d.title} · ${d.keywords[0]}`;
+const description = `${d.summary} ${[d.keywords.join(', '), d.location, d.year].filter(Boolean).join(' · ')}.`;
 const facts = [
   ['Year', String(d.year)],
   ['Type', d.type],
@@ -36,7 +39,7 @@ const n = d.workflow.length;
 const pics = d.workflow.some((s) => s.image || s.board);
 const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
 ---
-<Base title={d.title} description={d.summary} image={d.cover.src}>
+<Base title={seoTitle} description={description} image={d.cover.src}>
   <article>
     <header class="p-head">
       <a class="crumb mono" href={`${url()}#${cat.anchor}`}>{cat.title}</a>

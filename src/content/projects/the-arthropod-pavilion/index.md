@@ -8,6 +8,7 @@ order: 3
 type: Pavilion, structural optimisation
 context: MaCAD, IAAC
 summary: A lattice shell on legs, inspired by the exoskeleton of the horseshoe crab.
+keywords: [Form-finding, Structural optimisation, Biomimicry]
 tags: [Kangaroo, Alpaca4d, Lilypad, Crystallon]
 team: [Shuai Zhang, Giovanni Carlo Volpe]
 course: Structural Optimization
