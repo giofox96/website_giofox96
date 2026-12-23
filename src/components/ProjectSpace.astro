@@ -21,8 +21,8 @@ const radii = items.map((_, i) => radius(i));
 const years = items.map((it) => it.year);
 const y0 = Math.min(...years), y1 = Math.max(...years);
 
-const palette = ['#0EA5B7', '#D97706', '#C026D3', '#16A34A', '#4F5BFF', '#EA580C', '#0D9488', '#E11D48', '#7C3AED', '#65A30D', '#0284C7', '#A16207'];
-const color = Object.fromEntries(themes.map((t, i) => [t.id, palette[i % palette.length]]));
+const familyColor = { digital: 'var(--accent)', build: 'var(--warm)', place: 'var(--muted)' };
+const color = Object.fromEntries(themes.map((t) => [t.id, familyColor[t.family]]));
 const nodeThemes = items.map(themesOf);
 // Wires between the most similar projects, coloured by the first theme they share.
 const wires = links(items).map((w) => ({ ...w, shared: nodeThemes[w.a].filter((t) => nodeThemes[w.b].includes(t)) }));

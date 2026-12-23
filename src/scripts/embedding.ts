@@ -2,22 +2,23 @@
 // themes and tags; classical MDS on their cosine distances gives a 2D map, and a short relaxation
 // keeps the circles from overlapping. Pure functions, no DOM: runs in the Astro frontmatter.
 
-export type Theme = { id: string; label: string; match: RegExp };
+// Families share a colour in the Project space: digital (lilac), build (sand), place (grey).
+export type Theme = { id: string; label: string; family: 'digital' | 'build' | 'place'; match: RegExp };
 
 // Broad themes read from tags, type and title, so that projects with different tools still meet.
 export const themes: Theme[] = [
-  { id: 'param', label: 'Parametric', match: /grasshopper|rhino|parametric|kangaroo|wasp|form-finding|aggregation|space truss|crystallon/i },
-  { id: 'struct', label: 'Structure', match: /structur|space truss|kangaroo|alpaca4d|glulam|clt|dlt|timber|pavilion/i },
-  { id: 'env', label: 'Environment', match: /solar|utci|radiation|environment|climate|noise|wind|flood|earth/i },
-  { id: 'ai', label: 'AI · ML', match: /xgboost|shap|machine learning|graph ml|hdbscan|k-means|llm|comfyui|flux|generative ai|ai agent|lm studio/i },
-  { id: 'fab', label: 'Fabrication', match: /3d.print|raw earth|clay/i },
-  { id: 'urban', label: 'Urban', match: /urban|space syntax|isovist|openstreetmap|regeneration|densification|15-minute|transport|thesis|market|graphs/i },
-  { id: 'code', label: 'Code', match: /python|web|compute|app|planfinder|rgraphlib/i },
-  { id: 'opt', label: 'Optimisation', match: /optimis|evolutionary|lilypad|layout search/i },
-  { id: 'bim', label: 'BIM', match: /\bbim\b|revit|\bifc\b|speckle|rhino\.inside|point cloud|scan-to-bim/i },
-  { id: 'land', label: 'Landscape', match: /landscape|xeriscap|phytoremediation|native planting|garden|public space/i },
-  { id: 'house', label: 'Housing', match: /housing|cohousing|floor plan|dwelling/i },
-  { id: 'reuse', label: 'Reuse', match: /reuse|reused|recycl|circular|raw earth|restor|heritage/i },
+  { id: 'param', label: 'Parametric', family: 'digital', match: /grasshopper|rhino|parametric|kangaroo|wasp|form-finding|aggregation|space truss|crystallon/i },
+  { id: 'struct', label: 'Structure', family: 'build', match: /structur|space truss|kangaroo|alpaca4d|glulam|clt|dlt|timber|pavilion/i },
+  { id: 'env', label: 'Environment', family: 'place', match: /solar|utci|radiation|environment|climate|noise|wind|flood|earth/i },
+  { id: 'ai', label: 'AI · ML', family: 'digital', match: /xgboost|shap|machine learning|graph ml|hdbscan|k-means|llm|comfyui|flux|generative ai|ai agent|lm studio/i },
+  { id: 'fab', label: 'Fabrication', family: 'build', match: /3d.print|raw earth|clay/i },
+  { id: 'urban', label: 'Urban', family: 'place', match: /urban|space syntax|isovist|openstreetmap|regeneration|densification|15-minute|transport|thesis|market|graphs/i },
+  { id: 'code', label: 'Code', family: 'digital', match: /python|web|compute|app|planfinder|rgraphlib/i },
+  { id: 'opt', label: 'Optimisation', family: 'digital', match: /optimis|evolutionary|lilypad|layout search/i },
+  { id: 'bim', label: 'BIM', family: 'digital', match: /\bbim\b|revit|\bifc\b|speckle|rhino\.inside|point cloud|scan-to-bim/i },
+  { id: 'land', label: 'Landscape', family: 'place', match: /landscape|xeriscap|phytoremediation|native planting|garden|public space/i },
+  { id: 'house', label: 'Housing', family: 'build', match: /housing|cohousing|floor plan|dwelling/i },
+  { id: 'reuse', label: 'Reuse', family: 'build', match: /reuse|reused|recycl|circular|raw earth|restor|heritage/i },
 ];
 
 export type Item = { id: string; text: string[]; tags: string[]; category: string; year: number };

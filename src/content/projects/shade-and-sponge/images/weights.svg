@@ -19,12 +19,12 @@
 <circle cx="210" cy="300" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
 <circle cx="110" cy="300" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
 <circle cx="360" cy="213" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
-<circle cx="260" cy="213" r="12" fill="#2B3BFF" stroke="#2B3BFF" stroke-width="2"/>
+<circle cx="260" cy="213" r="12" fill="#8E9AFF" stroke="#8E9AFF" stroke-width="2"/>
 <circle cx="160" cy="213" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
 <circle cx="310" cy="126" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
 <circle cx="210" cy="126" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
 <circle cx="260" cy="40" r="7" fill="#fff" stroke="#566074" stroke-width="2"/>
-<path d="M276,213H470" stroke="#2B3BFF" stroke-width="1.2"/>
+<path d="M276,213H470" stroke="#4650C8" stroke-width="1.2"/>
 <text x="476" y="207.0" font-size="17" fill="#12141C" text-anchor="start" font-weight="600">Balanced mix</text>
 <text x="476" y="227.0" font-size="15" fill="#566074" text-anchor="start" font-weight="400">0.5 summer shade</text>
 <text x="476" y="246.0" font-size="15" fill="#566074" text-anchor="start" font-weight="400">0.25 winter sun</text>

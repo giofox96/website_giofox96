@@ -3,7 +3,7 @@ import type { BlockData } from '../board';
 
 interface Props { chart: NonNullable<BlockData['chart']>; }
 const { chart: c } = Astro.props;
-const palette = ['#2B3BFF', '#D97706', '#12141C', '#8A93A6'];
+const palette = ['#8E9AFF', '#D98A4E', '#12141C', '#8A93A6'];
 const tint = (i: number) => c.series[i]?.color ?? palette[i % palette.length];
 const n2 = (v: number) => Math.round(v * 100) / 100;
 
@@ -85,7 +85,7 @@ const wide = c.kind === 'columns' || c.kind === 'scatter';
   {c.kind === 'bars' && c.rows.map(([t, v], i) => (
     <g>
       <text x={(neg ? zero - 78 : zero) - (neg ? 46 : 10)} y={i * 22 + 18} text-anchor="end">{t}</text>
-      <rect x={n2(v < 0 ? zero + v * unit : zero)} y={i * 22 + 6} width={n2(Math.abs(v) * unit)} height="15" fill={v < 0 ? '#2B3BFF' : '#D97706'} />
+      <rect x={n2(v < 0 ? zero + v * unit : zero)} y={i * 22 + 6} width={n2(Math.abs(v) * unit)} height="15" fill={v < 0 ? '#8E9AFF' : '#D98A4E'} />
       <text class="val" x={n2(zero + v * unit + (v < 0 ? -4 : 4))} y={i * 22 + 18} text-anchor={v < 0 ? 'end' : 'start'}>{neg && v > 0 ? '+' : ''}{v.toFixed(c.digits).replace('-', '−')}</text>
     </g>
   ))}

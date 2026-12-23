@@ -10,5 +10,5 @@ chart:
   guides:
     - {x: PC2, label: Elbow}
 legend:
-  - {color: '#2B3BFF', label: Individual, shape: square}
-  - {color: '#D97706', label: Cumulative, shape: line}
+  - {color: '#8E9AFF', label: Individual, shape: square}
+  - {color: '#D98A4E', label: Cumulative, shape: line}
