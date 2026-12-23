@@ -49,9 +49,6 @@ videos:
     poster: video/inhabit-furniture-clusters.jpg
     caption: HDBSCAN clusters of the furniture catalogue
     loop: true
-  - src: video/inhabit-adapt.mp4
-    poster: video/inhabit-adapt.jpg
-    caption: The adaptation tool reshaping a layout
 gallery:
   - board: interface
     alt: The inHabit interface with six numbered areas
