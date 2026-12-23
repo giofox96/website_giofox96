@@ -40,6 +40,7 @@ The front matter in `index.md` drives everything:
 | `tags` | Tools and techniques, on the project page and in the Project space |
 | `cover`, `coverAlt` | Main image (`./images/cover.jpg`) and its description |
 | `card`, `cardAlt` | Optional stronger picture for the home-page card, 4:3 (or wide, for highlighted projects); without it the card uses the cover |
+| `cardLight`, `cardDark` | Same picture as `card`, same size, drawn for one theme only; the other theme keeps `card`. The Project space uses them too |
 | `dot` | Picture in the Project space circle: the card's by default, `cover` to keep the cover |
 | `coverDark` | How the cover turns dark in the dark theme (see below); leave it out for photos and renders |
 | `workflow` | Ordered steps, each with `label`, optional `text`, and `image` (with an optional `dark`) or `board` |

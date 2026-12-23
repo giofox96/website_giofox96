@@ -18,6 +18,7 @@ link: https://blog.iaac.net/inhabit-rethinking-residential-layout-search-with-sp
 cover: ./images/cover.jpg
 coverAlt: The inHabit interface with a conversation panel, a selected floor plan and its scores
 card: ./images/card.jpg
+cardLight: ./images/card-light.jpg
 cardAlt: Axonometric of a two-bedroom flat with coloured rooms, and the graph that links them floating above
 workflowTitle: Workflow
 workflow:

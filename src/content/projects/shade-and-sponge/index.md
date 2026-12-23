@@ -22,7 +22,8 @@ linkLabel: Open the web tool
 cover: ./images/cover.jpg
 coverAlt: The Shade and Sponge web tool showing Porta in 3D, with buildings in grey and the street trees coloured by species
 card: ./images/card.jpg
-cardAlt: Porta in Barcelona seen from above at night, dark buildings and street trees glowing yellow
+cardLight: ./images/card-light.jpg
+cardAlt: Porta in Barcelona seen from above, grey buildings and street trees in yellow
 workflowTitle: Method
 workflow:
   - label: Data and rules

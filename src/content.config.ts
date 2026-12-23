@@ -42,6 +42,9 @@ const projects = defineCollection({
       coverDark: darkField,
       // Stronger picture for the home-page card and link previews; left out, the cover is used.
       card: image().optional(),
+      // The same card for one theme only; the other theme keeps `card`.
+      cardLight: image().optional(),
+      cardDark: image().optional(),
       cardAlt: z.string().optional(),
       // Which picture fills the circle in the Project space: the card's, unless this says cover.
       dot: z.enum(['card', 'cover']).optional(),
