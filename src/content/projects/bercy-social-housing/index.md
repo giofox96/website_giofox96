@@ -9,7 +9,7 @@ type: Housing
 context: Prix W 2023, competition entry
 location: Paris
 coords: [48.835, 2.38]
-summary: An abandoned freight yard near La Rapée turned into a 15-minute district, with modular micro-housing units set inside renovated industrial sheds.
+summary: Modular micro-housing inside the sheds of an abandoned freight yard in Paris.
 tags: [Housing, Modular micro-housing, Adaptive reuse, 15-minute city]
 link: https://prixw.com/prix-w-2023-fr
 linkLabel: Prix W 2023 competition
@@ -54,10 +54,6 @@ gallery:
     caption: Site plan
 ---
 
-The Bercy Social Housing project reimagines an abandoned freight yard near La Rapée station in Paris and turns it into a socially inclusive, functionally diverse district.
+An abandoned freight yard near La Rapée becomes a district where everything is a short walk away.
 
-Central to the proposal is micro-housing: modular units designed for a range of vulnerable people. The units sit inside renovated industrial sheds, creating layered spaces that combine private, semi-private and public functions. Units are assembled from spatial modules, such as kitchen and bathroom blocks, and grouped into base types, from single rooms to T3 apartments, each with its variations.
-
-The project was an entry to the Prix W 2023 of the Fondation Wilmotte, whose brief, "Un toit pour tous", asked for dignified housing modules slipped under existing, unused roofs.
-
-The project follows the "15-minute city" concept, with every essential service within a short walk. A new urban park, safe pedestrian connections and an ecological corridor reconnect the site to its context.
+Micro-housing units for vulnerable people sit inside the renovated sheds. They are assembled from kitchen, bathroom and bedroom modules, from single rooms to T3 apartments. A park and an ecological corridor reconnect the site to the city.

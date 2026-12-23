@@ -7,7 +7,7 @@ featured: true
 order: 6
 type: Web app, Rhino Compute
 context: MaCAD, IAAC
-summary: An interactive 3D web app for designing staircases. Sliders drive a Grasshopper definition through Rhino Compute, and the result exports as a layered .3dm file ready for CAD.
+summary: A web app for designing staircases with sliders and exporting them to CAD.
 tags: [Rhino Compute, Grasshopper, Web]
 team: [Giovanni Carlo Volpe]
 course: Cloud-based Data Management
@@ -19,15 +19,15 @@ coverFit: contain
 workflowTitle: How it works
 workflow:
   - label: Typology and orientation
-    text: Linear, U-shape or spiral, mirrored on the XZ or YZ plane with the Flip tool.
+    text: Linear, U-shape or spiral, mirrored on two planes.
   - label: Spatial context
-    text: A contextual wall shows the room's boundaries and real proportions.
+    text: A wall shows the room's real proportions.
   - label: Parametric controls
-    text: Rise, width, step and stringer thickness, balusters, handrails and spiral column radius.
+    text: Rise, width, thickness, balusters, handrails and column radius.
   - label: Rhino Compute
-    text: Every change recomputes the Grasshopper definition and sends the mesh back to the browser.
+    text: Every change recomputes the Grasshopper definition.
   - label: Export to CAD
-    text: A layered .3dm file, dimensionally accurate and ready for the BIM or CAD workflow.
+    text: A clean, layered .3dm file.
 videos:
   - src: video/ascend-demo.mp4
     poster: video/ascend-demo.jpg
@@ -41,8 +41,6 @@ gallery:
     half: true
 ---
 
-Designing a staircase means balancing ergonomics, safety rules and form, and it usually happens inside complex CAD software, with the architect involved in every small change. Ascend brings computational design directly into the web browser.
+Ascend brings staircase design from CAD software into the browser, where clients and architects work on the same 3D model.
 
-The app lets clients, interior designers and architects work together in real time on an accurate 3D model. Through sliders and menus, the mathematics of staircase design becomes a set of direct visual commands. Every interaction queries a Rhino Compute backend that recalculates the Grasshopper definition, so each configuration is physically plausible and safely proportioned, not just a picture.
-
-A material library combines structures and finishes, from concrete and plaster to wood, zinc and glass. When the design is ready, Export downloads a clean, layered .3dm file that goes straight into the architect's CAD or BIM workflow.
+Every slider recalculates a Grasshopper definition through Rhino Compute, so each option is accurate and ready to export as a layered .3dm file.

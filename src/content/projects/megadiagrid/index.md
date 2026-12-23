@@ -6,7 +6,7 @@ category: computational
 order: 9
 type: Structural system, Grasshopper to Revit workflow
 context: MaCAD, IAAC
-summary: A twin-tower megadiagrid generated in Grasshopper, scored on column-free area, structural efficiency and material use, then carried into Revit as adaptive node and pipe families with schedules, sections and data-driven views.
+summary: A twin-tower diagrid generated in Grasshopper and documented in Revit.
 tags: [Grasshopper, Karamba, Rhino.Inside.Revit, Revit, Adaptive families, BIM]
 team: [Shuai Zhang, Giovanni Carlo Volpe]
 course: Integrative Modeling
@@ -16,22 +16,22 @@ cover: ./images/cover.jpg
 coverAlt: Two Revit axonometrics of the twin-tower megadiagrid, the second with its diagrid members coloured by radius from blue at the top to red at the base
 workflow:
   - label: Parametric megadiagrid
-    text: The diagrid is the primary structural frame, generated in Grasshopper. Two iterations compared on column-free area ratio (97% to 98.9%), structural efficiency and material use (1091 down to 863 kg/m²).
+    text: Two iterations, with material use down from 1091 to 863 kg/m².
     board: step-1
   - label: Grasshopper to Revit
-    text: Rhino and Grasshopper geometry pushed into Revit through Rhino.Inside.Revit, keeping the parametric model as the single source.
+    text: Rhino.Inside.Revit keeps the parametric model as the single source.
     board: step-2
   - label: Adaptive nodes
-    text: Spherical node families with 3, 4 and 6 adaptive points, 344 placed automatically at the diagrid intersections.
+    text: 344 spherical nodes placed automatically at the intersections.
     board: step-3
   - label: Spline pipes
-    text: Belt trusses and diagrid members as adaptive pipe and spline beam families, 1022 elements in total.
+    text: 1022 trusses and diagrid members as adaptive families.
     board: step-4
   - label: Documentation
-    text: Sections and schedules of floors, members and nodes come straight out of the model.
+    text: Sections and schedules come straight out of the model.
     board: step-5
   - label: Data filters
-    text: View filters colour every member by its radius, from 400 mm at the top to 1500 mm at the base.
+    text: Colour shows the radius of every member, 400 to 1500 mm.
     board: step-6
 videos:
   - src: video/megadiagrid-presentation.mp4
@@ -44,4 +44,4 @@ gallery:
     diagram: true
 ---
 
-A megadiagrid tower developed for the Integrative Modeling course of the MaCAD master. The structure is designed parametrically in Grasshopper, where the geometry carries the structural logic, and then rebuilt in Revit as a fully scheduled BIM model through Rhino.Inside.Revit and custom adaptive families.
+The structure is designed in Grasshopper, then rebuilt in Revit through Rhino.Inside.Revit as a fully scheduled BIM model.

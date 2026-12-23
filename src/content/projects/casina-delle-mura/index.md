@@ -9,7 +9,7 @@ type: Restoration
 context: Politecnico di Bari, restoration studio
 location: Palo del Colle, Bari
 coords: [41.04, 16.70]
-summary: Survey, historical reading and restoration project for a rural casina among the olive groves of Palo del Colle, from photogrammetry and Borri wall cards to collapse mechanisms, consolidations and the roof and vault restoration.
+summary: Survey and restoration of a rural casina among the olive groves of Palo del Colle.
 tags: [Photogrammetry, Heritage survey, Restoration, Structural consolidation, Reuse]
 cover: ./images/cover.jpg
 coverAlt: Exploded axonometric of the casina with the walls that would overturn in an earthquake coloured green, blue and red
@@ -56,8 +56,6 @@ gallery:
     half: true
 ---
 
-Casina delle Mura stands in Palo del Colle, near Bari, on the edge between the town and the olive-growing countryside. The project started from a full survey of the interior and exterior, combining photogrammetry with direct measurement.
+The project started from a full survey of the casina, with photogrammetry and direct measurement. The walls revealed six construction phases, from 1816 to 1960, and the likely collapse mechanisms.
 
-The walls were read type by type with the Borri cards, which traced the building's growth through six construction phases, from 1816 to 1960. The assessment mapped the decay of masonry and plaster, the crack patterns and the way the walls are joined, and from these the likely collapse mechanisms.
-
-The restoration project sets out the interventions: steel ties and ring beams, scuci-cuci repair of the cracked masonry, waterproofing at the base of the walls, a new timber roof, consolidation of the vaults and the reintegration of missing parts.
+The restoration adds steel ties and ring beams, repairs the cracked masonry, consolidates the vaults and gives the building a new timber roof.

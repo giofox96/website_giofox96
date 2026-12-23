@@ -8,7 +8,7 @@ type: Urban regeneration and densification
 context: Politecnico di Bari
 location: Tamburi, Taranto
 coords: [40.49, 17.22]
-summary: Filling the urban voids between public housing blocks, a transport hub that overcomes the drop to the sea, and a colonnade that links church, mall and station.
+summary: New buildings, a transport hub and a colonnade fill the voids of a housing district.
 tags: [Urban regeneration, Densification, Public housing, Transport hub]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
@@ -45,6 +45,6 @@ gallery:
     diagram: true
 ---
 
-The project, set in the Tamburi district of Taranto, aims to revitalise the urban fabric. It fills the large urban voids between public housing blocks and introduces a transport hub that overcomes the drop separating the city from its waterfront.
+The project fills the large voids between the public housing blocks of Tamburi. A transport hub overcomes the drop that separates the district from the sea.
 
-The first phase assessed the area's existing assets: the seascape, the church, a busy shopping mall and a well-placed station. The design builds on them with a colonnade that shapes new squares and connected walkways, tying the neighbourhood's landmarks together.
+A colonnade shapes new squares and links the church, the mall and the station.

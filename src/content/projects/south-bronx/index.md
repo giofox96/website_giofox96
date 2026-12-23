@@ -9,7 +9,7 @@ type: Master's thesis
 context: Politecnico di Bari, research at NYIT
 location: Bronx, New York
 coords: [40.82, -73.92]
-summary: A new waterfront for Mott Haven and Melrose, with a reused warehouse, a market hall, a mixed-use building and a terraced edge against flooding. The volumes are shaped by solar and wind analysis and built in glulam, CLT and DLT.
+summary: A new timber waterfront for Mott Haven and Melrose, terraced against flooding.
 tags: [Glulam, CLT, DLT, Adaptive reuse, Solar and wind analysis, Flood resilience]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
@@ -17,22 +17,22 @@ coverAlt: Aerial view of the timber complex around a raised green courtyard on t
 workflowTitle: Concept
 workflow:
   - label: Volume definition
-    text: The volume defines the spatial boundary of the intervention.
+    text: The volume sets the boundary of the project.
     image: ./images/step-1.jpg
   - label: Courtyard carving
-    text: The central part of the volume is removed to create a large courtyard.
+    text: Its centre is removed to make a large courtyard.
     image: ./images/step-2.jpg
   - label: Urban axis
-    text: A key connection is traced between the northern neighbourhood and the southern waterfront.
+    text: A line connects the neighbourhood to the waterfront.
     image: ./images/step-3.jpg
   - label: Reuse
-    text: The abandoned warehouse below is reactivated, turning the courtyard into an elevated square.
+    text: The old warehouse turns the courtyard into a raised square.
     image: ./images/step-4.jpg
   - label: Elevated pathway
-    text: The axis becomes a raised walkway that bridges the existing and new buildings.
+    text: The axis becomes a walkway between old and new.
     image: ./images/step-5.jpg
   - label: Climatic shaping
-    text: Volumes are refined in height and orientation based on solar and wind analyses.
+    text: Sun and wind refine height and orientation.
     image: ./images/step-6.jpg
 gallery:
   - image: ./images/aerial.jpg
@@ -68,8 +68,6 @@ gallery:
     half: true
 ---
 
-The project is set in the Mott Haven and Melrose neighbourhoods of the Bronx, in New York City, and renovates a section of the coastal area. The site is well connected by public transport and overlooks the water.
+The project renews a stretch of the Bronx coast with a reused warehouse, a market hall and a mixed-use building. A terraced waterfront protects it from flooding.
 
-The proposal includes the renovation of a storage facility, a new market hall and a large mixed-use building that houses both residences and public services. It connects to the train station and builds a terraced waterfront that addresses flooding.
-
-To reduce the environmental impact of construction, almost every structure is built in laminated timber: glulam pillars and beams, CLT walls and DLT slabs.
+Almost every structure is in laminated timber: glulam, CLT and DLT.

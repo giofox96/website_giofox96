@@ -9,7 +9,7 @@ context: MaCAD, IAAC
 location: Uffizi Gallery, Florence
 coords: [43.768, 11.255]
 city: Florence
-summary: The Uffizi's two gallery floors sliced into a grid graph, read through closeness, betweenness, community detection and degree centrality, with shortest paths between the masterpieces a visitor comes for.
+summary: Two floors of the Uffizi read as a graph, to see how visitors move.
 tags: [Python, TopologicPy, Space syntax, Graph ML, Community detection]
 course: Graph Machine Learning
 faculty: Wassim Jabi, Olga Poletkina
@@ -20,16 +20,16 @@ coverAlt: Closeness and degree centrality maps of the Uffizi first and second fl
 workflowTitle: Workflow
 workflow:
   - label: Plan to grid
-    text: Each floor plan is brought from Rhino into TopologicPy and sliced by a regular grid into a shell of small cells.
+    text: Each plan is sliced into small cells with TopologicPy.
     image: ./images/step-1.jpg
   - label: Communities
-    text: Louvain community detection on the cell graph finds dense clusters that read as rooms and functional zones.
+    text: Louvain detection finds clusters that read as rooms.
     image: ./images/step-2.jpg
   - label: Room graph
-    text: The communities are merged into a new shell, and a room-to-room graph is extracted from it.
+    text: The clusters become a room-to-room graph.
     image: ./images/step-3.jpg
   - label: Degree centrality
-    text: Room degree is interpolated back onto the cells, separating busy hubs from secluded rooms.
+    text: It separates busy hubs from quiet rooms.
     image: ./images/step-4.jpg
 gallery:
   - image: ./images/closeness.jpg
@@ -48,8 +48,6 @@ gallery:
     diagram: true
 ---
 
-The Uffizi is a U-shaped administrative building turned into a sequence of enfilade rooms hung off two long corridors. Its first and second floors hold the core of the collection, from Botticelli to Leonardo, Michelangelo and Raphael. The study translates those floors into spatial graphs to measure, rather than guess, how the rooms are connected, reached and walked through.
+The study turns two floors of the Uffizi into spatial graphs, to measure how the rooms are connected, reached and crossed.
 
-Each floor was sliced into a grid and turned into a navigation graph. Closeness centrality finds the spaces that are easiest to reach from everywhere else; betweenness shows the corridors where almost every route converges, the likely congestion points. Community detection then recovers rooms and zones from the unified grid, and a second, room-level graph gives degree centrality, separating gathering hubs from quiet fringes.
-
-Finally, a visitor with a short list of works, such as *The Birth of Venus* or the *Annunciation*, was simulated with points of interest and the shortest route between them. The raw path snaps to grid centres, so it was straightened into a realistic walking line that still respects the walls. The same routes tell curators where crowds will build up and where signage and staff matter most.
+Closeness and betweenness show the most accessible spaces and the likely crowds. Simulated routes between the masterpieces show where signage and staff matter most.

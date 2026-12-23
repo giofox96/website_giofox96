@@ -1,6 +1,6 @@
 ---
 title: Shade and Sponge
-subtitle: A computational method for choosing street-tree replacements that keep shade and rain interception in Barcelona
+subtitle: Choosing street trees that keep shade and rain interception in Barcelona
 year: 2026
 category: computational
 featured: true
@@ -11,7 +11,7 @@ context: MaCAD thesis, IAAC
 location: Porta, Nou Barris, Barcelona
 city: Barcelona
 coords: [41.436, 2.177]
-summary: When a street project must replace trees, which species should go where? A trait-based layout method that picks a species for every position inside Barcelona's tree rules, so that summer shade and storm-water interception improve, or at least do not get worse, compared with what the city actually plants.
+summary: A method that picks the right street tree for every position, for more shade and no more runoff.
 tags: [Python, LiDAR, UTCI, Pluvial runoff, Linear programming, Ladybug, Vue, Landscape]
 team: [Giovanni Carlo Volpe]
 course: MaCAD Thesis
@@ -23,22 +23,22 @@ coverAlt: The Shade and Sponge web tool showing Porta in 3D, with buildings in g
 workflowTitle: Method
 workflow:
   - label: Data and rules
-    text: Barcelona's tree inventory, a leaf-on LiDAR flight, terrain, flood hotspots and the city's own rules (species palette, 15% cap per species, sidewalk sizes) feed one indicator set per tree position.
+    text: Tree inventory, LiDAR, terrain, flood hotspots and the city's rules.
     board: step-1
   - label: Species from LiDAR
-    text: Crown size and leaf density measured from the LiDAR for 30 species, at equal trunk size, instead of values from catalogues.
+    text: Real crown size and leaf density for 30 species.
     board: step-2
   - label: Runoff and flow paths
-    text: An SCS-CN runoff model with a calibrated canopy interception term, and D8 flow routing to find the positions upstream of the flood hotspots.
+    text: A runoff model finds the positions upstream of the floods.
     board: step-3
   - label: Priorities
-    text: Summer shade as a benefit, winter shade as a cost, runoff as a third weight. An exact linear programme (HiGHS) picks one species per position for every mix of weights.
+    text: Summer shade, winter sun and runoff weighed by an exact optimiser.
     board: step-4
   - label: Validation
-    text: The fast sun-and-shadow proxy checked against Ladybug and Infrared City UTCI, a back-test on 26 real replacement groups, and transfer tests in Mataró and Florence.
+    text: Checked on UTCI, 26 real projects, Mataró and Florence.
     board: step-5
   - label: Web tool
-    text: An open tool (Vue, MapLibre, deck.gl) where a design team draws its project area, sets what to keep, move, replace or add, and compares the result with today and with city practice.
+    text: Draw an area, set the actions, compare the results.
     image: ./images/step-6.jpg
 gallery:
   - board: practice-vs-method
@@ -69,10 +69,8 @@ gallery:
     caption: Today, city practice and the method side by side
 ---
 
-Cities replace street trees one at a time, when a tree dies or a street is rebuilt. Barcelona replaced 10,976 between 2018 and 2026, and its largest case is the plane tree, which the city plans to reduce under a 15% cap per species. The city's rules fix how many trees of each species may stand and how large each may be, but no published document estimates what a choice does to a street's shade or storm runoff.
+Cities replace street trees one at a time, without knowing what each choice does to shade and storm runoff. My MaCAD thesis picks species and position together, inside Barcelona's own rules.
 
-Shade and Sponge is a computational method for that choice, and my MaCAD thesis at IAAC, completed in December 2026. When a street project must replace trees, it chooses the species and position of each one, inside the city's rules, so that pedestrian cooling and storm-water interception improve, or at least do not get worse, compared with the city's own practice and with today.
+In the Porta neighbourhood, replacing 832 plane trees this way keeps 102.2% of today's summer shade, against 97.6% with city practice, at equal runoff. City-wide, the method wins in 68 of 69 neighbourhoods.
 
-In Porta, a Barcelona neighbourhood where heat and flooding overlap, replacing the 832 planes at the same species diversity as city practice keeps 102.2% of today's summer shade with the method, against 97.6% with city practice, with less winter shade than today and equal runoff. In a back-test on 26 real replacement groups it gives more summer shade in 23. City-wide it beats practice in 68 of 69 neighbourhoods, and it holds on six of six streets in Mataró and ten of ten sites in Florence. Heat and runoff do not trade off, because both follow crown area and density: the real trade-off is between summer shade and winter sun.
-
-The code, data pipeline and thesis text are open on [GitHub](https://github.com/giofox96/shade-and-sponge).
+Code and thesis are open on [GitHub](https://github.com/giofox96/shade-and-sponge).

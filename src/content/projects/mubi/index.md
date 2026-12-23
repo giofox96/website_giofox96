@@ -10,7 +10,7 @@ context: Politecnico di Bari
 location: Gran Marrone quarry, Ofanto Valley Park
 coords: [41.06, 16.1]
 city: Ofanto Valley
-summary: A museum set in the disused Gran Marrone marble quarry. Its form takes after the crystal structure of pyrite, carried by a space truss whose beams follow the edges of icosahedra.
+summary: A museum of biodiversity in a disused marble quarry.
 tags: [Rhino, Grasshopper, Space truss]
 team: [Giovanni Carlo Volpe, Aurora Perta, Dalila Nugnes, Martina Lullo, Ludovica Persano, Lucrezia Candita]
 cover: ./images/cover.jpg
@@ -77,8 +77,6 @@ gallery:
     half: true
 ---
 
-The MuBi is set within the disused "Gran Marrone" marble quarry, in a section of the Ofanto River Valley Park, and blends into its natural surroundings.
+The MuBi stands in the disused Gran Marrone quarry, in the Ofanto River Valley Park, with terraces that follow the terrain and open to the south.
 
-The train station sits on the northern side of the area, while broad terraces shaped to follow the natural topography face south, opening onto panoramic views.
-
-The architectural form draws on the crystal structure of pyrite. A space truss carries the building, with beams that follow the edges of icosahedra.
+Its form comes from the crystals of pyrite. The beams of its space truss follow the edges of icosahedra.

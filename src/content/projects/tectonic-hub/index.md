@@ -9,7 +9,7 @@ type: Cultural hub, stochastic aggregation
 context: MaCAD, IAAC
 location: Reykjavík
 coords: [64.15, -21.94]
-summary: A kit of hexagonal modules aggregated with WASP into cultural hubs shaped by wind and daylight, tested on two sites in Reykjavík.
+summary: Hexagonal modules aggregated into cultural hubs shaped by Reykjavík's wind and light.
 tags: [WASP, Evolutionary optimisation, k-means]
 team: [Elena Corio, Eva Vasileska, Giovanni Carlo Volpe]
 course: ACESD Studio
@@ -20,25 +20,25 @@ coverAlt: The cultural hub lit from inside on a dark winter morning at the Old H
 workflowTitle: Computational workflow
 workflow:
   - label: Topology grid
-    text: Modules scaled and oriented toward the prevailing wind or along the site's longest axis.
+    text: Modules oriented to the wind or to the site's longest axis.
     board: step-1
   - label: Shortest path
-    text: The shortest path between two grid points along the topological graph.
+    text: The shortest route between two points of the grid.
     board: step-2
   - label: Cores
-    text: Cores placed along the path, within the fire-safety travel distance.
+    text: Placed along the path, within fire-safety distance.
     board: step-3
   - label: First aggregation
-    text: The ground floor grows around the cores with WASP.
+    text: The ground floor grows around the cores.
     board: step-4
   - label: Second aggregation
-    text: The building grows floor by floor in a controlled loop.
+    text: The building grows floor by floor.
     board: step-5
   - label: Third aggregation
-    text: The last step completes the overall volume.
+    text: The last step completes the volume.
     board: step-6
   - label: Wind optimisation
-    text: Evolutionary optimisation picks the pair of grid points whose footprint gives the best pedestrian wind comfort and built area.
+    text: The footprint with the best wind comfort and built area.
     board: step-7
 videos:
   - src: video/tectonic-hub-aggregation.mp4
@@ -95,8 +95,6 @@ gallery:
     caption: AI-enhanced render
 ---
 
-Reykjavík's climate shapes the whole project: strong winds from many directions, up to 27 m/s, and daylight that swings from long summer days to very short winter ones. The system has to adapt, protect and still create comfortable public space.
+Reykjavík has winds of up to 27 m/s and very short winter days. The hub adapts to them with a kit of hexagonal prisms inspired by Iceland's basalt columns.
 
-The form draws on Iceland's basalt columns and on turf houses. The building is a kit of parts derived from the quasi-brick, a twelve-sided polyhedron, rationalised into prisms that stack without gaps. Five module families (core, public, semi-private, support and event) aggregate under rules that give every module access through a core or a public space.
-
-A topological graph on the site places the cores; k-means clustering zones larger sites, and evolutionary optimisation picks the footprint with the best pedestrian wind comfort and built area. The aggregation then grows floor by floor, followed by openings, interior functions, a hexagonal facade clustered into four panel types, and structural analysis.
+Five families of modules grow floor by floor with WASP. Evolutionary optimisation picks the footprint with the best wind comfort and built area.

@@ -10,7 +10,7 @@ context: MaCAD, IAAC
 location: Bab al-Luq market, Cairo
 coords: [30.04, 31.25]
 city: Cairo
-summary: Nubian vaults reinterpreted as a 3D-printed earth roof. Each module is scaled by the solar radiation it receives, so the vault tightens where the sun is strongest and opens where it is mild.
+summary: A 3D-printed earth vault that tightens where the sun is strongest.
 tags: [3D printing, Raw earth, Solar analysis, Kangaroo]
 team: [Giovanni Carlo Volpe]
 course: Complex Forming
@@ -20,19 +20,19 @@ cover: ./images/cover.jpg
 coverAlt: Inside the market, light filtered by pink fabric curtains under the earthen roof, stalls and visitors below
 workflow:
   - label: Solar response
-    text: The roof module follows f(x) = a·x·sin(x), shaped to filter the high summer sun and let in the low winter sun; incident radiation is evaluated on 21 June, 9:00 to 16:00.
+    text: The curve f(x) = a·x·sin(x) filters the high summer sun and lets in the winter sun.
     image: ./images/step-1.jpg
   - label: Interlocking vault
-    text: Truncated-tetrahedron tassels, scaled by the average incident radiation on each vault section.
+    text: Earth tassels scaled by the radiation on each section.
     image: ./images/step-2.jpg
   - label: Supporting structure
-    text: A new steel frame of I-beams and hollow sections carries the vault modules.
+    text: A new steel frame carries the vault modules.
     image: ./images/step-3.jpg
   - label: Filtering curtains
-    text: Fabric curtains under the grid turn direct sun into diffuse, coloured light.
+    text: Fabric turns direct sun into diffuse, coloured light.
     image: ./images/step-4.jpg
   - label: Market layout
-    text: The lowest points of the curtains, projected to the ground, place the stalls through circles and metaballs.
+    text: The lowest points of the curtains place the stalls.
     image: ./images/step-5.jpg
 videos:
   - src: video/earthen-curtains-presentation.mp4
@@ -74,8 +74,6 @@ gallery:
     caption: AI-enhanced render
 ---
 
-Earthen Curtains starts from vernacular architecture and passive sustainability, and in particular from Hassan Fathy and the tradition of Nubian vaults: local raw earth and built-in climatic strategies, carried into a parametric geometric and constructive system.
+Earthen Curtains reinterprets Nubian vaults as a 3D-printed earth roof for a market in Cairo. Its curve filters the high summer sun and lets the winter sun in.
 
-The roof form comes from a mathematical function, f(x) = a·x·sin(x), chosen for its potential for solar modulation. Its curvature filters direct radiation in the hottest summer hours, when the sun is high, and lets the lower sun of autumn and winter warm the space.
-
-The vault is discretised into 3D-printed earth "tassels", truncated tetrahedra scaled along their length. The scale is not fixed: it follows the average incident radiation on each vault section. Smaller tassels tighten the mesh and shade the most exposed areas; larger ones open it and let in more light. Fabric curtains below diffuse the light and colour the space, and the market layout is derived from the same geometry.
+The vault is made of earth “tassels” scaled by the radiation they receive. Fabric curtains below diffuse the light, and their lowest points place the market stalls.

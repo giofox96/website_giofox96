@@ -8,7 +8,7 @@ type: Landscape, xeriscaping
 context: Competition, honourable mention
 location: Modugno, Bari
 coords: [41.08, 16.78]
-summary: The garden of the Magna PT headquarters in Modugno, a sequence of plazas linked by an accessible path, with natural stone and low-water planting.
+summary: A sequence of accessible plazas around the Magna PT headquarters in Modugno.
 tags: [Landscape, Xeriscaping, Public space]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
@@ -33,8 +33,6 @@ gallery:
     half: true
 ---
 
-The project proposes a sustainable reimagining of the green area around the Magna PT S.p.A. headquarters. It is a sequence of interconnected plazas linked by a continuous path that makes both existing buildings and new spaces fully accessible.
+One continuous, accessible path links a sequence of plazas around the Magna PT headquarters, with exhibition areas, an open-air gym and a small amphitheatre.
 
-The outdoor space holds exhibition areas, refreshment zones, new office extensions, an open-air gym and a small amphitheatre. Materials favour natural stone and low-water planting, following xeriscaping principles. The planting combines native southern Italian species, such as olive trees, with others adapted to warm climates.
-
-The project received an honourable mention in the Magna PT competition for the garden of the Modugno site, in May 2022.
+The materials are natural stone and low-water planting. The project received an honourable mention in the company's 2022 competition.

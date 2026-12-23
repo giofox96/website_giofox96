@@ -9,7 +9,7 @@ context: MaCAD, IAAC
 location: Vienna and Berlin
 coords: [48.21, 16.37]
 city: Vienna
-summary: Three cohousing buildings read through room graphs, space syntax, shortest paths and isovists, to find where circulation can become a place to meet.
+summary: Three cohousing buildings analysed to find where circulation can become a place to meet.
 tags: [Python, Space syntax, Isovists, Graph ML, Cohousing]
 team: [Elena Corio, Andrea Cutroni, Giovanni Carlo Volpe, Symon Kipkemei]
 course: Graph Machine Learning
@@ -64,8 +64,6 @@ gallery:
     diagram: true
 ---
 
-Corridors in apartment buildings are usually designed for movement, not for meeting: long, narrow and socially inert. Cohousing projects show that simple moves, such as widening a corridor, opening a view or adding a place to pause, can turn circulation into a social catalyst. These decisions are usually intuitive rather than analytical. The project asks whether spatial analysis can systematically identify opportunities for encounter and inform targeted design interventions.
+Corridors are usually designed for movement, not for meeting. The project asks whether spatial analysis can find where encounters could happen.
 
-Three cohousing buildings were studied: Wohnprojekt Wien and Gleis21 in Vienna, and Spreefeld in Berlin. Each was read through its floor plans, a topological graph of rooms and connections, space syntax centralities (closeness, betweenness and degree), shortest paths and isovists.
-
-Across the three buildings, high visibility and strong spatial connectivity are the conditions that enable encounter, and the single-loaded corridor shows the greatest social potential. An appendix tested node label prediction with a model pretrained on Swiss dwellings; it labelled every room as a bedroom, showing how such models struggle with less standard, socially oriented housing.
+Three cohousing buildings in Vienna and Berlin were read through room graphs, space syntax, shortest paths and isovists. Visibility and connectivity matter most, and the single-loaded corridor shows the greatest potential.

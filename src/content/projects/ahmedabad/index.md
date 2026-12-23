@@ -9,7 +9,7 @@ context: MaCAD, IAAC
 location: Ahmedabad, India
 coords: [23.02, 72.57]
 city: Ahmedabad
-summary: A mixed-use block on a 2,803 m² site, optimised in two phases from massing to shading to cut average incident radiation by 17%.
+summary: A mixed-use block shaped by heat, sun and wind, with 17% less incident radiation.
 tags: [Solar radiation, UTCI, Optimisation]
 team: [Giovanni Carlo Volpe, Nihan Malkoç, Sushmitha Ravi, Zeynep Sezen Dursun]
 course: Environmental Analysis
@@ -59,8 +59,6 @@ gallery:
     diagram: true
 ---
 
-Ahmedabad's climate ranges from 10 °C to 45 °C, with extreme heat stress from March to June, very high solar exposure and low wind at peak hours. The project, by Group D, starts from the city's vernacular answers: thermal mass, natural air movement and deep shading such as verandahs and chajjas.
+In Ahmedabad heat stress is extreme from March to June. The project answers with the city's own devices: courtyards, thermal mass and deep shading.
 
-Across four design explorations, internal courtyards became the central passive strategy, channelling southern breezes and using the stack effect to cool the public spaces. Phase 1 optimised the massing and orientation of the mixed-use volumes, reaching an average incident radiation of 183.95 kWh/m². Phase 2 twisted the forms and added vertical shading, lowering it to 152.51 kWh/m², a 17% improvement.
-
-Courtyards raise the daylight factor in all three blocks, and vertical shading prevents glare. The Universal Thermal Climate Index, before and after the landscape design, completed the assessment.
+A first phase optimised massing and orientation. A second one twisted the volumes and added vertical shading, cutting average radiation from 183.95 to 152.51 kWh/m².
