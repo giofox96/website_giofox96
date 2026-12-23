@@ -10,3 +10,4 @@ music/*.wav
 
 # Graphify knowledge-graph output (local only)
 graphify-out/
+.wrangler/
