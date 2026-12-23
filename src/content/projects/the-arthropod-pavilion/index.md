@@ -7,7 +7,7 @@ featured: true
 order: 3
 type: Pavilion, structural optimisation
 context: MaCAD, IAAC
-summary: A lattice shell on legs, inspired by the exoskeleton of the horseshoe crab.
+summary: A horseshoe crab's shell, turned into a lattice pavilion.
 keywords: [Form-finding, Structural optimisation, Biomimicry]
 tags: [Kangaroo, Alpaca4d, Lilypad, Crystallon]
 team: [Shuai Zhang, Giovanni Carlo Volpe]
@@ -16,6 +16,8 @@ faculty: Aaron Porterfield, Marco Pellegrino, Matea Pinjusic
 link: https://blog.iaac.net/the-arthropod-pavillion/
 cover: ./images/cover.jpg
 coverAlt: The white lattice pavilion standing on curved legs in a park, people relaxing on the grass around it
+card: ./images/card.jpg
+cardAlt: The white lattice pavilion standing on its legs in Piazza della Signoria, Florence
 workflow:
   - label: Form-finding
     text: A relaxed mesh from base points, with Kangaroo.

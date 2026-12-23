@@ -10,7 +10,7 @@ type: Machine learning, urban noise
 context: MaCAD, IAAC
 location: Barcelona
 coords: [41.39, 2.17]
-summary: Street noise predicted from open data, then tested in five other cities.
+summary: How loud is a street? Open data makes a prediction, five other cities test it.
 keywords: [Machine learning, Urban analysis, Geospatial data]
 tags: [XGBoost, SHAP, OpenStreetMap, Space syntax]
 team: [Elena Corio, Andrea Cutroni, Giovanni Carlo Volpe, Symon Kipkemei]
@@ -19,6 +19,8 @@ faculty: Gabriella Rossi, Georgios Bekakos
 link: https://blog.iaac.net/noisexcape-can-open-data-help-us-predict-urban-noise/
 cover: ./images/cover.jpg
 coverAlt: Barcelona's street network coloured by betweenness and straightness centrality
+card: ./images/card.jpg
+cardAlt: Barcelona's streets glowing on a dark background, from violet to yellow by straightness centrality
 workflowTitle: Workflow
 workflow:
   - label: Noise data

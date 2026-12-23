@@ -39,7 +39,7 @@ const n = d.workflow.length;
 const pics = d.workflow.some((s) => s.image || s.board);
 const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
 ---
-<Base title={seoTitle} description={description} image={d.cover.src}>
+<Base title={seoTitle} description={description} image={(d.card ?? d.cover).src}>
   <article>
     <header class="p-head">
       <a class="crumb mono" href={`${url()}#${cat.anchor}`}>{cat.title}</a>

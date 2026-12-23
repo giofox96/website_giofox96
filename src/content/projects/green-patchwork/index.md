@@ -9,12 +9,14 @@ type: Landscape
 context: Bari International Archifestival
 location: Bari
 coords: [41.12, 16.87]
-summary: A linear park along the coast, laid out on the grid of the Murattiano district.
+summary: A city grid that turns into a park along the sea.
 keywords: [Landscape architecture, Urban design, Public space]
 tags: [Landscape, Phytoremediation, Native planting, Public space]
 team: [Giovanni Carlo Volpe, Aurora Perta, Felice Mumolo, Simonetta Todisco]
 cover: ./images/cover.jpg
 coverAlt: Aerial view of the park blocks laid out on an orthogonal grid, with pools, gardens and planted areas
+card: ./images/card.jpg
+cardAlt: Aerial view of the park with rows of trees, a hedge maze and pools
 gallery:
   - image: ./images/masterplan.jpg
     alt: Masterplan of the southern coast organised on the Murattiano grid

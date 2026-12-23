@@ -9,12 +9,14 @@ type: Master's thesis
 context: Politecnico di Bari, research at NYIT
 location: Bronx, New York
 coords: [40.82, -73.92]
-summary: A new timber waterfront, terraced against flooding.
+summary: A new timber waterfront, terraced to face the floods.
 keywords: [Timber architecture, Urban regeneration, Adaptive reuse]
 tags: [Glulam, CLT, DLT, Adaptive reuse, Solar and wind analysis, Flood resilience]
 team: [Giovanni Carlo Volpe, Aurora Perta]
 cover: ./images/cover.jpg
 coverAlt: Aerial view of the timber complex around a raised green courtyard on the waterfront
+card: ./images/card.jpg
+cardAlt: Inside the timber hall, with branching columns, a long staircase and skylights
 workflowTitle: Concept
 workflow:
   - label: Volume definition

@@ -10,10 +10,11 @@ const { project, lead = false } = Astro.props;
 const d = project.data;
 const place = d.city ?? d.location;
 const wide = d.highlight;
+const pic = d.card ?? d.cover;
 // Wide cards sit beside their text, so their frame follows the cover's own shape (within
 // limits). Grid cards share a row and keep 4:3; a cover far from that is shown whole
 // instead of cropped, so diagrams and screenshots keep their edges.
-const ratio = d.cover.width / d.cover.height;
+const ratio = pic.width / pic.height;
 const frame = wide ? Math.min(Math.max(ratio, 1.3), 2.4) : 4 / 3;
 const fit = d.coverFit ?? (Math.max(ratio / frame, frame / ratio) > 1.45 ? 'contain' : 'cover');
 const thumbStyle = [
@@ -26,8 +27,8 @@ const thumbStyle = [
   <Picture
     class="thumb"
     style={thumbStyle || undefined}
-    src={d.cover}
-    alt={d.coverAlt}
+    src={pic}
+    alt={(d.card && d.cardAlt) ?? d.coverAlt}
     formats={['avif', 'webp']}
     fallbackFormat="jpg"
     widths={wide ? [640, 1000, 1400] : [480, 800, 1200]}
