@@ -20,7 +20,7 @@ const service: LocalImageService = {
   async parseURL(url, config, logger) {
     const options = await sharpService.parseURL(url, config, logger);
     if (options) options.dark = url.searchParams.get('dark') ?? undefined;
-    return options;
+    return options as never;
   },
   async transform(input, options, config, logger) {
     if (!options.dark) return sharpService.transform(input, options, config, logger);
