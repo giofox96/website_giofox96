@@ -20,68 +20,70 @@ coverAlt: The inHabit interface with a conversation panel, a selected floor plan
 card: ./images/card.jpg
 cardLight: ./images/card-light.jpg
 cardAlt: Axonometric of a two-bedroom flat with coloured rooms, and the graph that links them floating above
-workflowTitle: Workflow
-workflow:
-  - label: Dataset
-    text: Over 800 furnished layouts from Python scripts and PlanFinder.
-    board: step-1
-  - label: Furniture recognition
-    text: Outlines clustered with HDBSCAN and matched to 29 categories.
-    board: step-2
-  - label: Semantic descriptions
-    text: Rules and a vision language model describe each room.
-    board: step-3
-  - label: Layout graphs
-    text: Rooms as nodes, doors and shared walls as edges.
-    board: step-4
-  - label: Agent workflow
-    text: It reasons, searches, adapts and evaluates, and remembers the brief.
-    board: step-5
-  - label: Evaluation
-    text: Scores, daylight and daily routines for each person.
-    board: step-6
 videos:
-  - src: video/inhabit-daylight.mp4
-    poster: video/inhabit-daylight.jpg
-    caption: Daylight check on a selected plan
-    loop: true
   - src: video/inhabit-routine.mp4
     poster: video/inhabit-routine.jpg
     caption: Selecting a plan and simulating a daily routine
+    loop: true
+  - src: video/inhabit-daylight.mp4
+    poster: video/inhabit-daylight.jpg
+    caption: Daylight check on a selected plan
     loop: true
   - src: video/inhabit-furniture-clusters.mp4
     poster: video/inhabit-furniture-clusters.jpg
     caption: HDBSCAN clusters of the furniture catalogue
     loop: true
-gallery:
-  - board: interface
-    alt: The inHabit interface with six numbered areas
-    caption: The interface, six things to look at
-    diagram: true
-  - board: approach
-    alt: "The three phases of the tool: understand, explore and evaluate"
-    caption: Understand, explore, evaluate
-    diagram: true
-  - board: feedback
-    alt: Agent diagram with user prompt, reason node, clarification and household extraction
-    caption: Reasoning and feedback
-    diagram: true
-  - board: search
-    alt: Description space and graph space combined to select a layout
-    caption: Semantic and graph search
-    diagram: true
-  - board: adaptation
-    alt: Layouts adapted to new boundaries by deleting or swapping rooms, and a case where adaptation fails
-    caption: Layout adaptation
-    diagram: true
-  - board: benchmark
-    alt: Radar charts comparing Qwen3, Gemini 2.5 Flash and Claude Haiku 4.5
-    caption: Language model benchmark
-    diagram: true
-  - board: prompts
-    alt: Nine test prompts for three households, each described first by household, then by rooms and layout, then by daily routine
-    caption: Test prompts
-    diagram: true
+story:
+  - title: A day in the plan
+    text: You describe your household, habits and preferences in your own words. inHabit turns them into a brief, finds a layout and shows how each person would move through it, hour by hour. Every new detail refines the search instead of restarting it.
+    items:
+      - video: video/inhabit-routine.mp4
+        poster: video/inhabit-routine.jpg
+        alt: The inHabit interface, a plan is selected and a daily routine plays out in its rooms
+  - title: How the same flat looks to the machine
+    text: Search tools filter by square metres and bedrooms. Here every apartment is read three times, so the search can look for a similar way of living and a similar organisation of rooms.
+    layout: grid
+    cols: 3
+    items:
+      - image: ./images/labelled-plan.jpg
+        dark: keep
+        alt: Plan of a flat with every piece of furniture labelled
+        caption: As furniture, 29 categories
+      - image: ./images/described-plan.jpg
+        dark: keep
+        alt: The same plan with the living area highlighted
+        caption: As words, room by room
+      - image: ./images/graph-plan.jpg
+        dark: keep
+        alt: The same plan with its rooms drawn as a graph
+        caption: As a graph, doors in red and shared walls in orange
+  - title: Is there enough light?
+    text: The chosen plan is tested room by room. A daylight simulation shows which rooms stay dark, next to scores for access, adjacency, size and lifestyle.
+    layout: side
+    items:
+      - video: video/inhabit-daylight.mp4
+        poster: video/inhabit-daylight.jpg
+        alt: The inHabit interface running a daylight check on the selected plan
+  - title: When the walls change
+    text: The agent can fit the chosen plan to a new boundary by deleting or swapping rooms. Sometimes it is not possible, and it says so.
+    items:
+      - board: adaptation
+  - title: Under the hood
+    layout: grid
+    items:
+      - board: step-5
+        caption: The agent
+      - board: step-6
+        caption: Evaluation of one layout
+      - board: step-1
+        caption: The dataset
+      - board: benchmark
+        caption: Three language models compared
+  - items:
+      - board: search
+        caption: Search by words and by graph
+      - board: prompts
+        caption: The nine test prompts
 ---
 
 The same floor plan can suit one household and fail another. inHabit lets people describe how they live, then finds the layout that fits and explains why.

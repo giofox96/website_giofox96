@@ -43,10 +43,24 @@ The front matter in `index.md` drives everything:
 | `cardLight`, `cardDark` | Same picture as `card`, same size, drawn for one theme only; the other theme keeps `card`. The Project space uses them too |
 | `dot` | Picture in the Project space circle: the card's by default, `cover` to keep the cover |
 | `coverDark` | How the cover turns dark in the dark theme (see below); leave it out for photos and renders |
-| `workflow` | Ordered steps, each with `label`, optional `text`, and `image` (with an optional `dark`) or `board` |
+| `story` | The page told section by section (see below); when present, `workflow`, `videos` and `gallery` are not shown on the page |
+| `workflow` | Only for projects that really are a sequence, where each picture comes from the one before. Ordered steps, each with `label`, optional `text`, and `image` (with an optional `dark`) or `board` |
 | `gallery` | Images or boards for the detail page; `half: true` puts two side by side, `diagram: true` puts it on a sheet, `dark` turns it dark in the dark theme |
 
 The text below the front matter is the project description: two short paragraphs, about 50 words. A step's `text` is one line. Images are converted to AVIF and WebP at several sizes during the build.
+
+### Story
+
+`story` lets each project have its own shape. It is a list of sections, each with an optional `title` and `text`, a `layout` and its `items`:
+
+| `layout` | Use it for |
+|---|---|
+| `full` (default) | Pictures at full width, one under the other |
+| `side` | Words beside the pictures; `flip: true` puts them on the right |
+| `grid` | `cols` pictures per row (2 to 4) |
+| `compare` | Two pictures of the same view under a slider, each with a `caption`; `legend` adds a colour key |
+
+An item is an `image` (with `alt` and an optional `dark`), a `board`, or a `video` with its `poster`; `controls: true` gives the video its controls, otherwise it loops silently. A section without words sits close to the one before. Keep `videos` in the front matter: the home page reads it.
 
 ### Boards
 
@@ -94,7 +108,7 @@ Boards follow the theme of the site. The dark version of each picture is made du
 | `punch` | The same, and white inside the subject changes too: heat maps, facades with openings |
 | `none` | Photos, renders and screenshots: the same picture in both themes |
 
-Pictures outside boards (cover, steps, gallery) stay the same in both themes unless `coverDark` or `dark` gives them one of the first four values. In an SVG, only colours written as `#rrggbb` change: write `white` or `rgb(18,20,28)` for text that sits on a colour that stays. The rule is in `src/dark.ts`.
+Pictures outside boards (cover, story, steps, gallery) stay the same in both themes unless `coverDark` or `dark` gives them one of the first four values. In an SVG, only colours written as `#rrggbb` change: write `white` or `rgb(18,20,28)` for text that sits on a colour that stays. The rule is in `src/dark.ts`.
 
 `scripts/export-boards.mjs` saves every board as PNG and as PDF with live text, for portfolios and slides.
 

@@ -1,0 +1,44 @@
+/* Projects told section by section. Sections with words open a chapter; those without follow
+   closely, so pictures can run one after the other. */
+.story { display: grid; gap: clamp(56px, 9vw, 120px); padding-top: clamp(56px, 8vw, 104px); }
+.story .st.quiet:not(:first-child) { margin-top: calc(-1 * clamp(32px, 7.2vw, 96px)); }
+.st { display: grid; gap: 28px clamp(28px, 5vw, 64px); min-width: 0; }
+.st-words { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.st-words h2 { max-width: 18ch; text-wrap: balance; }
+.st-words p { margin: 0; color: var(--muted); max-width: 42ch; font-size: 17px; }
+.st-words .legend { margin-top: 10px; font-size: 15px; }
+.st-items { display: grid; gap: 24px; min-width: 0; }
+.st figure { margin: 0; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.st figcaption { color: var(--muted); }
+.st img, .st video { width: 100%; height: auto; border: 1px solid var(--line); }
+.st .board { border: 1px solid var(--line); }
+.st .board img { border: 0; }
+.st.st-full .st-words { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px clamp(28px, 5vw, 64px); align-items: end; }
+.st.st-full .st-words p, .st.st-grid .st-words p { max-width: 52ch; }
+
+/* Three or four in a row stay in a row on phones too: they are there to be compared, and a tap opens each one. */
+.st.st-grid.row .st-items { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: clamp(8px, 2vw, 24px); }
+@media (min-width: 640px) {
+  .st.st-grid .st-items { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
+}
+@media (min-width: 800px) {
+  .st.st-side, .st.st-compare { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+  .st.st-side.flip, .st.st-compare.flip { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .st.st-compare.tall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st.st-compare.tall .cmp { max-width: 520px; width: 100%; justify-self: end; }
+  .st.flip .st-words { order: 2; }
+  .st.st-side .st-words, .st.st-compare .st-words { align-self: end; }
+}
+@media (max-width: 799px) { .st.st-full .st-words { grid-template-columns: minmax(0, 1fr); } }
+
+/* Two aligned pictures: the second lies over the first and is clipped at the line. */
+.cmp { --at: 50%; position: relative; border: 1px solid var(--line); background: light-dark(#fff, #161924); overflow: hidden; }
+.cmp-side + .cmp-side { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--at)); background: inherit; }
+.cmp-side + .cmp-side { background: light-dark(#fff, #161924); }
+.cmp img { border: 0; }
+.cmp-name { position: absolute; top: 12px; left: 12px; padding: 4px 9px; background: var(--ink); color: var(--bg); }
+.cmp-side + .cmp-side .cmp-name { left: auto; right: 12px; }
+.cmp-line { position: absolute; inset-block: 0; left: var(--at); width: 2px; margin-left: -1px; background: var(--accent); pointer-events: none; }
+.cmp-line::after { content: '↔'; position: absolute; top: 50%; left: 50%; width: 40px; height: 40px; transform: translate(-50%, -50%); display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 500 16px/1 var(--f-mono); }
+.cmp input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.cmp:has(input:focus-visible) { outline: 2px solid var(--accent-text); outline-offset: 3px; }

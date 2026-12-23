@@ -19,32 +19,6 @@ coverAlt: Close-up render of the two diagrid towers and the trussed sky bridge b
 card: ./images/card.jpg
 cardLight: ./images/card-light.jpg
 cardAlt: The steel diagrid of the tower
-workflowTitle: Structural workflow
-workflow:
-  - label: Data parsing
-    text: The program team's data becomes loads for each slab type.
-    board: data-parsing
-  - label: Topology optimisation
-    text: Ameba removes material to find the load paths.
-    board: topology-optimisation
-  - label: Cores
-    text: 16 × 16 m concrete cores, 40 to 60 m apart for safe egress.
-    board: cores
-  - label: Belt trusses
-    text: They tie the towers at the sky bridge and the roof.
-    board: belt-truss
-  - label: Diagrid logic
-    text: A mega-diagrid with cables, denser where curvature is higher.
-    board: diagrid-logic
-  - label: KPIs
-    text: Three massings compared on column-free area, efficiency and material.
-    board: kpis
-  - label: Speckle Automate
-    text: Every commit writes schedules and heatmaps, and opens an issue.
-    board: how-it-works
-  - label: Shared insight
-    text: All teams read the results in the browser.
-    board: user-workflow
 videos:
   - src: video/hb02-facade-workflow.mp4
     poster: video/hb02-facade-workflow.jpg
@@ -57,33 +31,61 @@ videos:
   - src: video/hb02-speckle-automate.mp4
     poster: video/hb02-speckle-automate.jpg
     caption: Speckle Automate demo, from a Grasshopper commit to heatmaps and reports in the viewer
-gallery:
-  - board: structural-system
-    alt: Why, how and what of the structural system, from slabs, diagrid and belt trusses to windows, lift cores and the main megastructure
-    caption: Structural system
-    diagram: true
-  - board: kpi-definitions
-    alt: Definitions of the three KPIs, column-free area ratio, material usage intensity and structural efficiency rating
-    caption: Structural KPIs
-    diagram: true
-  - board: slab-typology
-    alt: Table of four slab typologies with thickness, self-weight, superimposed dead load and live load
-    caption: Slab typologies and loads
-    diagram: true
-    half: true
-  - board: problem
-    alt: The structural Grasshopper definition, with the data silo, bottleneck and asynchronous friction it caused
-    caption: The problem, data trapped in Grasshopper
-    diagram: true
-    half: true
-  - board: users
-    alt: Target users, the structural team and the data and program teams
-    caption: Target users
-    diagram: true
-  - board: solution
-    alt: Proposed solution, from canvas to cloud, automated deliverables and issue notifications
-    caption: Proposed solution
-    diagram: true
+story:
+  - title: One frame, five systems
+    text: Slabs, diagrid, belt trusses, windows and cores work as a single structure. It has to cross large spans with few columns, so that the floors stay free for the other teams.
+    items:
+      - board: structural-system
+  - title: Denser where it curves
+    text: The mega-diagrid carries the towers, and a second layer of cables ties it together. Where the surface curves more, the grid splits into smaller members, up to four times.
+    items:
+      - board: diagrid-logic
+  - title: Letting the material leave
+    text: Ameba starts from a solid block and removes what does no work. What stays is the load path, a tree that branches between the two towers.
+    layout: side
+    items:
+      - video: video/hb02-topology-optimisation.mp4
+        poster: video/hb02-topology-optimisation.jpg
+        alt: Topology optimisation of the megastructure, material disappearing from the block
+  - layout: grid
+    items:
+      - board: belt-truss
+        caption: Belt trusses at the sky bridge and the roof
+      - board: cores
+        caption: Cores, spaced for safe egress
+  - title: The facade
+    text: From the rough massing to a clean mesh, then to frame and panels.
+    layout: side
+    flip: true
+    items:
+      - video: video/hb02-facade-workflow.mp4
+        poster: video/hb02-facade-workflow.jpg
+        alt: Massing, shrinkwrap and quad remesh, structural analysis, frame and panels
+  - title: Three massings, same three numbers
+    text: Shared KPIs made the versions comparable. The final massing keeps 98.6% of the floor free of structure, and pays for it with more material.
+    items:
+      - board: kpis
+  - title: Nobody has to open Rhino
+    text: The results used to be locked in our Grasshopper file. Now every new version starts a Speckle function that writes the schedules, colours the model and opens an issue, so the other teams read it all in the browser.
+    items:
+      - video: video/hb02-speckle-automate.mp4
+        poster: video/hb02-speckle-automate.jpg
+        controls: true
+        alt: Speckle Automate demo, from a Grasshopper commit to heatmaps and reports in the viewer
+      - board: problem
+        caption: Before, data trapped in Grasshopper
+  - title: Under the hood
+    layout: grid
+    items:
+      - board: how-it-works
+        caption: What the Speckle function writes
+      - board: data-parsing
+        caption: From the programme to the loads
+  - items:
+      - board: slab-typology
+        caption: Slab types and loads
+      - board: kpi-definitions
+        caption: How the KPIs are measured
 ---
 
 Hyperbuilding 02 is a twin tower designed by several teams of the MaCAD master. Ours was responsible for structure and facade.
