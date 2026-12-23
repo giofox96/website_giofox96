@@ -1,7 +1,7 @@
 /* Boards: slides and annotated drawings as live text. They sit on a white sheet in both
    themes, like the diagrams, so the pictures cut from white slides blend in. */
 .board {
-  --surface: #fff; --ink: #12141C; --muted: #566074; --line: #C6CCD8; --accent: #2B3BFF; --accent-ink: #fff; --soft: #EDEFF3;
+  --surface: #fff; --ink: #12141C; --muted: #566074; --line: #C6CCD8; --accent: #8E9AFF; --accent-ink: #12141C; --accent-text: #4650C8; --warm: #D98A4E; --soft: #EDEFF3;
   container-type: inline-size; background: #fff; color: var(--ink); min-width: 0;
 }
 .gallery .board { border: 1px solid var(--line); }
@@ -9,7 +9,7 @@
 .bk { display: grid; gap: .7em; align-content: start; min-width: 0; }
 .bk > .bk { min-width: 0; }
 .bk.box { border: 1px solid var(--line); padding: 1em; }
-.bk-label { font-family: var(--f-mono); font-size: .82em; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.bk-label { font-family: var(--f-mono); font-size: .82em; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-text); }
 .bk h4 { font-family: var(--f-display); font-weight: 650; font-size: 1.15em; letter-spacing: -.01em; line-height: 1.2; margin: 0; text-wrap: balance; }
 .board .bk-text p, .board .bk-note { margin: 0; font-size: 1em; color: var(--muted); max-width: 68ch; }
 .board .bk-text p { overflow-wrap: anywhere; }
@@ -21,7 +21,7 @@
 .bk-list li { padding-left: 1em; position: relative; }
 .bk-list li::before { content: ''; position: absolute; left: 0; top: .62em; width: .38em; height: .38em; background: var(--accent); }
 .bk-items.arrows > .bk { position: relative; }
-.bk-items.arrows > .bk + .bk::before { content: '→'; position: absolute; left: -1.45em; top: 0; font-family: var(--f-mono); color: var(--accent); }
+.bk-items.arrows > .bk + .bk::before { content: '→'; position: absolute; left: -1.45em; top: 0; font-family: var(--f-mono); color: var(--accent-text); }
 @container (max-width: 560px) {
   .bk-items { grid-template-columns: minmax(0, 1fr); }
   .bk-items.many { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -59,7 +59,7 @@
 .scale .ticks { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; }
 .stats { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5em, 1fr)); gap: .8em 1.4em; }
 .stats div { border-top: 1px solid var(--ink); padding-top: .5em; }
-.stats dd { margin: 0; font-family: var(--f-display); font-weight: 650; font-size: 1.75em; letter-spacing: -.02em; line-height: 1.1; color: var(--accent); }
+.stats dd { margin: 0; font-family: var(--f-display); font-weight: 650; font-size: 1.75em; letter-spacing: -.02em; line-height: 1.1; color: var(--accent-text); }
 .stats dt { color: var(--muted); font-size: .94em; }
 .board table { width: 100%; border-collapse: collapse; font-size: .95em; }
 .board th { text-align: left; font-family: var(--f-mono); font-weight: 400; font-size: .82em; color: var(--muted); padding: .4em .8em .4em 0; border-bottom: 1px solid var(--ink); vertical-align: bottom; }
@@ -76,7 +76,8 @@
 .nd-in.left { text-align: left; } .nd-in.right { text-align: right; }
 .nd-in strong { font: 500 12px/1.25 var(--f-mono); color: var(--ink); }
 .nd-in ul { list-style: none; margin: 2px 0 0; padding: 0; }
-.nd.accent .nd-in, .nd.accent strong, .nd.dark .nd-in, .nd.dark strong { color: #fff; }
+.nd.accent .nd-in, .nd.accent strong { color: var(--accent-ink); }
+.nd.dark .nd-in, .nd.dark strong { color: #fff; }
 .nd.bare .nd-in { padding: 0; justify-content: flex-start; }
 .edge { fill: none; stroke: var(--muted); stroke-width: 1.1; }
 .edge.dash { stroke-dasharray: 4 3; }

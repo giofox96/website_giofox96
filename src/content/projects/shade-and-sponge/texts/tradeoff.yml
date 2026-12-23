@@ -6,10 +6,10 @@ chart:
   y: {min: 80, max: 134, ticks: [80, 90, 100, 110, 120, 130], label: 'Winter shade, % of today'}
   series:
     - {name: Random palette, color: '#A9B1C1', points: [[90.8, 108.1], [91.1, 108.9], [91.2, 107.3], [91.1, 108], [91.3, 107.8], [91.5, 108.5], [91.5, 108.8], [91.8, 109.4], [91.9, 109.9], [91.8, 107]]}
-    - {name: Announced mix, color: '#D97706', shape: square, points: [[98, 107], [98.1, 107.5], [98.3, 108.2], [98.4, 108], [98.5, 107.8], [98.5, 107.2], [98.4, 108.5], [98.6, 108.8]]}
+    - {name: Announced mix, color: '#D98A4E', shape: square, points: [[98, 107], [98.1, 107.5], [98.3, 108.2], [98.4, 108], [98.5, 107.8], [98.5, 107.2], [98.4, 108.5], [98.6, 108.8]]}
     - {name: City practice, color: '#DC2626', shape: diamond, points: [[97.05, 105.4], [97.2, 105.4], [97.4, 106.7], [97.5, 106.9], [97.7, 106.4], [97.8, 107.2], [97.9, 107.9], [97.9, 105], [98, 106.7], [97.9, 106.7]]}
-    - {name: 'Method, sweep of weights', color: '#2B3BFF', points: [[75.2, 82.5], [81.6, 85.4], [82.3, 86], [82.6, 86.4], [100.4, 93.2], [102.6, 96.1], [103.1, 97.1], [103.2, 96.9], [103, 98.9], [103.2, 99.4], [103.8, 128.2], [103.85, 129.2], [103.8, 130.6], [103.85, 130.9]]}
-    - {name: 'Method, balanced', color: '#2B3BFF', shape: ring, points: [[103.2, 98.5]]}
+    - {name: 'Method, sweep of weights', color: '#4650C8', points: [[75.2, 82.5], [81.6, 85.4], [82.3, 86], [82.6, 86.4], [100.4, 93.2], [102.6, 96.1], [103.1, 97.1], [103.2, 96.9], [103, 98.9], [103.2, 99.4], [103.8, 128.2], [103.85, 129.2], [103.8, 130.6], [103.85, 130.9]]}
+    - {name: 'Method, balanced', color: '#4650C8', shape: ring, points: [[103.2, 98.5]]}
     - {name: Today, color: '#12141C', shape: square, points: [[100, 100]]}
   guides:
     - {x: 100}
@@ -20,9 +20,9 @@ items:
       - {color: '#12141C', label: Today, shape: square}
       - {color: '#DC2626', label: City practice, shape: diamond}
   - legend:
-      - {color: '#D97706', label: Announced mix, shape: square}
+      - {color: '#D98A4E', label: Announced mix, shape: square}
       - {color: '#A9B1C1', label: Random palette}
   - legend:
-      - {color: '#2B3BFF', label: 'Method, sweep of weights'}
-      - {color: '#2B3BFF', label: 'Method, balanced', shape: ring}
+      - {color: '#4650C8', label: 'Method, sweep of weights'}
+      - {color: '#4650C8', label: 'Method, balanced', shape: ring}
 note: 'The best place is bottom right: more shade in summer, less in winter.'

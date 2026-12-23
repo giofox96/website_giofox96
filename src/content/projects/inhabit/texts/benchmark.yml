@@ -20,7 +20,7 @@ items:
       axes: ["Pets as\nhousehold", "Room\nextraction", "Routine\npersonas", Layout fit, "Routine\nintegration", "Evaluation\ndepth"]
       max: 5
       series:
-        - {color: '#D97706', values: [2, 3, 4, 4, 3, 4]}
+        - {color: '#D98A4E', values: [2, 3, 4, 4, 3, 4]}
   - title: Claude Haiku 4.5
     text: Anthropic
     stats:
@@ -30,5 +30,5 @@ items:
       axes: ["Pets as\nhousehold", "Room\nextraction", "Routine\npersonas", Layout fit, "Routine\nintegration", "Evaluation\ndepth"]
       max: 5
       series:
-        - {color: '#2B3BFF', values: [4, 4, 3, 4, 4, 4]}
+        - {color: '#8E9AFF', values: [4, 4, 3, 4, 4, 4]}
 note: Rings go from 0 at the centre to 5 at the edge.
