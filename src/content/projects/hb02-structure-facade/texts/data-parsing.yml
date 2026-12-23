@@ -1,0 +1,27 @@
+# Board "data-parsing". Pictures are in ../images/.
+flow:
+  width: 600
+  height: 300
+  w: 150
+  h: 44
+  areas:
+    - {x: 6, y: 6, w: 182, h: 288, label: Program team}
+    - {x: 209, y: 6, w: 182, h: 288, label: Structure team}
+    - {x: 412, y: 6, w: 182, h: 288, label: Structure team}
+  nodes:
+    - {id: i, x: 97, y: 52, title: Input, tone: dark, h: 30}
+    - {id: p, x: 300, y: 52, title: Processing, tone: dark, h: 30}
+    - {id: o, x: 503, y: 52, title: Output, tone: dark, h: 30}
+    - {id: a, x: 97, y: 120, title: Master dataset}
+    - {id: b, x: 97, y: 184, title: Massing}
+    - {id: c, x: 97, y: 248, title: Podium}
+    - {id: g, x: 300, y: 140, title: Grasshopper}
+    - {id: t, x: 300, y: 224, title: Python, text: data translation}
+    - {id: l1, x: 503, y: 102, title: Live loads, h: 38}
+    - {id: l2, x: 503, y: 152, title: Self-weight loads, h: 38}
+    - {id: l3, x: 503, y: 202, title: Superimposed loads, h: 38}
+    - {id: l4, x: 503, y: 252, title: Slab typologies, h: 38}
+  edges:
+    - {from: i, to: p}
+    - {from: p, to: o}
+    - {from: g, to: t, both: true}

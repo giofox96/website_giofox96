@@ -1,0 +1,17 @@
+# Board "step-2". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - flow:
+      width: 320
+      height: 300
+      areas:
+        - {x: 4, y: 4, w: 312, h: 292, label: Revit}
+        - {x: 34, y: 38, w: 252, h: 228, label: Rhino.Inside.Revit}
+      nodes:
+        - {id: r, x: 160, y: 112, title: Rhino, w: 170, h: 52}
+        - {id: g, x: 160, y: 206, title: Grasshopper, w: 170, h: 52, tone: accent}
+      edges:
+        - {from: g, to: r, both: true}
+  - image: axo.jpg
+    alt: The megadiagrid as a Revit model
+    width: 70

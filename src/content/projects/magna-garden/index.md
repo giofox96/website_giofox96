@@ -11,24 +11,24 @@ coords: [41.08, 16.78]
 summary: The garden of the Magna PT headquarters in Modugno, a sequence of plazas linked by an accessible path, with natural stone and low-water planting.
 tags: [Landscape, Xeriscaping, Public space]
 team: [Giovanni Carlo Volpe, Aurora Perta]
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: A paved plaza with gravel beds of cacti and succulents, an olive tree in a planter and a timber pergola in front of the Magna PT headquarters
 gallery:
-  - image: ./plan.jpg
+  - image: ./images/plan.jpg
     alt: Plan of the garden around the headquarters
     caption: Plan
     diagram: true
     half: true
-  - image: ./site-plan.jpg
+  - image: ./images/site-plan.jpg
     alt: Site plan of the Magna PT headquarters
     caption: Site plan
     half: true
-  - image: ./pavilion.jpg
+  - image: ./images/pavilion.jpg
     alt: Panorama of the garden, from the existing building with its curved roof to the open-air gym and the elliptical canopy, among palms, cacti and agaves
-  - image: ./views-1.jpg
+  - image: ./images/views-1.jpg
     alt: A visitor with a bicycle on a timber deck by a pergola, and a couple with coffee on a paved plaza among cacti
     half: true
-  - image: ./views-2.jpg
+  - image: ./images/views-2.jpg
     alt: Views of the pergola, the paths and the planted beds
     half: true
 ---

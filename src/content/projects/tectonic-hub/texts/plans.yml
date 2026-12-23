@@ -1,0 +1,33 @@
+# Board "plans". Pictures are in ../images/.
+cols: 4
+items:
+  - image: floor-0.jpg
+    alt: Plan of level 0
+    text: Ground floor
+  - image: floor-1.jpg
+    alt: Plan of level 1
+    text: 1st floor
+  - image: floor-2.jpg
+    alt: Plan of level 2
+    text: 2nd floor
+  - image: floor-3.jpg
+    alt: Plan of level 3
+    text: 3rd floor
+  - image: floor-4.jpg
+    alt: Plan of level 4
+    text: 4th floor
+  - image: floor-5.jpg
+    alt: Plan of level 5
+    text: 5th floor
+  - image: floor-6.jpg
+    alt: Plan of level 6
+    text: 6th floor
+  - image: floor-7.jpg
+    alt: Plan of level 7
+    text: 7th floor
+legend:
+  - {color: '#d6e84a', label: Public, shape: square}
+  - {color: '#4a9a8c', label: Semi-private, shape: square}
+  - {color: '#2f5a50', label: Support, shape: square}
+  - {color: '#88d6cc', label: Event, shape: square}
+  - {color: '#9a9a9a', label: Vertical circulation, shape: square}

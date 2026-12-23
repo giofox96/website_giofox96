@@ -1,0 +1,21 @@
+# Board "floorplans". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - title: Ground floor
+    image: wien-ground-floor.jpg
+    alt: Ground floor plan of Wohnprojekt Wien with numbered rooms
+    list: ['**1** Circulation', '**2** Communal kitchen', '**3** Playroom', '**4** Bike room', '**5** Coffee shop', '**6** Office space', '**7** Terrace', '**8** Communal garden']
+  - title: Typical floor
+    image: wien-typical-floor.jpg
+    alt: Typical floor plan of Wohnprojekt Wien with numbered rooms
+    list:
+      - '**1** Circulation'
+      - '**2** Entrance'
+      - '**3** Kitchen and dining'
+      - '**4** Living'
+      - '**5** Bedroom'
+      - '**6** Extra room'
+      - '**7** Bathroom'
+      - '**8** Storage room'
+      - '**9** Balcony'
+      - '**10** Stairs and elevator'

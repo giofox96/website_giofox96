@@ -1,0 +1,74 @@
+# Board "units-base". Pictures are in ../images/.
+items:
+  - title: Spatial modules
+    cols: 3
+    items:
+      - image: module-kitchen-1.jpg
+        alt: Plan of the module, kitchen and bathroom 1
+        width: 70
+        title: Kitchen and bathroom 1, 6 m²
+      - image: module-kitchen-2.jpg
+        alt: Plan of the module, kitchen and bathroom 2
+        width: 70
+        title: Kitchen and bathroom 2, 12 m²
+      - image: module-single.jpg
+        alt: Plan of the module, single bedroom
+        width: 70
+        title: Single bedroom, 6 m²
+  - title: Units and their variations
+    cols: 4
+    items:
+      - label: A1
+        title: Room, 6 m²
+        items:
+          - image: unit-a1.jpg
+            width: 62
+            alt: Volume of unit A1
+          - image: plan-a1.jpg
+            alt: Plan of unit A1
+      - label: A2
+        title: Room, 12 m²
+        items:
+          - image: unit-a2.jpg
+            width: 62
+            alt: Volume of unit A2
+          - image: plan-a2-1.jpg
+            alt: Plan of unit A2
+          - image: plan-a2-2.jpg
+            alt: Plan of unit A2
+      - label: B1
+        title: Studio, 18 m²
+        items:
+          - image: unit-b1.jpg
+            width: 62
+            alt: Volume of unit B1
+          - image: plan-b1-1.jpg
+            alt: Plan of unit B1
+          - image: plan-b1-2.jpg
+            alt: Plan of unit B1
+      - label: B2
+        title: Studio, 18 m²
+        items:
+          - image: unit-b2.jpg
+            width: 62
+            alt: Volume of unit B2
+          - image: plan-b2.jpg
+            alt: Plan of unit B2
+      - label: C1
+        title: T1, 24 m²
+        items:
+          - image: unit-c1.jpg
+            width: 62
+            alt: Volume of unit C1
+          - image: plan-c1-1.jpg
+            alt: Plan of unit C1
+          - image: plan-c1-2.jpg
+            alt: Plan of unit C1
+      - label: C2
+        title: T1, two floors, 32 m²
+        items:
+          - image: unit-c2.jpg
+            width: 62
+            alt: Volume of unit C2
+          - image: plan-c2.jpg
+            alt: Plan of unit C2

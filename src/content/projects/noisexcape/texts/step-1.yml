@@ -1,0 +1,19 @@
+# Board "step-1". Pictures are in ../images/.
+cols: 3
+items:
+  - image: noise-day.jpg
+    alt: Barcelona noise map, day
+    title: Day
+  - image: noise-evening.jpg
+    alt: Barcelona noise map, evening
+    title: Evening
+  - image: noise-night.jpg
+    alt: Barcelona noise map, night
+    title: Night
+legend:
+  - {color: '#a02020', label: Over 70 dB, shape: line}
+  - {color: '#e89a7a', label: 60–70 dB, shape: line}
+  - {color: '#c9c9c9', label: 50–60 dB, shape: line}
+  - {color: '#92a9e6', label: 40–50 dB, shape: line}
+  - {color: '#3b48b8', label: Under 40 dB, shape: line}
+note: Noise projected from the original geometry onto OpenStreetMap roads, dropping points more than 10 m away.

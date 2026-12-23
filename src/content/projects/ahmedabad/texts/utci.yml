@@ -1,0 +1,23 @@
+# Board "utci". Pictures are in ../images/.
+cols: 2
+items:
+  - title: Architecture
+    items:
+      - image: utci-before-plan.jpg
+        alt: UTCI map, architecture, plan
+      - image: utci-before-axo.jpg
+        alt: UTCI map, architecture, axonometric
+    scale:
+      title: UTCI, °C
+      colors: ['#000004', '#3b0f70', '#8c2981', '#de4968', '#fe9f6d', '#fcfdbf']
+      ticks: ['41', '42', '43', '44', '45', '46', '47']
+  - title: Architecture and landscape
+    items:
+      - image: utci-after-plan.jpg
+        alt: UTCI map, architecture and landscape, plan
+      - image: utci-after-axo.jpg
+        alt: UTCI map, architecture and landscape, axonometric
+    scale:
+      title: UTCI, °C
+      colors: ['#000004', '#3b0f70', '#8c2981', '#de4968', '#fe9f6d', '#fcfdbf']
+      ticks: ['41', '42', '43', '44', '45', '46', '47']

@@ -1,0 +1,9 @@
+# Board "step-4". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - image: graph-plan.jpg
+    alt: Layout with its room graph on top
+  - legend:
+      - {color: '#d94a2b', label: "**Door access**\nRooms directly accessible", shape: line}
+      - {color: '#f0a030', label: "**Wall adjacency**\nRooms spatially close", shape: dash}
+    list: ['Wic, walk-in closet', 'Circ, circulation']

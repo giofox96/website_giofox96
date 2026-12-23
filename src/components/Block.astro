@@ -1,0 +1,62 @@
+---
+import { Image } from 'astro:assets';
+import { boardImage, boardSvg, inline, paragraphs, type BlockData } from '../board';
+import Chart from './Chart.astro';
+import Flow from './Flow.astro';
+
+interface Props { slug: string; block: BlockData; }
+const { slug, block: b } = Astro.props;
+const img = b.image ? await boardImage(slug, b.image) : undefined;
+const svg = b.svg ? await boardSvg(slug, b.svg) : undefined;
+const cols = b.ratio ? b.ratio.length : b.cols ?? 1;
+const template = b.ratio ? b.ratio.map((r) => `minmax(0, ${r}fr)`).join(' ') : `repeat(${cols}, minmax(0, 1fr))`;
+// Text reads as a caption under a picture, so pictures side by side start on the same line.
+const pictures = !b.image && !b.svg && b.items.some((i) => i.image);
+const under = Boolean(b.image || b.svg || pictures);
+const s = b.scale;
+const stops = s && (s.steps
+  ? s.colors.map((c, i) => `${c} ${(i / s.colors.length) * 100}% ${((i + 1) / s.colors.length) * 100}%`).join(', ')
+  : s.colors.join(', '));
+---
+<div class:list={['bk', { box: b.box }]}>
+  {b.label && <span class="bk-label">{b.label}</span>}
+  {b.title && <h4 set:html={inline(b.title)} />}
+  {b.text && !under && <div class="bk-text" set:html={paragraphs(b.text)} />}
+  {img && (
+    <div class="shot" style={`max-width: ${b.width ? `${b.width}%` : `${img.width}px`}; --ls: ${b.labelSize}cqw`}>
+      <Image src={img} alt={b.alt ?? b.title ?? ''} format="webp" widths={[320, 640, 1200, 2000].filter((w) => w < img.width).concat(Math.min(img.width, 2000))} sizes={cols > 1 ? '50vw' : '(min-width: 1250px) 700px, 100vw'} loading="lazy" />
+      {b.labels.map((l) => <span class:list={['pin-l', l.align, { vertical: l.vertical, light: l.light }]} style={`left: ${l.x}%; top: ${l.y}%`} set:html={inline(l.text)} />)}
+    </div>
+  )}
+  {svg && <div class="bk-svg" style={b.width ? `max-width: ${b.width}%` : undefined} set:html={svg} />}
+  {b.flow && <Flow flow={b.flow} />}
+  {b.chart && <Chart chart={b.chart} />}
+  {b.text && under && !pictures && <div class="bk-text" set:html={paragraphs(b.text)} />}
+  {s && (
+    <div class="scale">
+      {s.title && <span>{s.title}</span>}
+      <i style={`background: linear-gradient(90deg, ${stops})`}></i>
+      <div class="ticks">{s.ticks.map((t) => <span>{t}</span>)}</div>
+    </div>
+  )}
+  {b.legend.length > 0 && (
+    <ul class:list={['legend', { row: b.items.length > 0 || b.chart }]}>
+      {b.legend.map((l) => <li><i class={l.shape} style={l.color && `--c: ${l.color}`}></i><span set:html={inline(l.label)} />{l.value && <b>{l.value}</b>}</li>)}
+    </ul>
+  )}
+  {b.stats.length > 0 && <dl class="stats">{b.stats.map((x) => <div><dd>{x.value}</dd><dt set:html={inline(x.label)} /></div>)}</dl>}
+  {b.table && (
+    <div class="wide"><table>
+      {b.table.head.length > 0 && <thead><tr>{b.table.head.map((h) => <th>{h}</th>)}</tr></thead>}
+      <tbody>{b.table.rows.map((r) => <tr>{r.map((c) => <td set:html={inline(c)} />)}</tr>)}</tbody>
+    </table></div>
+  )}
+  {b.list.length > 0 && <ul class="bk-list">{b.list.map((x) => <li set:html={inline(x)} />)}</ul>}
+  {b.items.length > 0 && (
+    <div class:list={['bk-items', { arrows: b.arrows, many: cols > 3, multi: cols > 1 }]} style={`--t: ${template}`}>
+      {b.items.map((i) => <Astro.self slug={slug} block={i} />)}
+    </div>
+  )}
+  {b.text && under && pictures && <div class="bk-text" set:html={paragraphs(b.text)} />}
+  {b.note && <p class="bk-note" set:html={inline(b.note)} />}
+</div>

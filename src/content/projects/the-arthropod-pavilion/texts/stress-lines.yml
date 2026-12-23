@@ -1,0 +1,15 @@
+# Board "stress-lines". Pictures are in ../images/.
+cols: 4
+items:
+  - image: stress-first.jpg
+    alt: Forces, first principal direction
+    text: Forces, first principal direction
+  - image: stress-second.jpg
+    alt: Forces, second principal direction
+    text: Forces, second principal direction
+  - image: stress-both.jpg
+    alt: Lilypad stress lines, both directions
+    text: Lilypad stress lines, both directions
+  - image: stress-mesh.jpg
+    alt: Stress lines on the mesh
+    text: Stress lines on the mesh

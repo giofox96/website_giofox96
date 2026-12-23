@@ -1,0 +1,42 @@
+# Board "facade". Pictures are in ../images/.
+items:
+  - cols: 5
+    items:
+      - image: swatch-turbine.jpg
+        alt: Turbines integrated
+        width: 80
+        text: Turbines integrated
+      - image: swatch-clear-glass.jpg
+        alt: Clear glass
+        width: 80
+        text: Clear glass
+      - image: swatch-filtered-glass.jpg
+        alt: Filtered glass
+        width: 80
+        text: Filtered glass
+      - image: swatch-basalt.jpg
+        alt: Basalt
+        width: 80
+        text: Basalt
+      - image: swatch-green-roof.jpg
+        alt: Green roof
+        width: 80
+        text: Green roof
+  - cols: 3
+    items:
+      - image: turbine-panel.jpg
+        alt: Panel with an integrated turbine, side and front
+        title: Turbine-integrated panel
+        text: 1.5 × 1.0 m
+      - image: glazed-panels.jpg
+        alt: Facade with glazed and turbine panels
+        title: Glazed and turbine panels
+      - image: exposed-facade.jpg
+        alt: The facade most exposed to the wind
+        title: Wind-exposed facade
+  - title: Estimated energy
+    stats:
+      - {value: 254 kWh, label: 'per turbine and year, 5 m/s average wind'}
+      - {value: '175,768 kWh', label: per year from 692 turbines}
+      - {value: '2,938,000 kWh', label: 'used per year by a 15,000 m² cultural hub'}
+      - {value: 6%, label: of the consumption covered}

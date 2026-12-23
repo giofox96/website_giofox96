@@ -1,0 +1,12 @@
+# Board "step-4". Pictures are in ../images/.
+image: aggregation-1.jpg
+alt: Aggregation step 1, modules coloured by programme
+cols: 2
+items:
+  - legend:
+      - {color: '#d6e84a', label: Public, shape: square}
+      - {color: '#4a9a8c', label: Semi-private, shape: square}
+      - {color: '#2f5a50', label: Support, shape: square}
+  - legend:
+      - {color: '#88d6cc', label: Event, shape: square}
+      - {color: '#9a9a9a', label: Vertical circulation, shape: square}

@@ -1,0 +1,11 @@
+# Board "structure". Pictures are in ../images/.
+image: structure-layers.jpg
+width: 74
+alt: Exploded axonometric of the timber structure
+labelSize: 2.6
+labels:
+  - {x: 10.2, y: 16.1, text: Garden rooftop}
+  - {x: 10.2, y: 33.2, text: DLT slabs}
+  - {x: 10.2, y: 51.2, text: Glulam beams}
+  - {x: 10.2, y: 69.2, text: Glulam pillars}
+  - {x: 10.2, y: 91.8, text: CLT walls}

@@ -1,0 +1,12 @@
+# Board "gnn-scoring". Pictures are in ../images/.
+cols: 3
+items:
+  - title: What was predicted
+    svg: graph-pred.svg
+    text: All 10 rooms are predicted as bedrooms, so only the 3 true bedrooms are correct. The model leans towards the dominant class.
+  - title: How it scored
+    svg: graph-score.svg
+    text: Nodes keep their true colour, a red border marks the 7 mistakes. Labels read true → predicted.
+  - title: Ground truth
+    svg: graph-truth.svg
+    text: 3 bedrooms, 2 bathrooms, 2 corridors, 1 living room, 1 kitchen, 1 dining room.

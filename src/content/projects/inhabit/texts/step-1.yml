@@ -1,0 +1,21 @@
+# Board "step-1". Pictures are in ../images/.
+stats:
+  - {value: 800+, label: 'layouts from PlanFinder, with diverse typologies and detailed furniture'}
+cols: 2
+items:
+  - image: dataset-studio.jpg
+    alt: Studio layout from the dataset
+    title: Studio
+    text: 72 layouts
+  - image: dataset-one-bed.jpg
+    alt: One bedroom layout from the dataset
+    title: One bedroom
+    text: 241 layouts
+  - image: dataset-two-bed.jpg
+    alt: Two bedrooms layout from the dataset
+    title: Two bedrooms
+    text: 336 layouts
+  - image: dataset-three-bed.jpg
+    alt: Three bedrooms layout from the dataset
+    title: Three bedrooms
+    text: 153 layouts

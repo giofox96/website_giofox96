@@ -1,0 +1,16 @@
+# Board "step-2". Pictures are in ../images/.
+ratio: [1, 1]
+items:
+  - list:
+      - '**1** Grouping logic in Grasshopper'
+      - '**2** Furniture dataset'
+      - '**3** Definition and extraction of 8 features'
+      - '**4** JSON dataset'
+      - '**5** Raster dataset, to understand'
+      - '**6** HDBSCAN clustering'
+      - '**7** Furniture catalogue, to explore'
+      - '**8** Nearest neighbour'
+      - '**9** Furniture information added'
+  - image: labelled-plan.jpg
+    alt: Layout with every piece of furniture labelled
+    width: 80

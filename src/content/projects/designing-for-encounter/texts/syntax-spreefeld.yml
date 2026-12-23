@@ -1,0 +1,30 @@
+# Board "syntax-spreefeld". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Closeness
+    items:
+      - image: spreefeld-closeness-typical.jpg
+        label: Typical floor
+        alt: Closeness on the typical floor
+      - image: spreefeld-closeness-ground.jpg
+        label: Ground floor
+        alt: Closeness on the ground floor
+    text: The centre is the corridor, not the point-load core. Common spaces and youth club are well integrated.
+  - title: Betweenness
+    items:
+      - image: spreefeld-betweenness-typical.jpg
+        label: Typical floor
+        alt: Betweenness on the typical floor
+      - image: spreefeld-betweenness-ground.jpg
+        label: Ground floor
+        alt: Betweenness on the ground floor
+    text: Flow happens through the central spine, with high potential for social gathering.
+  - title: Degree
+    items:
+      - image: spreefeld-degree-typical.jpg
+        label: Typical floor
+        alt: Degree on the typical floor
+      - image: spreefeld-degree-ground.jpg
+        label: Ground floor
+        alt: Degree on the ground floor
+    text: Living and dining rooms are the core of the apartments. Multifunctional space and youth club are open gathering areas.

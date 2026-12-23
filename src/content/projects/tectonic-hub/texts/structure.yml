@@ -1,0 +1,13 @@
+# Board "structure". Pictures are in ../images/.
+cols: 2
+items:
+  - image: structure-axo.jpg
+    alt: Axonometric of slabs, bracing and pillars
+    list:
+      - '**Concrete core**: vertical support, prevents lateral movement'
+      - '**CLT slabs** in timber'
+      - '**Steel bracing**: more stiffness, prevents lateral movement'
+      - '**Steel pillars**'
+  - image: structure-fea.jpg
+    alt: Finite element model coloured by displacement
+    note: Finite element analysis

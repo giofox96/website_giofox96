@@ -12,24 +12,24 @@ coords: [41.12, 16.87]
 summary: Bari's southern coast reorganised on the grid of the Murattiano district, with gardens, theatres, sports areas, phytoremediation tanks and sea pools, planted with native species only.
 tags: [Landscape, Phytoremediation, Native planting, Public space]
 team: [Giovanni Carlo Volpe, Aurora Perta, Felice Mumolo, Simonetta Todisco]
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: Aerial view of the park blocks laid out on an orthogonal grid, with pools, gardens and planted areas
 gallery:
-  - image: ./masterplan.jpg
+  - image: ./images/masterplan.jpg
     alt: Masterplan of the southern coast organised on the Murattiano grid
     caption: Masterplan
     diagram: true
     half: true
-  - image: ./layers.jpg
+  - board: layers
     alt: Exploded layers of the project, from vegetation and water system to urban devices
     caption: Vegetation, water system, urban devices, integrated landscape
     diagram: true
     half: true
-  - image: ./seasons.jpg
+  - board: seasons
     alt: Four views of the vegetable gardens in summer, autumn, winter and spring
     caption: Vegetable gardens through the seasons
     half: true
-  - image: ./site-plan.jpg
+  - image: ./images/site-plan.jpg
     alt: Site plan of the southern coast of Bari
     caption: Site plan
     half: true

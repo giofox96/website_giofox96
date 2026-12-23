@@ -1,0 +1,5 @@
+# Board "step-1". Pictures are in ../images/.
+image: grid-topology.jpg
+alt: Site boundary with the topological grid of modules
+title: Inputs
+list: ['Offset from the boundary, 5 to 10 m', 'Scale factor of the modules, 2 to 3', 'Orientation of offset, aggregation and grid']

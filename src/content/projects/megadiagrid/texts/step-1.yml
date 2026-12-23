@@ -1,0 +1,22 @@
+# Board "step-1". Pictures are in ../images/.
+cols: 2
+items:
+  - image: iteration-1.jpg
+    width: 80
+    alt: First iteration of the megadiagrid
+    title: Iteration 1
+    table:
+      rows:
+        - [CFAR, 97%]
+        - [SER, 0.30‰]
+        - [MUI, 1091 kg/m²]
+  - image: iteration-2.jpg
+    width: 80
+    alt: Second iteration of the megadiagrid
+    title: Iteration 2
+    table:
+      rows:
+        - [CFAR, 98.9%]
+        - [SER, 0.36‰]
+        - [MUI, 863 kg/m²]
+note: CFAR column-free area ratio, SER structural efficiency rating, MUI material usage intensity.

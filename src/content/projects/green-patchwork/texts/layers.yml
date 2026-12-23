@@ -1,0 +1,15 @@
+# Board "layers". Pictures are in ../images/.
+cols: 2
+items:
+  - title: Vegetation
+    image: layer-vegetation.jpg
+    alt: Vegetation, axonometric of the coast
+  - title: Water system
+    image: layer-water.jpg
+    alt: Water system, axonometric of the coast
+  - title: Urban devices
+    image: layer-devices.jpg
+    alt: Urban devices, axonometric of the coast
+  - title: Integrated landscape
+    image: layer-integrated.jpg
+    alt: Integrated landscape, axonometric of the coast

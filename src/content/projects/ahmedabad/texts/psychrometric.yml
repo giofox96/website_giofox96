@@ -1,0 +1,16 @@
+# Board "psychrometric". Pictures are in ../images/.
+image: psychrometric-plot.jpg
+alt: Psychrometric chart of Ahmedabad with the hours of the year and four comfort strategies
+note: Dry bulb temperature [°C] against humidity ratio [kg water / kg air]. Annual data, hourly. Ahmedabad, IND, IWEC data, time zone 5.5.
+cols: 2
+items:
+  - title: Strategies
+    legend:
+      - {color: '#1a7a1a', label: Comfort polygon, shape: line}
+      - {color: '#55e0ea', label: Evaporative cooling, shape: line}
+      - {color: '#e8dc3a', label: Mass and night ventilation, shape: line}
+      - {color: '#e05ad8', label: Occupant use of fans, shape: line}
+  - title: Hours per cell
+    scale:
+      colors: ['#4a6fb5', '#a9c4dc', '#f5e04f', '#ee6a1a', '#e6260f']
+      ticks: ['1', '69', '137']

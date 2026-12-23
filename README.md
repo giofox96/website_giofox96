@@ -12,14 +12,16 @@ npm run build      # static site in dist/
 
 ## Add or edit a project
 
-Each project is a folder in `src/content/projects/<slug>/` with an `index.md` and its images:
+Each project is a folder in `src/content/projects/<slug>/` and always has the same shape:
 
 ```
 src/content/projects/my-project/
-  index.md
-  cover.jpg
-  step-1.jpg …
+  index.md            page text, project data, order of steps and drawings
+  texts/plans.yml …   text of the boards, one file per board
+  images/cover.jpg …  pictures without text baked in
 ```
+
+To replace a picture, save the new one in `images/` with the same name. To change a word on a board, edit its file in `texts/`.
 
 The front matter in `index.md` drives everything:
 
@@ -35,11 +37,46 @@ The front matter in `index.md` drives everything:
 | `order` | Position inside its section |
 | `summary` | Two lines for the card |
 | `tags` | Tools and techniques |
-| `cover`, `coverAlt` | Main image and its description |
-| `workflow` | Ordered steps, each with `label`, optional `text` and `image` |
-| `gallery` | Images for the detail page; `half: true` puts two side by side, `diagram: true` keeps a white background |
+| `cover`, `coverAlt` | Main image (`./images/cover.jpg`) and its description |
+| `workflow` | Ordered steps, each with `label`, optional `text`, and `image` or `board` |
+| `gallery` | Images or boards for the detail page; `half: true` puts two side by side, `diagram: true` keeps a white background |
 
 The text below the front matter is the project description. Images are converted to AVIF and WebP at several sizes during the build.
+
+### Boards
+
+A board is a slide or an annotated drawing made of real text and clean pictures, so it follows the site's fonts and colours, folds on phones and can be read by search engines. `board: plans` in `index.md` shows `texts/plans.yml`:
+
+```yaml
+legend:
+  - { color: '#d7e84a', label: Public }
+cols: 2
+items:
+  - image: plan-0.jpg
+    text: Ground floor
+  - image: plan-1.jpg
+    text: 1st floor
+    labels:
+      - { x: 40, y: 12, text: Terrace }
+```
+
+A board is one block, and `items` holds more blocks of the same kind. Every field is optional:
+
+| Field | Meaning |
+|---|---|
+| `label`, `title`, `text`, `note` | Small heading, title, paragraph, footnote. `**bold**` and `*italic*` work |
+| `image`, `alt`, `width` | File name in `images/`, its description, widest size in % of the column |
+| `labels`, `labelSize` | Text placed over the picture; `x` and `y` are % of its width and height |
+| `svg` | Drawing with live text, from `images/` |
+| `legend`, `scale`, `stats`, `table`, `list` | Colour key, colour ramp, big numbers, table, bullet list |
+| `chart` | `columns`, `bars`, `scatter`, `radar` or `pie`, drawn from its numbers |
+| `flow` | Diagram of `nodes` and `edges` |
+| `items`, `cols` or `ratio`, `arrows` | Inner blocks, equal columns or uneven ones (`[2, 1]`), arrows between them |
+| `box` | Frame around the block |
+
+The full list, with the options of each field, is the schema in `src/board.ts`. A misspelt field or a missing picture stops the build with the name of the file.
+
+`scripts/export-boards.mjs` saves every board as PNG and as PDF with live text, for portfolios and slides.
 
 CV, tools, exhibitions and contacts are in `src/data/profile.json`.
 
@@ -47,14 +84,14 @@ The contour map on the home page reads `public/terrain/contours.json`, generated
 
 ## Images from the PDF portfolio
 
-`scripts/extract_pdf.py` extracts the current images from the InDesign PDF (kept locally in `source/`, not committed):
+`scripts/extract_pdf.py` extracts the original images from the InDesign PDF (kept locally in `source/`, not committed):
 
 ```bash
 pip install pymupdf pillow
 python3 scripts/extract_pdf.py source/portfolio-2025.pdf
 ```
 
-It rewrites the image files in each project folder; the `index.md` files are not touched.
+It writes the pictures in each project's `images/` folder; `index.md` and `texts/` are not touched. Drawings that are now boards come out again as the old version with its text, which the site does not use.
 
 ## Publish on GitHub Pages
 

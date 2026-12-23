@@ -1,0 +1,30 @@
+# Board "massing". Pictures are in ../images/.
+ratio: [3, 2]
+items:
+  - image: massing-axo.jpg
+    alt: Aggregated massing coloured by programme
+  - items:
+      - table:
+          head: [Input, Output]
+          rows:
+            - ['Site area 5,900 m²', 'Built area 14,690 m²']
+            - [Target ratio 2.50, Floor area ratio 2.5]
+      - cols: 1
+        items:
+          - legend:
+              - {color: '#d6e84a', label: "**Public**\nLobby, café, lounge, gallery", shape: square}
+              - {color: '#4a9a8c', label: "**Semi-private**\nFocus area, workshop, classroom", shape: square}
+              - {color: '#2f5a50', label: "**Support**\nSanitary, storage, admin", shape: square}
+              - {color: '#88d6cc', label: "**Event**\nAuditorium", shape: square}
+              - {color: '#9a9a9a', label: "**Vertical circulation**\nStaircase, elevator", shape: square}
+      - chart:
+          kind: pie
+          rows:
+            - [Support, 14]
+            - [Semi-private, 19]
+            - [Public, 54]
+            - [Event, 4]
+            - [Vertical circulation, 9]
+          series:
+            - {colors: ['#2f5a50', '#4a9a8c', '#d6e84a', '#88d6cc', '#9a9a9a']}
+        width: 50

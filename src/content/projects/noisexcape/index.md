@@ -16,47 +16,55 @@ team: [Elena Corio, Andrea Cutroni, Giovanni Carlo Volpe, Symon Kipkemei]
 course: Data Encoding
 faculty: Gabriella Rossi, Georgios Bekakos
 link: https://blog.iaac.net/noisexcape-can-open-data-help-us-predict-urban-noise/
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: Barcelona's street network coloured by betweenness and straightness centrality
 workflowTitle: Workflow
 workflow:
   - label: Noise data
     text: Barcelona's open noise map for day, evening and night, matched to the OpenStreetMap street network.
-    image: ./step-1.jpg
+    board: step-1
   - label: Urban features
     text: 18 variables per street segment, from space syntax centralities to land use and points of interest within 50 m.
-    image: ./step-2.jpg
+    board: step-2
   - label: Models
     text: Linear regression, XGBoost and random forest, trained separately for day, evening and night.
-    image: ./step-3.jpg
+    board: step-3
   - label: Explainability
     text: Ablation studies and SHAP values show that distances to roads and network centrality carry most of the signal.
-    image: ./step-4.jpg
+    board: step-4
   - label: Transfer
     text: "Models trained on Barcelona, then deployed to five other European cities: Viladecans, Zaragoza, Lyon, Berlin and Milan."
-    image: ./step-5.jpg
+    board: step-5
 videos:
   - src: video/noisexcape-deployment.mp4
     poster: video/noisexcape-deployment.jpg
     caption: Deployment on five cities and conclusions
 gallery:
-  - image: ./pipeline.jpg
+  - board: pipeline
     alt: Pipeline from noise data, street network, points of interest and land use to model training and deployment
     caption: Pipeline
     diagram: true
-  - image: ./street-network.jpg
+  - board: centralities
+    alt: Barcelona street network coloured by betweenness and straightness centrality
+    caption: Network centralities
+    diagram: true
+  - board: street-network
     alt: Barcelona street network coloured by road category and total width
     caption: Street network features
     diagram: true
-  - image: ./pca.jpg
+  - board: largest-errors
+    alt: SHAP values behind the six largest prediction errors
+    caption: The six largest errors, feature by feature
+    diagram: true
+  - board: pca
     alt: Explained variance of the principal components
     caption: Principal component analysis
     diagram: true
-  - image: ./deployment.jpg
+  - board: deployment
     alt: Map of Barcelona showing, for each street segment, the difference between the predicted and the true daytime noise class
     caption: Prediction errors, daytime
     diagram: true
-  - image: ./conclusions.jpg
+  - board: conclusions
     alt: Achievements, limitations and next steps
     caption: Conclusions
     diagram: true

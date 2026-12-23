@@ -1,0 +1,31 @@
+# Board "visibility-wien". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Shortest paths
+    items:
+      - image: wien-paths-typical.jpg
+        label: Typical floor
+        alt: Shortest paths on the typical floor
+      - image: wien-paths-ground.jpg
+        label: Ground floor
+        alt: Shortest paths on the ground floor
+    text: All traffic concentrates in the corridor.
+  - title: Isovists
+    items:
+      - image: wien-isovists-typical.jpg
+        label: Typical floor
+        alt: Isovists on the typical floor
+      - image: wien-isovists-ground.jpg
+        label: Ground floor
+        alt: Isovists on the ground floor
+    text: Horizontal openings in the corridor limit the view on the floor but connect one floor to the next.
+  - title: Visibility
+    items:
+      - image: wien-visibility-typical.jpg
+        label: Typical floor
+        alt: Visibility on the typical floor
+      - image: wien-visibility-ground.jpg
+        label: Ground floor
+        alt: Visibility on the ground floor
+    text: Highest on the terrace and at the centre of the corridor, lowest in the playroom and wet areas.
+note: 'Paths: raw grid route in red, straightened route in blue.'

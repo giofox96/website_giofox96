@@ -1,0 +1,15 @@
+# Board "practice-vs-method". Pictures are in ../images/.
+cols: 2
+items:
+  - image: species-practice.jpg
+    alt: Map of Porta with the species the city plants
+    title: City practice
+  - image: species-method.jpg
+    alt: Map of Porta with the species the method chooses
+    title: The method
+legend:
+  - {color: '#3c6640', label: '*Celtis australis*'}
+  - {color: '#263c66', label: '*Melia azedarach*'}
+  - {color: '#683626', label: '*Gleditsia triacanthos*'}
+  - {color: '#8b6a22', label: '*Grevillea robusta*'}
+  - {color: '#cfc9bb', label: Other species}

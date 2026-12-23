@@ -1,0 +1,88 @@
+# Board "largest-errors". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Prediction 62.7 dB
+    chart:
+      kind: bars
+      rows:
+        - [dist. to secondary, 1.59]
+        - ['closeness, global', 0.92]
+        - [betweenness, -0.46]
+        - [green, -0.37]
+        - [straightness, 0.32]
+        - [road category, -0.32]
+        - [width, 0.3]
+        - [dist. to tertiary, 0.14]
+        - ['closeness, 400 m', 0.09]
+        - [9 others, 0.08]
+  - title: Prediction 54.45 dB
+    chart:
+      kind: bars
+      rows:
+        - [straightness, -3.06]
+        - ['closeness, global', -1.31]
+        - [signals, 1.2]
+        - [betweenness, -0.7]
+        - [dist. to secondary, -0.52]
+        - [road category, -0.5]
+        - [green, -0.47]
+        - [dist. to primary, -0.23]
+        - [points of interest, -0.21]
+        - [9 others, -0.15]
+  - title: Prediction 55.65 dB
+    chart:
+      kind: bars
+      rows:
+        - [signals, -2.95]
+        - ['closeness, global', -0.73]
+        - [betweenness, -0.68]
+        - [industrial, 0.41]
+        - [transport, -0.33]
+        - [points of interest, -0.33]
+        - [straightness, 0.3]
+        - [road category, -0.25]
+        - [dist. to primary, -0.15]
+        - [9 others, -0.06]
+  - title: Prediction 64.3 dB
+    chart:
+      kind: bars
+      rows:
+        - ['closeness, global', 2.44]
+        - [dist. to tertiary, 1.03]
+        - [betweenness, -0.61]
+        - [dist. to secondary, 0.47]
+        - [green, 0.39]
+        - [road category, -0.3]
+        - [straightness, 0.14]
+        - [dist. to primary, 0.14]
+        - [signals, 0.1]
+        - [9 others, 0.09]
+  - title: Prediction 59.25 dB
+    chart:
+      kind: bars
+      rows:
+        - [signals, 1.45]
+        - [dist. to primary, -0.81]
+        - ['closeness, global', -0.71]
+        - [betweenness, 0.68]
+        - [width, -0.56]
+        - [road category, -0.5]
+        - ['closeness, 400 m', -0.29]
+        - [dist. to secondary, -0.16]
+        - [points of interest, -0.15]
+        - [9 others, -0.11]
+  - title: Prediction 63.9 dB
+    chart:
+      kind: bars
+      rows:
+        - ['closeness, global', 2.6]
+        - [dist. to secondary, 1.52]
+        - [width, -0.94]
+        - [betweenness, -0.8]
+        - [signals, 0.64]
+        - [road category, -0.27]
+        - [dist. to primary, 0.21]
+        - [points of interest, 0.21]
+        - [dist. to trunk, 0.17]
+        - [9 others, 0.16]
+note: SHAP values in dB. Every prediction starts from the average, 60.4 dB, and each feature moves it up or down.

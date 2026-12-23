@@ -18,57 +18,53 @@ course: MaCAD Thesis
 faculty: Angelos Chronis (supervisor)
 link: https://giofox96.github.io/shade-and-sponge/
 linkLabel: Open the web tool
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: The Shade and Sponge web tool showing Porta in 3D, with buildings in grey and the street trees coloured by species
 workflowTitle: Method
 workflow:
   - label: Data and rules
     text: Barcelona's tree inventory, a leaf-on LiDAR flight, terrain, flood hotspots and the city's own rules (species palette, 15% cap per species, sidewalk sizes) feed one indicator set per tree position.
-    image: ./step-1.jpg
+    board: step-1
   - label: Species from LiDAR
     text: Crown size and leaf density measured from the LiDAR for 30 species, at equal trunk size, instead of values from catalogues.
-    image: ./step-2.jpg
+    board: step-2
   - label: Runoff and flow paths
     text: An SCS-CN runoff model with a calibrated canopy interception term, and D8 flow routing to find the positions upstream of the flood hotspots.
-    image: ./step-3.jpg
+    board: step-3
   - label: Priorities
     text: Summer shade as a benefit, winter shade as a cost, runoff as a third weight. An exact linear programme (HiGHS) picks one species per position for every mix of weights.
-    image: ./step-4.jpg
+    board: step-4
   - label: Validation
     text: The fast sun-and-shadow proxy checked against Ladybug and Infrared City UTCI, a back-test on 26 real replacement groups, and transfer tests in Mataró and Florence.
-    image: ./step-5.jpg
+    board: step-5
   - label: Web tool
     text: An open tool (Vue, MapLibre, deck.gl) where a design team draws its project area, sets what to keep, move, replace or add, and compares the result with today and with city practice.
-    image: ./step-6.jpg
+    image: ./images/step-6.jpg
 gallery:
-  - image: ./practice-vs-method.jpg
+  - board: practice-vs-method
     alt: Two maps of Porta comparing the species the city plants with the species the method chooses for the 832 plane positions
     caption: City practice and the method, 832 plane positions in Porta
     diagram: true
-    half: true
-  - image: ./tradeoff.jpg
+  - board: tradeoff
     alt: Scatter chart of summer shade against winter shade for today, city practice, the announced mix, random palettes and the method's weight sweep
     caption: Summer shade against winter shade, all scenarios
     diagram: true
-    half: true
-  - image: ./city.jpg
+  - board: city
     alt: Map of Barcelona's neighbourhoods coloured by the method's gain over city practice, with key numbers
     caption: City-wide, the method beats practice in 68 of 69 neighbourhoods
     diagram: true
-  - image: ./backtest.jpg
+  - board: backtest
     alt: Map of 26 real replacement groups in Barcelona coloured by the method's summer shade gain over what the city planted
     caption: Back-test on 26 real replacement groups
     diagram: true
-    half: true
-  - image: ./gap.jpg
+  - board: gap
     alt: Diagram of the gap in existing tools, which model both services or pick species, but never species tree by tree inside a city's rules
     caption: The gap in the tools reviewed
     diagram: true
-    half: true
-  - image: ./tool-expert.jpg
+  - image: ./images/tool-expert.jpg
     alt: Expert view of the web tool with the neighbourhood map, 3D view and priority triangle
     caption: Expert view
-  - image: ./tool-compare.jpg
+  - image: ./images/tool-compare.jpg
     alt: Side-by-side comparison of today, city practice and the optimised layout in the web tool
     caption: Today, city practice and the method side by side
 ---

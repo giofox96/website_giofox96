@@ -1,0 +1,8 @@
+# Board "slab-typology". Pictures are in ../images/.
+table:
+  head: [Type, Programme, 'Thickness, m', 'Self-weight, kPa', 'Superimposed dead load, kPa', 'Live load, kPa']
+  rows:
+    - ['**A** Light', 'Offices, admin, hospitality', '0.50', '12.50', '1.5', ≤ 3.5]
+    - ['**B** Medium', 'Retail, lobby, transit, parking', '0.70', '17.50', '2.0', '> 3.5']
+    - ['**C** Heavy', 'Infrastructure, logistics, MEP', '1.00', '25.00', '3.0', 10.0–12.0]
+    - ['**D** Green', 'Landscape, gardens, roofs', '0.50', '12.50', '10.0', '5.0']

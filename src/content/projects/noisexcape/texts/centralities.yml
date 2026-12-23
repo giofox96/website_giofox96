@@ -1,0 +1,12 @@
+# Board "centralities". Pictures are in ../images/.
+cols: 2
+items:
+  - image: betweenness.jpg
+    alt: Barcelona streets coloured by betweenness
+    title: Betweenness
+    text: Segments with high betweenness accumulate more traffic, so they are strong predictors of noise exposure.
+  - image: straightness.jpg
+    alt: Barcelona streets coloured by straightness
+    title: Straightness
+    text: Straighter, more direct streets channel faster and more continuous flows, which usually come with more noise.
+note: Colours follow quantiles, not the real scale.

@@ -1,0 +1,11 @@
+# Board "phase-2". Pictures are in ../images/.
+title: Chosen design result
+stats:
+  - {value: '152.51', label: 'kWh/m², average incident radiation'}
+cols: 2
+items:
+  - image: phase-2-axo.jpg
+    alt: Chosen massing of phase 2 coloured by incident radiation
+  - image: phase-2-plan.jpg
+    alt: Plan of the phase 2 result, coloured by incident radiation
+note: 'Radiation scale, kWh/m²: 0 (blue), 311 (yellow), 623 (red).'

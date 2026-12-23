@@ -1,0 +1,12 @@
+# Board "step-4". Pictures are in ../images/.
+image: displacement-first.jpg
+alt: First model coloured by displacement
+scale:
+  title: Displacement, m
+  colors: ['#7a3fa0', '#3b6fe0', '#35c8d8', '#7fe08a', '#f0a040']
+  ticks: ['0', '0.40']
+stats:
+  - {value: 400 mm, label: maximum displacement}
+  - {value: 254 kg, label: total mass}
+  - {value: '67,745', label: elements}
+  - {value: '7,562 m', label: total length}

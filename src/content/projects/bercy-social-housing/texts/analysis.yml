@@ -1,0 +1,52 @@
+# Board "analysis". Pictures are in ../images/.
+ratio: [2, 3]
+items:
+  - title: Paris
+    text: The site sits between the Seine and the Bercy railway yards.
+    image: paris.jpg
+    alt: Key map of Paris with the site circled near the Seine
+  - title: Uses
+    ratio: [3, 2]
+    items:
+      - image: uses.jpg
+        alt: Map of the uses around the site
+      - legend:
+          - {color: '#ee3350', label: Project area, shape: square}
+          - {color: '#f07f8d', label: Education, shape: square}
+          - {color: '#74c4dc', label: Culture, shape: square}
+          - {color: '#fcc010', label: 'Services, shops and offices', shape: square}
+          - {color: '#e8dfa6', label: Religious buildings, shape: square}
+          - {color: '#c9d13e', label: Railway buildings, shape: square}
+          - {color: '#67a052', label: Factories and large storage, shape: square}
+  - title: Transport
+    ratio: [3, 2]
+    items:
+      - image: transport.jpg
+        alt: Map of public transport around the site
+      - legend:
+          - {color: '#ee3350', label: Project area, shape: square}
+          - {color: '#d63a3a', label: Bus station}
+          - {color: '#8a8a8a', label: Subway or tram station}
+          - {color: '#5fbd92', label: 'Subway, line 6', shape: line}
+          - {color: '#d63a9b', label: 'Subway, line 8', shape: line}
+          - {color: '#a57cc4', label: 'Subway, line 14', shape: line}
+          - {color: '#ef9a3c', label: Tramway, shape: dash}
+          - {color: '#efa6cf', label: 'Train, line R', shape: line}
+          - {color: '#2a8a3a', label: 'Train, line D', shape: line}
+          - {color: '#e0cc10', label: 'Train, line C', shape: line}
+          - {color: '#d5dba0', label: Railway area, shape: square}
+          - {color: '#4caf50', label: Bicycle lane, shape: dash}
+  - title: Green areas
+    ratio: [3, 2]
+    items:
+      - image: green.jpg
+        alt: Map of the green areas around the site
+      - legend:
+          - {color: '#ee3350', label: Project area, shape: square}
+          - {color: '#5cb85c', label: Public park, shape: square}
+          - {color: '#d7df23', label: Linear park, shape: square}
+          - {color: '#94ab3c', label: Urban wood, shape: square}
+          - {color: '#2b3b1a', label: Cemetery, shape: square}
+          - {color: '#4a7c5f', label: 'Private green, in courtyards', shape: square}
+          - {color: '#a5ae82', label: Abandoned green area, shape: square}
+note: Circles show a 15-minute walk from the site.

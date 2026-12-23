@@ -1,0 +1,51 @@
+# Board "quasi-brick". Pictures are in ../images/.
+items:
+  - cols: 2
+    arrows: true
+    items:
+      - title: Original
+        image: brick-original.jpg
+        width: 80
+        alt: Original module with its angles and base areas
+        labelSize: 3.4
+        labels:
+          - {x: 47.3, y: 20.9, text: α, align: center}
+          - {x: 72.7, y: 23.6, text: β, align: center}
+          - {x: 20.6, y: 35.4, text: y1, align: center}
+          - {x: 12.2, y: 47.9, text: z1, align: center}
+          - {x: 33.6, y: 47.9, text: x1, align: center}
+          - {x: 83.2, y: 53.9, text: A2, align: center}
+          - {x: 55.9, y: 72.1, text: A1, align: center}
+        table:
+          rows:
+            - [A1, 31 m²]
+            - [A1 / A2, '0.5']
+            - [α, 50°]
+            - [β, 20°]
+            - [Vertical faces, '2']
+      - title: Optimised
+        image: brick-optimised.jpg
+        width: 80
+        alt: Optimised module with its angle, base areas and minimum height
+        labelSize: 3.4
+        labels:
+          - {x: 55.6, y: 33.5, text: α, align: center}
+          - {x: 32.7, y: 82.2, text: A1, align: center}
+          - {x: 83, y: 63.4, text: A2, align: center}
+        table:
+          rows:
+            - [A1, 32 + 10 m²]
+            - [A1 / A2, '0.65']
+            - [α, 22°]
+            - [H min, 2.8 m]
+            - [Vertical faces, '6']
+  - flow:
+      width: 760
+      height: 150
+      nodes:
+        - {id: g, x: 130, y: 75, title: Genome, text: 'x1, y1, z1 … x6, y6, z6', w: 220, h: 70}
+        - {id: o, x: 380, y: 75, title: Optimisation, tone: accent, w: 150, h: 50}
+        - {id: f, x: 630, y: 75, title: Fitness, list: [A1 / A2 (max), Vertical faces (max), H min over 2.7 m, α between 20° and 30°], w: 230, h: 110}
+      edges:
+        - {from: g, to: o}
+        - {from: f, to: o}

@@ -1,0 +1,66 @@
+# Board "analysis". Pictures are in ../images/.
+items:
+  - title: Roads
+    ratio: [3, 3, 2]
+    items:
+      - image: roads-existing.jpg
+        label: Existing
+        alt: Roads, existing conditions
+      - image: roads-proposed.jpg
+        label: Proposed
+        alt: Roads, proposed project
+      - legend:
+          - {color: '#f0b840', label: 'Primary, secondary and tertiary axes', shape: line}
+  - title: Services
+    ratio: [3, 3, 2]
+    items:
+      - image: services-existing.jpg
+        label: Existing
+        alt: Services, existing conditions
+      - image: services-proposed.jpg
+        label: Proposed
+        alt: Services, proposed project
+      - legend:
+          - {color: '#5b8fc4', label: School, shape: square}
+          - {color: '#5fc45a', label: Hospital, shape: square}
+          - {color: '#c4507a', label: Specialised buildings, shape: square}
+          - {color: '#8a50c4', label: Church, shape: square}
+          - {color: '#4cc0a0', label: Retail, shape: square}
+  - title: Mobility
+    ratio: [3, 3, 2]
+    items:
+      - image: mobility-existing.jpg
+        label: Existing
+        alt: Mobility, existing conditions
+      - image: mobility-proposed.jpg
+        label: Proposed
+        alt: Mobility, proposed project
+      - legend:
+          - {color: '#6a82c4', label: Vehicles, shape: line}
+          - {color: '#7fcfda', label: Pedestrians, shape: line}
+          - {color: '#3a4a86', label: Railway, shape: line}
+  - title: Housing types
+    ratio: [3, 3, 2]
+    items:
+      - image: housing-existing.jpg
+        label: Existing
+        alt: Housing types, existing conditions
+      - image: housing-proposed.jpg
+        label: Proposed
+        alt: Housing types, proposed project
+      - legend:
+          - {color: '#eba055', label: Row houses, shape: square}
+          - {color: '#e0d050', label: Linear blocks, shape: square}
+          - {color: '#ee5a50', label: Tower blocks, shape: square}
+  - title: Voids
+    ratio: [3, 3, 2]
+    items:
+      - image: voids-existing.jpg
+        label: Existing
+        alt: Voids, existing conditions
+      - image: voids-proposed.jpg
+        label: Proposed
+        alt: Voids, proposed project
+      - legend:
+          - {color: '#C6CCD8', label: Built environment, shape: square}
+          - {color: '#ecd35a', label: Urban void, shape: square}

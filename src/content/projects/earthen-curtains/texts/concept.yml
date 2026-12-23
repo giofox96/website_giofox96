@@ -1,0 +1,21 @@
+# Board "concept". Pictures are in ../images/.
+cols: 3
+items:
+  - image: concept-sun.jpg
+    alt: The market hall under the sun path
+    title: Read the building and the sun
+    list: [Evaluate the existing truss structure, Evaluate the direction of sunlight]
+  - image: concept-module.jpg
+    alt: One roof module between the trusses with the sun direction
+    title: Shape the roof module
+    list: [Set rectangular surfaces on the roof parts to be shaded, 'Main surface from f(x) = a·x·sin(x), with x from 0 to 2π']
+  - image: concept-split.jpg
+    alt: The roof module split into two surfaces
+    title: Split it in two
+    list: [Each part of the surface takes a different function]
+  - title: Fabric curtains
+    text: A mesh form-found with Kangaroo.
+  - title: Interlocking 3D-printed tassels
+    text: Box morphing on the surface boxes.
+  - title: New truss structure
+    text: It carries the loads of the roof modules.

@@ -1,0 +1,6 @@
+# Board "step-3". Pictures are in ../images/.
+image: grid-cores.jpg
+alt: Cores placed along the path with their service radius
+title: Inputs
+list: ['Service radius of the cores, R, from the fire-safety travel distance']
+note: Position of the cores plus the geometric constraint.

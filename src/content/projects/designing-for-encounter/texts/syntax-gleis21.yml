@@ -1,0 +1,30 @@
+# Board "syntax-gleis21". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Closeness
+    items:
+      - image: gleis21-closeness-typical.jpg
+        label: Typical floor
+        alt: Closeness on the typical floor
+      - image: gleis21-closeness-ground.jpg
+        label: Ground floor
+        alt: Closeness on the ground floor
+    text: Meeting room and theatre have a central, privileged position. The single-loaded corridor creates an asymmetric centrality.
+  - title: Betweenness
+    items:
+      - image: gleis21-betweenness-typical.jpg
+        label: Typical floor
+        alt: Betweenness on the typical floor
+      - image: gleis21-betweenness-ground.jpg
+        label: Ground floor
+        alt: Betweenness on the ground floor
+    text: The single-loaded corridor has a clear role as connectivity spine, with high potential for social gathering.
+  - title: Degree
+    items:
+      - image: gleis21-degree-typical.jpg
+        label: Typical floor
+        alt: Degree on the typical floor
+      - image: gleis21-degree-ground.jpg
+        label: Ground floor
+        alt: Degree on the ground floor
+    text: The coffee shop is the heart of the ground floor. On the floors above, apartments are equally connected.

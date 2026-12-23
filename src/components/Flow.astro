@@ -1,0 +1,75 @@
+---
+// Flowchart: nodes placed by their centre, lines routed at right angles between them.
+import { inline, type BlockData } from '../board';
+
+interface Props { flow: NonNullable<BlockData['flow']>; }
+const { flow: f } = Astro.props;
+const nodes = new Map(f.nodes.map((n) => [n.id, { ...n, w: n.w ?? f.w, h: n.h ?? f.h }]));
+const get = (id: string) => {
+  const n = nodes.get(id);
+  if (!n) throw new Error(`Flow node not found: ${id}`);
+  return n;
+};
+type N = ReturnType<typeof get>;
+const port = (n: N, s: string) =>
+  s === 'l' ? [n.x - n.w / 2, n.y] : s === 'r' ? [n.x + n.w / 2, n.y] : s === 't' ? [n.x, n.y - n.h / 2] : [n.x, n.y + n.h / 2];
+
+const edges = f.edges.map((e) => {
+  const a = get(e.from);
+  const b = get(e.to);
+  const across = Math.abs(b.x - a.x) - (a.w + b.w) / 2 >= 0;
+  const sides = e.sides ?? (across ? (b.x > a.x ? 'rl' : 'lr') : b.y > a.y ? 'bt' : 'tb');
+  let [x1, y1] = port(a, sides[0]);
+  let [x2, y2] = port(b, sides[1]);
+  const h1 = 'lr'.includes(sides[0]);
+  const h2 = 'lr'.includes(sides[1]);
+  // Nearly aligned ports share one straight line.
+  if (h1 && h2 && Math.abs(y1 - y2) < Math.min(a.h, b.h) / 2) a.h < b.h ? (y2 = y1) : (y1 = y2);
+  if (!h1 && !h2 && Math.abs(x1 - x2) < Math.min(a.w, b.w) / 2) a.w < b.w ? (x2 = x1) : (x1 = x2);
+  let pts: number[][];
+  const loop = sides[0] === sides[1];
+  if (loop && h1) { const x = sides[0] === 'r' ? Math.max(x1, x2) + 24 : Math.min(x1, x2) - 24; pts = [[x1, y1], [x, y1], [x, y2], [x2, y2]]; }
+  else if (loop) { const y = sides[0] === 'b' ? Math.max(y1, y2) + 24 : Math.min(y1, y2) - 24; pts = [[x1, y1], [x1, y], [x2, y], [x2, y2]]; }
+  else if (h1 && h2) { const x = x1 + (x2 - x1) * e.bend; pts = [[x1, y1], [x, y1], [x, y2], [x2, y2]]; }
+  else if (!h1 && !h2) { const y = y1 + (y2 - y1) * e.bend; pts = [[x1, y1], [x1, y], [x2, y], [x2, y2]]; }
+  else pts = h1 ? [[x1, y1], [x2, y1], [x2, y2]] : [[x1, y1], [x1, y2], [x2, y2]];
+  const mid = pts.length === 4 ? [(pts[1][0] + pts[2][0]) / 2, (pts[1][1] + pts[2][1]) / 2] : pts[1];
+  // Arrow heads are drawn as shapes, so the file needs no shared marker ids.
+  const head = (p: number[], q: number[]) => {
+    const d = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1;
+    const [ux, uy] = [(q[0] - p[0]) / d, (q[1] - p[1]) / d];
+    return `M${q[0]},${q[1]}L${q[0] - ux * 8 - uy * 3.6},${q[1] - uy * 8 + ux * 3.6}L${q[0] - ux * 8 + uy * 3.6},${q[1] - uy * 8 - ux * 3.6}Z`;
+  };
+  const real = pts.filter((p, i) => i === 0 || Math.hypot(p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]) > 0.5);
+  const heads = e.plain ? '' : head(real.at(-2)!, real.at(-1)!) + (e.both ? head(real[1], real[0]) : '');
+  return { ...e, d: 'M' + pts.map((p) => p.join(',')).join('L'), heads, mid };
+});
+---
+<div class="wide"><svg class="fl" viewBox={`0 0 ${f.width} ${f.height}`} style={`min-width: ${Math.min(f.width * 0.75, 820)}px`} role="group" aria-label="Diagram">
+  {f.areas.map((a) => (
+    <g>
+      <rect class="area" x={a.x} y={a.y} width={a.w} height={a.h} />
+      {a.label && <text class="area-l" x={a.x + a.w / 2} y={a.y + 18} text-anchor="middle">{a.label}</text>}
+    </g>
+  ))}
+  {f.dividers.map((x) => <line class="div" x1={x} x2={x} y1={0} y2={f.height} />)}
+  {edges.map((e) => (
+    <g>
+      <path class:list={['edge', { dash: e.dash }]} d={e.d} />
+      {e.heads && <path class="head" d={e.heads} />}
+      {e.label && <text class="edge-l" x={e.mid[0]} y={e.mid[1] + 4} text-anchor="middle">{e.label}</text>}
+    </g>
+  ))}
+  {[...nodes.values()].map((n) => (
+    <g class:list={['nd', n.tone]}>
+      {n.tone !== 'bare' && <rect x={n.x - n.w / 2} y={n.y - n.h / 2} width={n.w} height={n.h} />}
+      <foreignObject x={n.x - n.w / 2} y={n.y - n.h / 2} width={n.w} height={n.h}>
+        <div xmlns="http://www.w3.org/1999/xhtml" class:list={['nd-in', n.align]}>
+          {n.title && <strong set:html={inline(n.title)} />}
+          {n.text && <span set:html={inline(n.text)} />}
+          {n.list && <ul>{n.list.map((l) => <li set:html={inline(l)} />)}</ul>}
+        </div>
+      </foreignObject>
+    </g>
+  ))}
+</svg></div>

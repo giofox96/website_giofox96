@@ -1,0 +1,21 @@
+# Board "feedback". Pictures are in ../images/.
+flow:
+  width: 980
+  height: 440
+  nodes:
+    - {id: u, x: 140, y: 90, title: User prompt, text: 'We are a retired couple, we need a bedroom for us and one for the children when they come and visit. We also need a guest toilet.', w: 250, h: 128, align: left}
+    - {id: sy, x: 140, y: 232, title: System prompt, text: 'JSON object structure, description of the fields, rules for the room categories', w: 250, h: 92, align: left}
+    - {id: fh, x: 140, y: 352, title: Feedback history, w: 250, h: 44, tone: soft}
+    - {id: r, x: 430, y: 220, title: Reason node, text: LLM, tone: accent, w: 140, h: 60}
+    - {id: c, x: 430, y: 90, title: Clarification needed, text: 'Can you tell me more?', tone: dashed, w: 180, h: 66}
+    - {id: h, x: 790, y: 62, title: Households, text: 'Name, relationship, info', w: 320, h: 66, align: left}
+    - {id: d, x: 790, y: 186, title: Description, text: 'Retired couple seeking apartment with double bedroom, secondary bedroom for visiting children, a full bathroom and guest toilet …', w: 320, h: 110, align: left}
+    - {id: g, x: 790, y: 338, title: Graph, text: 'Programs, adjacency, not-adjacency, access pairs, centrality, room sizes, windows, shape, total area, aspect ratio', w: 320, h: 110, align: left}
+  edges:
+    - {from: u, to: r, sides: rl, bend: 0.35}
+    - {from: sy, to: r, sides: rl, bend: 0.35}
+    - {from: fh, to: r, sides: rl, bend: 0.35}
+    - {from: r, to: c}
+    - {from: r, to: h, sides: rl}
+    - {from: r, to: d, sides: rl}
+    - {from: r, to: g, sides: rl}

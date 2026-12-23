@@ -1,0 +1,38 @@
+# Board "step-7". Pictures are in ../images/.
+items:
+  - cols: 2
+    items:
+      - image: wind-plan.jpg
+        alt: Wind speed around the building, plan
+        title: Wind speed
+      - image: wind-axo.jpg
+        alt: Wind speed around the building, axonometric
+        title: 135°, 27 m/s
+    scale:
+      title: m/s
+      colors: ['#3b50e0', '#789ae8', '#a9e5a2', '#cdeb94', '#c4724a', '#b23a28', '#7d2718']
+      steps: true
+      ticks: ['0', '2.5', '5', '7.5', '10', '12.5', '15']
+  - cols: 2
+    items:
+      - title: Goal, to minimise
+        list: ['Fast wind over 6 m/s, weight 4', 'Slow wind under 2 m/s, weight 1', Distance from the target built area]
+        note: 'Genome: end points of the path. Penalties: wind 26.27, built area 0.73.'
+      - title: Result
+        table:
+          rows:
+            - [Ventilated area, 97.82%]
+            - [Comfort wind area, 30.93%]
+            - [Safe wind area, 70.35%]
+  - ratio: [1, 1]
+    items:
+      - image: thermal-axo.jpg
+        alt: Thermal comfort index around the building at noon in January
+        title: Thermal comfort
+      - scale:
+          title: January, noon, °C
+          colors: ['#3b0f70', '#8c2981', '#de4968', '#fe9f6d', '#fcfdbf']
+          ticks: [−11, −10, −9]
+        stats:
+          - {value: 69.05%, label: reduction of spatial variance}
+note: Simulated with infrared.city.

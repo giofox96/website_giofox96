@@ -27,7 +27,9 @@ if (dialog) {
     return best;
   };
 
+  // A board holds many images, so there each one is named by its own alt text.
   const caption = (img: HTMLImageElement) =>
+    (img.closest('.board') && img.alt) ||
     img.closest('figure')?.querySelector('figcaption')?.textContent?.trim() ||
     img.closest('li')?.querySelector('h3')?.textContent?.trim() ||
     img.alt;

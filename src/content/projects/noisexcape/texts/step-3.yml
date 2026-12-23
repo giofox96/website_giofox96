@@ -1,0 +1,25 @@
+# Board "step-3". Pictures are in ../images/.
+cols: 3
+items:
+  - image: fit-linear.jpg
+    alt: Linear, true against predicted noise
+    title: Linear
+    table:
+      rows:
+        - [R² train, '0.456']
+        - [R² test, '0.447']
+  - image: fit-xgboost.jpg
+    alt: XGBoost, true against predicted noise
+    title: XGBoost
+    table:
+      rows:
+        - [R² train, '0.906']
+        - [R² test, '0.675']
+  - image: fit-random-forest.jpg
+    alt: Random forest, true against predicted noise
+    title: Random forest
+    table:
+      rows:
+        - [R² train, '0.959']
+        - [R² test, '0.705']
+note: True noise on the horizontal axis, predicted noise on the vertical one, 30 to 80 dB.

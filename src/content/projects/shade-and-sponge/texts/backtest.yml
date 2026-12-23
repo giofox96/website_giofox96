@@ -1,0 +1,12 @@
+# Board "backtest". Pictures are in ../images/.
+ratio: [3, 2]
+items:
+  - image: backtest-map.jpg
+    alt: Map of Barcelona with 26 replacement groups
+  - title: Method against the city, summer shade
+    scale:
+      title: '%'
+      colors: ['#8c5a1a', '#d8b878', '#f5f5f0', '#80c8b8', '#01463a']
+      ticks: [−100, '0', '+100']
+    legend:
+      - {color: '#566074', label: 'Circle size grows with the group, from 10 to 30 trees', shape: ring}

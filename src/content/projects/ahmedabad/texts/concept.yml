@@ -1,0 +1,12 @@
+# Board "concept". Pictures are in ../images/.
+ratio: [5, 2]
+items:
+  - svg: concept.svg
+  - title: Three blocks between two neighbourhoods
+    text: The site is split into a private and a public part. Private functions face the residential neighbourhood, public ones the waterfront.
+    table:
+      head: [Block, Share, Height]
+      rows:
+        - [Residential, 40.7%, 18 floors of 3 m]
+        - [Office, 36.6%, 7 floors of 3 m]
+        - [Commercial, 22.7%, 3 floors of 4 m]

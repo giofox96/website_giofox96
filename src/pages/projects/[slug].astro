@@ -2,6 +2,8 @@
 import { Picture } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Board from '../../components/Board.astro';
+import '../../styles/board.css';
 import profile from '../../data/profile.json';
 import { allProjects, collaborators, projectUrl, categories, url, type Project } from '../../lib';
 
@@ -31,7 +33,7 @@ const facts = [
 // Step images are slides and diagrams full of small text, so they get room: two per row
 // (three when there are exactly three). Steps without images stay compact on one row.
 const n = d.workflow.length;
-const pics = d.workflow.some((s) => s.image);
+const pics = d.workflow.some((s) => s.image || s.board);
 const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
 ---
 <Base title={d.title} description={d.summary} image={d.cover.src}>
@@ -61,7 +63,8 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
         <ol class:list={['steps', { pics }]} style={`--cols: ${cols}`}>
           {d.workflow.map((s, i) => (
             <li>
-              {s.image && <div class="pic"><Picture src={s.image} alt={s.label} formats={['webp']} fallbackFormat="jpg" widths={[480, 800, 1200, 1800]} sizes={cols === 3 ? '(min-width: 1250px) 400px, (min-width: 640px) 33vw, 100vw' : '(min-width: 1250px) 600px, (min-width: 640px) 50vw, 100vw'} loading="lazy" /></div>}
+              {s.board && <div class="pic has-board"><Board slug={project.id} name={s.board} /></div>}
+              {!s.board && s.image && <div class="pic"><Picture src={s.image} alt={s.label} formats={['webp']} fallbackFormat="jpg" widths={[480, 800, 1200, 1800]} sizes={cols === 3 ? '(min-width: 1250px) 400px, (min-width: 640px) 33vw, 100vw' : '(min-width: 1250px) 600px, (min-width: 640px) 50vw, 100vw'} loading="lazy" /></div>}
               <div class="txt">
                 <span class="label">Step {i + 1}</span>
                 <h3>{s.label}</h3>
@@ -95,7 +98,8 @@ const cols = !pics ? Math.min(n, 5) : n === 3 ? 3 : Math.min(n, 2);
         <div class="gallery">
           {d.gallery.map((g) => (
             <figure class:list={[{ half: g.half, diagram: g.diagram }]}>
-              <Picture src={g.image} alt={g.alt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={g.half ? [480, 800, 1200, 1800] : [640, 1200, 1800, 2400]} sizes={g.half ? '(min-width: 1250px) 590px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1250px) 1200px, 100vw'} loading="lazy" />
+              {g.board && <Board slug={project.id} name={g.board} />}
+              {!g.board && g.image && <Picture src={g.image} alt={g.alt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={g.half ? [480, 800, 1200, 1800] : [640, 1200, 1800, 2400]} sizes={g.half ? '(min-width: 1250px) 590px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1250px) 1200px, 100vw'} loading="lazy" />}
               {g.caption && <figcaption class="mono">{g.caption}</figcaption>}
             </figure>
           ))}

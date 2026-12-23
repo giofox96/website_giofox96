@@ -1,0 +1,33 @@
+# Board "radiation". Pictures are in ../images/.
+cols: 3
+items:
+  - title: Residential
+    items:
+      - image: daylight-residential-plan.jpg
+        alt: Residential floor plates, daylight factor in plan
+      - image: daylight-residential-axo.jpg
+        alt: Residential block, daylight factor on every floor
+    scale:
+      title: Daylight factor, %
+      colors: ['#4a6fb5', '#7aa3e0', '#a9c4dc', '#dfe08f', '#f5e04f', '#f2a01e', '#ee6a1a', '#e6260f']
+      ticks: ['0.42', '18.50']
+  - title: Commercial
+    items:
+      - image: daylight-commercial-plan.jpg
+        alt: Commercial floor plates, daylight factor in plan
+      - image: daylight-commercial-axo.jpg
+        alt: Commercial block, daylight factor on every floor
+    scale:
+      title: Daylight factor, %
+      colors: ['#4a6fb5', '#7aa3e0', '#a9c4dc', '#dfe08f', '#f5e04f', '#f2a01e', '#ee6a1a', '#e6260f']
+      ticks: ['0.91', '22.17']
+  - title: Office
+    items:
+      - image: daylight-office-plan.jpg
+        alt: Office floor plates, daylight factor in plan
+      - image: daylight-office-axo.jpg
+        alt: Office block, daylight factor on every floor
+    scale:
+      title: Daylight factor, %
+      colors: ['#4a6fb5', '#7aa3e0', '#a9c4dc', '#dfe08f', '#f5e04f', '#f2a01e', '#ee6a1a', '#e6260f']
+      ticks: ['0.51', '18.05']

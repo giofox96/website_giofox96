@@ -1,0 +1,12 @@
+# Board "joint". Pictures are in ../images/.
+image: joint-layers.jpg
+alt: Exploded glulam joint and DLT slab layers
+labelSize: 1.9
+labels:
+  - {x: 3, y: 19.4, text: Glulam structure}
+  - {x: 3, y: 43.4, text: Steel connection plates}
+  - {x: 3, y: 89.6, text: Steel ground connection}
+  - {x: 97.2, y: 21.1, text: 1st DLT slab panel, align: right}
+  - {x: 97.2, y: 38.6, text: Dowels, align: right}
+  - {x: 97.2, y: 56.3, text: Insulation, align: right}
+  - {x: 97.2, y: 84.9, text: 2nd DLT slab panel, align: right}

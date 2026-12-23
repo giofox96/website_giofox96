@@ -1,0 +1,9 @@
+# Board "belt-truss". Pictures are in ../images/.
+ratio: [3, 2]
+items:
+  - image: belt-truss-axo.jpg
+    alt: Top belt truss of the megastructure in red
+    text: Top belt truss
+  - image: belt-truss-joint.jpg
+    alt: Render of a precast steel joint
+    text: Precast steel joint

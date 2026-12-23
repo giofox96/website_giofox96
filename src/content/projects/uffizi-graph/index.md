@@ -15,34 +15,34 @@ course: Graph Machine Learning
 faculty: Wassim Jabi, Olga Poletkina
 link: https://github.com/giofox96/Graph_ML-Giovanni_Carlo_Volpe/tree/main/Assignment_02_Giovanni-Carlo-Volpe
 linkLabel: Notebooks and report on GitHub
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: Closeness and degree centrality maps of the Uffizi first and second floors, warm colours along the long corridors
 workflowTitle: Workflow
 workflow:
   - label: Plan to grid
     text: Each floor plan is brought from Rhino into TopologicPy and sliced by a regular grid into a shell of small cells.
-    image: ./step-1.jpg
+    image: ./images/step-1.jpg
   - label: Communities
     text: Louvain community detection on the cell graph finds dense clusters that read as rooms and functional zones.
-    image: ./step-2.jpg
+    image: ./images/step-2.jpg
   - label: Room graph
     text: The communities are merged into a new shell, and a room-to-room graph is extracted from it.
-    image: ./step-3.jpg
+    image: ./images/step-3.jpg
   - label: Degree centrality
     text: Room degree is interpolated back onto the cells, separating busy hubs from secluded rooms.
-    image: ./step-4.jpg
+    image: ./images/step-4.jpg
 gallery:
-  - image: ./closeness.jpg
+  - image: ./images/closeness.jpg
     alt: Closeness centrality on the first and second floors, highest along the corridors and the short connecting gallery
     caption: Closeness centrality, first and second floor
     diagram: true
     half: true
-  - image: ./betweenness.jpg
+  - image: ./images/betweenness.jpg
     alt: Betweenness centrality on the first and second floors, a bright line along the corridors where most routes pass
     caption: Betweenness centrality, square-root colour scale
     diagram: true
     half: true
-  - image: ./shortest-path.jpg
+  - image: ./images/shortest-path.jpg
     alt: Shortest routes between artworks on both floors, the raw grid path in red and the straightened walking path in blue
     caption: Shortest path between points of interest, raw (red) and straightened (blue)
     diagram: true

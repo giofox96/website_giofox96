@@ -1,0 +1,37 @@
+# Board "diagrid-logic". Pictures are in ../images/.
+cols: 3
+items:
+  - image: curvature.jpg
+    alt: Tower diagrid coloured by curvature
+    title: Curvature heatmap
+    text: One to four levels of subdivision, from white to red.
+  - image: added-members.jpg
+    alt: Added structural members in red
+    title: Added members
+    text: Structural members are added where curvature is higher.
+  - image: added-members-detail.jpg
+    alt: Close-up of the added members
+    title: Detail
+  - image: mega-diagrid.jpg
+    alt: Mega-diagrid and mega-hoops in red
+    title: Mega-diagrid and mega-hoops
+  - image: mega-diagrid-elevation.jpg
+    alt: Elevation of the mega-diagrid with its joints
+    title: Elevation with joints
+    text: Dotted lines every 5 m, from 0 to +30 m.
+  - image: welded-joint.jpg
+    alt: Welded plate steel joint
+    title: Welded plate steel joint
+  - image: cables.jpg
+    alt: Cable secondary layer on the towers
+    title: Secondary layer of cables
+  - image: cables-elevation.jpg
+    alt: Elevation of the cable layer
+    title: Cables, elevation
+  - items:
+      - image: slab-cable-joint.jpg
+        alt: Joint between diagrid, floor slab and cables
+        title: Detail 1, diagrid, slab and cables
+      - image: other-tower.jpg
+        alt: The diagrid and a core seen from the other tower
+        title: Detail 2, view from the other tower

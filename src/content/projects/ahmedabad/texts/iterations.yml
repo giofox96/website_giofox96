@@ -1,0 +1,19 @@
+# Board "iterations". Pictures are in ../images/.
+cols: 2
+items:
+  - title: Phase 1, massing
+    items:
+      - image: design-1.jpg
+        label: Design 1
+        alt: First massing over the ground radiation map
+      - image: design-3.jpg
+        label: Design 3
+        alt: Third massing, in its context
+  - title: Phase 2, form and shading
+    items:
+      - image: design-2.jpg
+        label: Design 2
+        alt: Second massing with ground radiation
+      - image: design-4.jpg
+        label: Design 4
+        alt: Fourth massing with horizontal shading and ground radiation

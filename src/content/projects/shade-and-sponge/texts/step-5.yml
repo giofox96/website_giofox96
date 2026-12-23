@@ -1,0 +1,51 @@
+# Board "step-5". Pictures are in ../images/.
+items:
+  - title: Mean UTCI near the planes
+    cols: 4
+    items:
+      - image: utci-today.jpg
+        alt: UTCI map of Porta, today
+        text: Today
+        stats:
+          - {value: 28.34 °C, label: mean}
+      - image: utci-practice.jpg
+        alt: UTCI map of Porta, city practice
+        text: City practice
+        stats:
+          - {value: 28.58 °C, label: mean}
+      - image: utci-plan.jpg
+        alt: UTCI map of Porta, city plan
+        text: City plan
+        stats:
+          - {value: 28.53 °C, label: mean}
+      - image: utci-method.jpg
+        alt: UTCI map of Porta, the method
+        text: The method
+        stats:
+          - {value: 28.46 °C, label: mean}
+    scale:
+      title: UTCI, °C
+      colors: ['#1f6f78', '#6fb3a8', '#dcdcd2', '#d9b45c', '#a8701a']
+      ticks: ['24', '29', '34']
+  - title: The method minus each alternative
+    cols: 3
+    items:
+      - image: delta-today.jpg
+        alt: UTCI difference between the method and today
+        text: Today
+        stats:
+          - {value: +0.12 °C, label: mean difference}
+      - image: delta-practice.jpg
+        alt: UTCI difference between the method and city practice
+        text: City practice
+        stats:
+          - {value: −0.12 °C, label: mean difference}
+      - image: delta-plan.jpg
+        alt: UTCI difference between the method and city plan, near its 513 positions
+        text: City plan, near its 513 positions
+        stats:
+          - {value: −0.24 °C, label: mean difference}
+    scale:
+      title: Difference, °C, blue is cooler
+      colors: ['#263c66', '#fff', '#8a3a20']
+      ticks: [−1, '0', '+1']

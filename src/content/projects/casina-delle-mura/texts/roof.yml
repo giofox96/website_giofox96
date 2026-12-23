@@ -1,0 +1,18 @@
+# Board "roof". Pictures are in ../images/.
+image: roof-layers.jpg
+width: 82
+alt: Exploded axonometric of the new roof and floor, layer by layer
+labelSize: 2.5
+labels:
+  - {x: 93.7, y: 3.9, text: Roof tiles, align: right}
+  - {x: 93.7, y: 21.8, text: Purlins, align: right}
+  - {x: 93.7, y: 31.2, text: Rafters, align: right}
+  - {x: 93.7, y: 38.5, text: Masonry, align: right}
+  - {x: 93.7, y: 50.1, text: Screed and floor, align: right}
+  - {x: 93.7, y: 58, text: Boarding, align: right}
+  - {x: 93.7, y: 67.4, text: Joists, align: right}
+  - {x: 93.7, y: 74.3, text: Beams, align: right}
+  - {x: 93.7, y: 81.2, text: Masonry, align: right}
+  - {x: 4.9, y: 18.7, text: Screed}
+  - {x: 4.9, y: 26.8, text: Boarding}
+  - {x: 4.9, y: 35.7, text: Beams}

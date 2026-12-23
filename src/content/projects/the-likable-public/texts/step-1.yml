@@ -1,0 +1,19 @@
+# Board "step-1". Pictures are in ../images/.
+items:
+  - image: dataset.jpg
+    alt: Grid of 30 real café interiors used for training
+  - cols: 2
+    items:
+      - label: '1'
+        title: Scrape real café photos
+        text: Instagram and Pinterest.
+      - label: '2'
+        title: Prepare the images
+        text: Outpainting and resizing.
+      - label: '3'
+        title: Train a custom LoRA
+        text: FLUX.2-klein-base-4B, 2,000 steps, checkpoints and samples every 250, learning rate 1e-4.
+      - label: '4'
+        title: Bring it into ComfyUI
+        image: comfyui-graph.jpg
+        alt: The ComfyUI workflow with the LoRA

@@ -1,0 +1,15 @@
+# Board "seasons". Pictures are in ../images/.
+cols: 4
+items:
+  - image: garden-summer.jpg
+    alt: Vegetable garden in summer
+    title: Summer
+  - image: garden-autumn.jpg
+    alt: Vegetable garden in autumn
+    title: Autumn
+  - image: garden-winter.jpg
+    alt: Vegetable garden in winter
+    title: Winter
+  - image: garden-spring.jpg
+    alt: Vegetable garden in spring
+    title: Spring

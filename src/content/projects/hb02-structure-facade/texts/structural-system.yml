@@ -1,0 +1,35 @@
+# Board "structural-system". Pictures are in ../images/.
+items:
+  - ratio: [1, 1]
+    items:
+      - label: Why
+        title: Structural logic
+        image: system-overall.jpg
+        width: 44
+        alt: All structural elements together
+        list: [Support large spans, Reduce columns to increase flexibility, Handle vertical and lateral loads]
+      - label: What
+        title: Integrated megastructure
+        image: system-main.jpg
+        width: 44
+        alt: Main megastructure
+        text: A unified system integrating slabs, structure and core.
+  - label: How
+    cols: 5
+    arrows: true
+    items:
+      - image: system-slabs.jpg
+        alt: Slabs highlighted in the towers
+        title: Slabs
+      - image: system-diagrid.jpg
+        alt: Diagrid highlighted in the towers
+        title: Diagrid
+      - image: system-belt-trusses.jpg
+        alt: Belt trusses highlighted in the towers
+        title: Belt trusses
+      - image: system-windows.jpg
+        alt: Windows highlighted in the towers
+        title: Windows
+      - image: system-lift-core.jpg
+        alt: Lift and core highlighted in the towers
+        title: Lift and core

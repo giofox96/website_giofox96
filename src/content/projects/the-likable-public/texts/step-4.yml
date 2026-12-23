@@ -1,0 +1,33 @@
+# Board "step-4". Pictures are in ../images/.
+cols: 2
+items:
+  - title: Aesthetics score
+    text: Aesthetics toolbox, Bartho et al. 2025. 16 composition metrics (balance, symmetry, edge entropy, fractal dimension, contrast …) are standardised against a baseline, averaged and mapped to 0–100.
+  - title: Popularity score
+    text: Intrinsic image popularity, Ding et al. 2019. A ResNet-50 fine-tuned on 2.5 million Instagram image pairs gives one number per image, mapped to 0–100.
+  - title: Visual score
+    text: A weighted blend of the two. The weight is the only knob.
+  - title: Fun likes
+    text: The base grows exponentially with the visual score, then a random mood multiplies it, with a small jitter.
+  - title: Moods
+    chart:
+      kind: bars
+      digits: 2
+      rows:
+        - [Explore page smiled, 2.2]
+        - [Feeling generous, 1.8]
+        - [Loves your aesthetic, 1.5]
+        - [Slow news day, 1.2]
+        - ['Mid, honestly', 0.9]
+        - [Everyone's asleep, 0.6]
+        - [Doomscrolling, 0.4]
+        - [Shadow-banning vibes, 0.25]
+  - title: One example
+    table:
+      rows:
+        - [Aesthetics, '58.8']
+        - [Popularity, '75.1']
+        - [Visual score, '66.9']
+        - ['Base, 12 · e^(0.669 · 9.2)', '5,560']
+        - [Mood, × 2.2]
+        - ['**Fun likes, with jitter**', '**11,102**']

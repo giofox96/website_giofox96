@@ -12,32 +12,32 @@ team: [Giovanni Carlo Volpe, Marina Osmolovska, Eva Vasileska]
 course: Generative AI
 faculty: James McBennett, Aymeric Brouez
 link: https://blog.iaac.net/the-likable-public/
-cover: ./cover.jpg
+cover: ./images/cover.jpg
 coverAlt: The essay interface with a generated pharmacy interior and its predicted likes
 workflowTitle: Workflow
 workflow:
   - label: Dataset and LoRA
     text: Café interiors scraped from Instagram and Pinterest train a custom LoRA on Flux 2 Klein.
-    image: ./step-1.jpg
+    board: step-1
   - label: Text to text
     text: ComfyUI, Griptape and LM Studio turn a building input into prompts across six architectural styles.
-    image: ./step-2.jpg
+    board: step-2
   - label: Image generation
     text: Image-to-image and text-to-image with the LoRA, whose strength works as a "likes dial".
-    image: ./step-3.jpg
+    image: ./images/step-3.jpg
   - label: Likes Calculator
     text: An aesthetic score from 16 composition metrics and a popularity score from a network trained on 2.5 million Instagram image pairs.
-    image: ./step-4.jpg
+    board: step-4
   - label: Interface
     text: An interactive journal with the essay, the original interiors and the generated ones.
-    image: ./step-5.jpg
+    image: ./images/step-5.jpg
 videos:
   - src: video/likable-public-ui.mp4
     poster: video/likable-public-ui.jpg
     caption: The essay interface
     loop: true
 gallery:
-  - image: ./question.jpg
+  - board: question
     alt: "The essay's question: what happens to public space when it is designed for the economy of likes, as clinics, libraries and schools start to look like cafés"
     caption: The question
     diagram: true
