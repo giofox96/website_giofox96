@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import ProjectCard from '../components/ProjectCard.astro';
+import ProjectPeek from '../components/ProjectPeek.astro';
 import ProjectSpace from '../components/ProjectSpace.astro';
 import WorldMap from '../components/WorldMap.astro';
 import profile from '../data/profile.json';
@@ -128,4 +129,6 @@ const others = projects.filter((p) => !p.data.featured).sort((a, b) => b.data.ye
       </div>
     </div>
   </section>
+
+  <ProjectPeek />
 </Base>
