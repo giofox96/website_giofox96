@@ -70,6 +70,7 @@ story:
     layout: side
     items:
       - board: tradeoff
+      - board: step-4
   - title: Under the hood
     layout: grid
     items:
@@ -77,13 +78,11 @@ story:
         caption: Data, rules and the optimiser
       - board: step-3
         caption: Where the rain runs
-      - board: step-4
-        caption: Weighing shade, sun and runoff
-      - board: gap
-        caption: What existing tools leave out
   - items:
       - board: step-5
         caption: Checked on thermal comfort
+      - board: gap
+        caption: What existing tools leave out
 ---
 
 Cities replace street trees one at a time, without knowing what each choice does to shade and storm runoff. My MaCAD thesis picks species and position together, inside Barcelona's own rules.
